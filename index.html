@@ -1,579 +1,123 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB" class="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Kemek Enterprise — a UK family property company. We buy, sell, source and manage property, run a premium contractor-accommodation portfolio, and guide busy investors through the whole journey. Book a discovery call.">
-  <title>Kemek Enterprise | UK Family Property Company</title>
-  <link rel="stylesheet" href="css/tailwind.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-
-  <!-- ═══ Icons & theme ═══ -->
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="favicon.svg">
+  <title>Kemek Enterprise — Property, done properly.</title>
+  <meta name="description" content="A UK family property company. We buy, sell, source and manage property across the UK — and guide busy people through the whole journey.">
+  
+  <meta name="theme-color" content="#111317">
+  <link rel="icon" href="assets/kemek-logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/kemek-logo.png">
   <link rel="manifest" href="site.webmanifest">
-  <meta name="theme-color" content="#0A1A30">
-
-  <!-- ═══ SEO & social sharing ═══ -->
-  <link rel="canonical" href="https://elkelvinwilliams.github.io/kemek-enterprise/index.html">
+  <link rel="canonical" href="https://elkelvinwilliams.github.io/Kemek-Enterprise/index.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kemek Enterprise">
   <meta property="og:locale" content="en_GB">
-  <meta property="og:url" content="https://elkelvinwilliams.github.io/kemek-enterprise/index.html">
-  <meta property="og:title" content="Kemek Enterprise | UK Family Property Company">
-  <meta property="og:description" content="We buy, sell, source and manage property across the UK — and guide busy people through the whole journey. Property, done properly.">
-  <meta property="og:image" content="https://elkelvinwilliams.github.io/kemek-enterprise/assets/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://elkelvinwilliams.github.io/Kemek-Enterprise/index.html">
+  <meta property="og:title" content="Kemek Enterprise — Property, done properly.">
+  <meta property="og:description" content="A UK family property company. We buy, sell, source and manage property across the UK — and guide busy people through the whole journey.">
+  <meta property="og:image" content="https://elkelvinwilliams.github.io/Kemek-Enterprise/assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Kemek Enterprise | UK Family Property Company">
-  <meta name="twitter:description" content="We buy, sell, source and manage property across the UK. Property, done properly.">
-  <meta name="twitter:image" content="https://elkelvinwilliams.github.io/kemek-enterprise/assets/og-image.png">
-
-  <!-- ═══ Structured data ═══ -->
+  <meta name="twitter:title" content="Kemek Enterprise — Property, done properly.">
+  <meta name="twitter:description" content="A UK family property company. We buy, sell, source and manage property across the UK — and guide busy people through the whole journey.">
+  <meta name="twitter:image" content="https://elkelvinwilliams.github.io/Kemek-Enterprise/assets/og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..600;1,6..72,200..400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/kemek.css">
+  <link rel="stylesheet" href="css/site.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "RealEstateAgent",
-    "name": "Kemek Enterprise",
-    "description": "A UK family property company — buying, selling, sourcing and managing property, a premium contractor-accommodation portfolio, and full done-for-you investing.",
-    "url": "https://elkelvinwilliams.github.io/kemek-enterprise/",
-    "logo": "https://elkelvinwilliams.github.io/kemek-enterprise/favicon.svg",
-    "image": "https://elkelvinwilliams.github.io/kemek-enterprise/assets/og-image.png",
-    "email": "contact@kemekenterprise.com",
-    "telephone": "+447476656712",
-    "areaServed": "GB",
-    "slogan": "Property, done properly.",
-    "knowsAbout": ["Property investment", "Buy and sell", "Rent to rent", "Lettings", "Property sourcing", "Contractor accommodation", "Social housing"]
-  }
+  {"@context":"https://schema.org","@type":"RealEstateAgent","name":"Kemek Enterprise Ltd","alternateName":"Kemek Enterprise",
+   "description":"A UK family property company that buys, sells, sources and manages property across the UK.",
+   "url":"https://elkelvinwilliams.github.io/Kemek-Enterprise/","logo":"https://elkelvinwilliams.github.io/Kemek-Enterprise/assets/kemek-logo.png",
+   "telephone":"+447476656712","email":"contact@kemekenterprise.com","areaServed":{"@type":"Country","name":"United Kingdom"},
+   "address":{"@type":"PostalAddress","addressCountry":"GB"},
+   "identifier":{"@type":"PropertyValue","propertyID":"UK Company Number","value":"16766198"}}
   </script>
 </head>
-<body class="font-sans bg-cream text-ink">
-
-  <!-- ═══ NAVIGATION ════════════════════════════════════════════════════════ -->
-  <nav id="site-nav" aria-label="Main navigation">
-    <div class="max-w-7xl mx-auto px-6 lg:px-12">
-      <div class="flex items-center justify-between h-20">
-        <a href="index.html" class="nav-mark" aria-label="Kemek Enterprise home">
-          <span class="monogram" aria-hidden="true">K</span>
-          <span class="wordmark">KEMEK<span class="wordmark-sub">Enterprise</span></span>
-        </a>
-
-        <div class="hidden md:flex items-center gap-8" role="list">
-          <a href="index.html"   data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide transition-colors py-2" role="listitem">Home</a>
-          <a href="services.html" data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide transition-colors py-2" role="listitem">Services</a>
-          <a href="pipeline.html" data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide transition-colors py-2" role="listitem">Deal Pipeline</a>
-          <a href="about.html"    data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide transition-colors py-2" role="listitem">About</a>
-          <a href="contact.html"  data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide transition-colors py-2" role="listitem">Contact</a>
-        </div>
-
-        <div class="flex items-center gap-4">
-          <a href="contact.html#book" class="btn-primary !hidden sm:!inline-flex text-sm px-5 py-2.5">Book a Call</a>
-          <button id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"
-                  class="md:hidden text-white p-2 -mr-2 min-w-[44px] min-h-[44px] flex items-center justify-center">
-            <svg id="menu-icon-open" xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5"/>
-            </svg>
-            <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" class="hidden" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
-            </svg>
-          </button>
-        </div>
-      </div>
-
-      <div id="mobile-menu" role="navigation" aria-label="Mobile menu">
-        <div class="pb-6 pt-2 flex flex-col gap-1 border-t border-white/10">
-          <a href="index.html"   data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide py-3 px-1 transition-colors">Home</a>
-          <a href="services.html" data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide py-3 px-1 transition-colors">Services</a>
-          <a href="pipeline.html" data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide py-3 px-1 transition-colors">Deal Pipeline</a>
-          <a href="about.html"    data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide py-3 px-1 transition-colors">About</a>
-          <a href="contact.html"  data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide py-3 px-1 transition-colors">Contact</a>
-          <a href="contact.html#book" class="btn-primary text-center mt-3">Book a Discovery Call</a>
-        </div>
-      </div>
+<body class="bg-[#111317] text-[#e2e2e6] selection:bg-white selection:text-[#090A0D] min-h-screen">
+<a href="#main" class="kx-skip">Skip to content</a>
+<div class="bg-[#111317] text-[#e2e2e6] min-h-screen relative font-sans">
+<header id="kx-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 ease-out bg-gradient-to-b from-black/60 via-black/20 to-transparent border-b border-white/10">
+  <div class="w-full px-4 sm:px-6 md:px-12 mx-auto flex items-center justify-between gap-3 sm:gap-6 lg:gap-10 h-20 max-w-[1440px]">
+    <a class="flex items-center gap-3 group shrink-0 select-none mr-2" href="index.html" aria-label="Kemek Enterprises — home">
+      <img alt="Kemek Enterprises logo" class="w-9 h-9 object-contain transition-opacity duration-200 group-hover:opacity-80" src="assets/kemek-logo.png" width="36" height="36">
+      <span class="hidden sm:inline font-sans text-[15px] sm:text-[16px] uppercase tracking-wider text-white font-bold whitespace-nowrap">Kemek Enterprises</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-4 lg:gap-6 2xl:gap-8 shrink-0" aria-label="Main navigation">
+      <a href="index.html" aria-current="page" class="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] transition-colors duration-200 whitespace-nowrap text-white border-b border-white pb-0.5">Home</a>
+      <a href="about.html" class="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] transition-colors duration-200 whitespace-nowrap text-[#c4c7c5] hover:text-white">About</a>
+      <a href="services.html" class="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] transition-colors duration-200 whitespace-nowrap text-[#c4c7c5] hover:text-white">Services</a>
+      <a href="pipeline.html" class="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] transition-colors duration-200 whitespace-nowrap text-[#c4c7c5] hover:text-white">Deal Pipeline</a>
+      <a href="contact.html" class="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] transition-colors duration-200 whitespace-nowrap text-[#c4c7c5] hover:text-white">Contact</a>
+      <a href="book-a-call.html" class="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] transition-colors duration-200 whitespace-nowrap bg-white text-[#111317] px-4 py-2 hover:bg-[#e2e2e6]">Book a Call</a>
+    </nav>
+    <div class="flex items-center space-x-1.5 sm:space-x-3 shrink-0">
+      <a href="investors.html" class="inline-flex items-center justify-center px-3 sm:px-4 py-2 bg-white text-[#111317] font-sans text-[11px] uppercase tracking-wider font-bold hover:bg-[#e2e2e6] transition-colors duration-200 whitespace-nowrap"><span class="hidden sm:inline">Invest With Us</span><span class="sm:hidden">Invest</span></a>
+      <button id="kx-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="kx-mobile-menu" class="lg:hidden p-2 text-white border border-[#444846]/50 hover:border-white transition-colors">
+        <svg aria-hidden="true" data-icon="open" class="lucide lucide-menu w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M4 12h16"></path><path d="M4 18h16"></path><path d="M4 6h16"></path></svg>
+        <svg aria-hidden="true" data-icon="close" hidden class="lucide lucide-x w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+      </button>
     </div>
-  </nav>
-
-  <main>
-    <!-- ═══ HERO ════════════════════════════════════════════════════════════ -->
-    <section class="hero-bg relative flex items-center justify-center min-h-screen text-center px-6" aria-label="Hero">
-      <div class="absolute inset-0 opacity-[0.04]" style="background-image: repeating-linear-gradient(0deg,rgba(255,255,255,1) 0,rgba(255,255,255,1) 1px,transparent 1px,transparent 80px), repeating-linear-gradient(90deg,rgba(255,255,255,1) 0,rgba(255,255,255,1) 1px,transparent 1px,transparent 80px);" aria-hidden="true"></div>
-
-      <div class="relative z-10 max-w-3xl mx-auto pt-24">
-        <span class="section-label fade-up fade-up-1" style="color: var(--gold);">A UK Family Property Company</span>
-
-        <h1 class="font-serif text-white font-semibold mt-2 leading-none tracking-tight hero-wordmark">
-          <span class="wm-line" style="font-size: clamp(3.25rem, 10vw, 7.5rem);">KEMEK</span>
-          <span class="hero-wordmark-sub">Enterprise</span>
-        </h1>
-        <p class="font-serif text-white/70 italic mt-5 fade-up fade-up-2" style="font-size: clamp(1.1rem, 2.5vw, 1.6rem);">
-          Property, done properly.
-        </p>
-        <p class="text-white/50 text-sm sm:text-base mt-6 max-w-xl mx-auto leading-relaxed font-light fade-up fade-up-3">
-          We buy, sell, source and manage property across the UK — and we guide busy people
-          through the whole journey: finding the right deal, investing well, filling homes with
-          tenants, and handing someone the keys to a place to call home.
-        </p>
-
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mt-10 fade-up fade-up-4">
-          <a href="contact.html#book" class="btn-primary">Book a Discovery Call</a>
-          <a href="services.html" class="btn-outline">Explore What We Do</a>
-        </div>
-
-        <div class="flex items-center justify-center gap-8 sm:gap-10 mt-16 pt-10 border-t border-white/10 fade-up fade-up-5">
-          <div class="text-center">
-            <div class="font-serif text-white text-2xl font-semibold"><span style="color:var(--gold)">£</span><span class="stat-num" data-count="423">0</span><span style="color:var(--gold)">k+</span></div>
-            <div class="text-white/40 text-[0.65rem] sm:text-xs tracking-widest uppercase mt-1">Property Equity Held</div>
-          </div>
-          <div class="w-px h-10 bg-white/15" aria-hidden="true"></div>
-          <div class="text-center">
-            <div class="font-serif text-white text-2xl font-semibold"><span class="stat-num" data-count="7">0</span></div>
-            <div class="text-white/40 text-[0.65rem] sm:text-xs tracking-widest uppercase mt-1">Revenue Streams</div>
-          </div>
-          <div class="w-px h-10 bg-white/15" aria-hidden="true"></div>
-          <div class="text-center">
-            <div class="font-serif text-white text-2xl font-semibold"><span class="stat-num" data-count="100">0</span><span style="color:var(--gold)">%</span></div>
-            <div class="text-white/40 text-[0.65rem] sm:text-xs tracking-widest uppercase mt-1">Hands-Off Option</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="absolute bottom-10 left-1/2 -translate-x-1/2 scroll-indicator" aria-hidden="true">
-        <svg width="20" height="28" viewBox="0 0 20 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect x="1" y="1" width="18" height="26" rx="9" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
-          <circle cx="10" cy="8" r="2.5" fill="rgba(200,162,75,0.75)"/>
-        </svg>
-      </div>
-    </section>
-
-    <!-- ═══ MARQUEE ═════════════════════════════════════════════════════════ -->
-    <div class="marquee py-6 border-y" style="background:var(--stone); border-color:var(--border);" aria-hidden="true">
-      <div class="marquee__track">
-        <span class="marquee__item">Buy &amp; Sell</span><span class="marquee__dot">✦</span>
-        <span class="marquee__item">Rent-to-Rent</span><span class="marquee__dot">✦</span>
-        <span class="marquee__item">Property Sourcing</span><span class="marquee__dot">✦</span>
-        <span class="marquee__item">Done-For-You Investing</span><span class="marquee__dot">✦</span>
-        <span class="marquee__item">Contractor Accommodation</span><span class="marquee__dot">✦</span>
-        <span class="marquee__item">Social Housing</span><span class="marquee__dot">✦</span>
-        <span class="marquee__item">EA Interiors</span><span class="marquee__dot">✦</span>
-        <span class="marquee__item">Buy &amp; Sell</span><span class="marquee__dot">✦</span>
-        <span class="marquee__item">Rent-to-Rent</span><span class="marquee__dot">✦</span>
-        <span class="marquee__item">Property Sourcing</span><span class="marquee__dot">✦</span>
-        <span class="marquee__item">Done-For-You Investing</span><span class="marquee__dot">✦</span>
-        <span class="marquee__item">Contractor Accommodation</span><span class="marquee__dot">✦</span>
-        <span class="marquee__item">Social Housing</span><span class="marquee__dot">✦</span>
-        <span class="marquee__item">EA Interiors</span><span class="marquee__dot">✦</span>
-      </div>
-    </div>
-
-    <!-- ═══ INTRO ═══════════════════════════════════════════════════════════ -->
-    <section class="py-24 sm:py-32 px-6 lg:px-12" aria-label="Introduction">
-      <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
-        <div class="reveal">
-          <span class="section-label">Who We Are</span>
-          <span class="accent-line"></span>
-          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl leading-tight text-ink">
-            A family business built on
-            <span class="italic" style="color:var(--accent)">trust, returns &amp; real homes.</span>
-          </h2>
-          <p class="text-muted mt-6 leading-relaxed" style="color:var(--muted)">
-            Kemek Enterprise is a UK family-run property company. We work at both ends of the
-            market — securing the right deals for investors and landlords, and creating quality
-            homes for the people who live in them.
-          </p>
-          <p class="mt-4 leading-relaxed" style="color:var(--muted)">
-            Whether you want to invest without lifting a finger, sell quickly, source your next
-            property, or simply find somewhere to call home, our team manages the whole process
-            with care, discretion and a long-term view.
-          </p>
-          <div class="mt-8 flex flex-wrap gap-3">
-            <a href="about.html" class="btn-outline-dark">Our Story</a>
-            <a href="contact.html#book" class="btn-ink">Work With Us</a>
-          </div>
-        </div>
-
-        <div class="reveal reveal-delay-2">
-          <div class="ph-about ph-sheen aspect-[4/5] w-full"></div>
-          <div class="grid grid-cols-3 gap-3 mt-3">
-            <div class="bg-white border p-4 text-center" style="border-color:var(--border)">
-              <div class="font-serif text-2xl" style="color:var(--accent)"><span class="stat-num" data-count="6">0</span></div>
-              <div class="text-[0.62rem] tracking-widest uppercase mt-1" style="color:var(--muted)">Service Lines</div>
-            </div>
-            <div class="bg-white border p-4 text-center" style="border-color:var(--border)">
-              <div class="font-serif text-2xl" style="color:var(--accent)">UK</div>
-              <div class="text-[0.62rem] tracking-widest uppercase mt-1" style="color:var(--muted)">Wide Reach</div>
-            </div>
-            <div class="bg-white border p-4 text-center" style="border-color:var(--border)">
-              <div class="font-serif text-2xl" style="color:var(--accent)">★★★★★</div>
-              <div class="text-[0.62rem] tracking-widest uppercase mt-1" style="color:var(--muted)">Client Care</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ SERVICES ════════════════════════════════════════════════════════ -->
-    <section class="py-24 sm:py-32 px-6 lg:px-12" style="background:var(--stone)" aria-label="What we do">
-      <div class="max-w-7xl mx-auto">
-        <div class="text-center max-w-2xl mx-auto reveal">
-          <span class="section-label">What We Do</span>
-          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-ink">Six ways we work in property</h2>
-          <p class="mt-5" style="color:var(--muted)">From a single sale to a fully managed portfolio — pick the level of involvement that suits you.</p>
-        </div>
-
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-16">
-          <!-- 1 -->
-          <article class="service-card reveal h-80" aria-label="Buy and Sell">
-            <div class="service-card-bg ph-prop-1"></div>
-            <span class="card-rule"></span>
-            <div class="service-card-content h-full flex flex-col justify-end p-7">
-              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" style="color:var(--gold)" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5"/></svg>
-              <h3 class="font-serif text-2xl text-white mt-4">Buy &amp; Sell</h3>
-              <p class="text-white/65 text-sm mt-2 leading-relaxed">We acquire and sell residential property — securing fair value whether you're buying your next home or releasing equity quickly.</p>
-            </div>
-          </article>
-          <!-- 2 -->
-          <article class="service-card reveal reveal-delay-1 h-80" aria-label="Rent to Rent and Lettings">
-            <div class="service-card-bg ph-prop-2"></div>
-            <span class="card-rule"></span>
-            <div class="service-card-content h-full flex flex-col justify-end p-7">
-              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" style="color:var(--gold)" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 11h.01M15 11h.01"/></svg>
-              <h3 class="font-serif text-2xl text-white mt-4">Rent-to-Rent &amp; Lettings</h3>
-              <p class="text-white/65 text-sm mt-2 leading-relaxed">We rent properties, add value, and let them well — giving landlords guaranteed peace of mind and tenants a home that's properly run.</p>
-            </div>
-          </article>
-          <!-- 3 -->
-          <article class="service-card reveal reveal-delay-2 h-80" aria-label="Property Sourcing">
-            <div class="service-card-bg ph-prop-3"></div>
-            <span class="card-rule"></span>
-            <div class="service-card-content h-full flex flex-col justify-end p-7">
-              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" style="color:var(--gold)" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path stroke-linecap="round" stroke-linejoin="round" d="m20 20-3.5-3.5"/></svg>
-              <h3 class="font-serif text-2xl text-white mt-4">Property Sourcing</h3>
-              <p class="text-white/65 text-sm mt-2 leading-relaxed">We find off-market and below-value deals for clients to buy — doing the legwork so you only see opportunities worth your time.</p>
-            </div>
-          </article>
-          <!-- 4 -->
-          <article class="service-card reveal h-80" aria-label="Done For You Investing">
-            <div class="service-card-bg ph-prop-4"></div>
-            <span class="card-rule"></span>
-            <div class="service-card-content h-full flex flex-col justify-end p-7">
-              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" style="color:var(--gold)" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8M21 7h-5M21 7v5"/></svg>
-              <h3 class="font-serif text-2xl text-white mt-4">Done-For-You Investing</h3>
-              <p class="text-white/65 text-sm mt-2 leading-relaxed">Too busy for property? We handle everything — finding, investing, and then selling or filling with tenants on your behalf.</p>
-            </div>
-          </article>
-          <!-- 5 -->
-          <article class="service-card reveal reveal-delay-1 h-80" aria-label="Contractor Accommodation">
-            <div class="service-card-bg ph-prop-5"></div>
-            <span class="card-rule"></span>
-            <div class="service-card-content h-full flex flex-col justify-end p-7">
-              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" style="color:var(--gold)" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-4.35-7-10a7 7 0 0 1 14 0c0 5.65-7 10-7 10Z"/><circle cx="12" cy="11" r="2.5"/></svg>
-              <h3 class="font-serif text-2xl text-white mt-4">Contractor Accommodation</h3>
-              <p class="text-white/65 text-sm mt-2 leading-relaxed">A premium portfolio for doctors, footballers and contracted staff who need quality accommodation close to where they work.</p>
-            </div>
-          </article>
-          <!-- 6 -->
-          <article class="service-card reveal reveal-delay-2 h-80" aria-label="Social Housing, coming soon">
-            <div class="service-card-bg ph-prop-6"></div>
-            <span class="card-rule"></span>
-            <div class="service-card-content h-full flex flex-col justify-end p-7">
-              <span class="inline-block self-start text-[0.6rem] tracking-widest uppercase font-semibold px-2.5 py-1 mb-1" style="background:var(--gold); color:var(--deep)">Coming Soon</span>
-              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" style="color:var(--gold)" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-4.35-7-10a7 7 0 0 1 14 0c0 5.65-7 10-7 10Z" opacity="0"/><path stroke-linecap="round" stroke-linejoin="round" d="M4 11.5 12 5l8 6.5M6 10v9h12v-9M10 19v-4h4v4"/><path stroke-linecap="round" stroke-linejoin="round" d="M9 22c1-1.2 1-2.8 0-4M15 22c-1-1.2-1-2.8 0-4"/></svg>
-              <h3 class="font-serif text-2xl text-white mt-4">Social Housing</h3>
-              <p class="text-white/65 text-sm mt-2 leading-relaxed">Soon providing dignified homes for elderly and less fortunate members of society — our commitment to housing with heart.</p>
-            </div>
-          </article>
-        </div>
-
-        <div class="text-center mt-14 reveal">
-          <a href="services.html" class="btn-outline-dark">See Full Service Details</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ WHO WE HELP ═════════════════════════════════════════════════════ -->
-    <section class="py-24 sm:py-32 px-6 lg:px-12" aria-label="Who we help">
-      <div class="max-w-7xl mx-auto">
-        <div class="max-w-2xl reveal">
-          <span class="section-label">Who We Help</span>
-          <span class="accent-line"></span>
-          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-ink">Different people, one safe pair of hands</h2>
-        </div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-14">
-          <div class="feature-card reveal">
-            <div class="feature-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M5 8l7-4 7 4M5 8v9l7 4 7-4V8"/></svg></div>
-            <h3 class="font-serif text-xl text-ink">Investors</h3>
-            <p class="text-sm mt-2 leading-relaxed" style="color:var(--muted)">Hands-off returns through sourced deals and fully managed portfolios.</p>
-          </div>
-          <div class="feature-card reveal reveal-delay-1">
-            <div class="feature-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 7V3H4v18h16V7H12ZM8 11h.01M8 15h.01M16 11h.01M16 15h.01"/></svg></div>
-            <h3 class="font-serif text-xl text-ink">Busy Professionals</h3>
-            <p class="text-sm mt-2 leading-relaxed" style="color:var(--muted)">No time for property? We run the entire process from find to finish.</p>
-          </div>
-          <div class="feature-card reveal reveal-delay-2">
-            <div class="feature-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM3 20a6 6 0 0 1 12 0M16 6a3 3 0 0 1 0 6M21 20a6 6 0 0 0-4-5.7"/></svg></div>
-            <h3 class="font-serif text-xl text-ink">Contractors &amp; Staff</h3>
-            <p class="text-sm mt-2 leading-relaxed" style="color:var(--muted)">Doctors, footballers and contracted teams needing local, quality stays.</p>
-          </div>
-          <div class="feature-card reveal reveal-delay-3">
-            <div class="feature-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 11.5 12 4l9 7.5M5 10v10h14V10M10 20v-5h4v5"/></svg></div>
-            <h3 class="font-serif text-xl text-ink">Tenants &amp; Families</h3>
-            <p class="text-sm mt-2 leading-relaxed" style="color:var(--muted)">Well-run, well-kept homes — and soon, social housing with dignity.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ PROCESS ═════════════════════════════════════════════════════════ -->
-    <section class="py-24 sm:py-32 px-6 lg:px-12 bg-dark text-white" style="background:var(--navy)" aria-label="Our process">
-      <div class="max-w-7xl mx-auto">
-        <div class="text-center max-w-2xl mx-auto reveal">
-          <span class="section-label" style="color:var(--gold)">How It Works</span>
-          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-white">A clear path, from first call to keys</h2>
-        </div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12 mt-16">
-          <div class="reveal">
-            <div class="step-num">01</div>
-            <div class="w-full h-px bg-white/15 my-5"></div>
-            <h3 class="font-serif text-xl text-white">Discover</h3>
-            <p class="text-white/55 text-sm mt-2 leading-relaxed">A relaxed discovery call to understand your goals, timeline and appetite for involvement.</p>
-          </div>
-          <div class="reveal reveal-delay-1">
-            <div class="step-num">02</div>
-            <div class="w-full h-px bg-white/15 my-5"></div>
-            <h3 class="font-serif text-xl text-white">Strategise</h3>
-            <p class="text-white/55 text-sm mt-2 leading-relaxed">We source the right opportunity or shape the right plan — buy, sell, rent or invest.</p>
-          </div>
-          <div class="reveal reveal-delay-2">
-            <div class="step-num">03</div>
-            <div class="w-full h-px bg-white/15 my-5"></div>
-            <h3 class="font-serif text-xl text-white">Acquire &amp; Manage</h3>
-            <p class="text-white/55 text-sm mt-2 leading-relaxed">We handle negotiation, paperwork and management — keeping you informed at every step.</p>
-          </div>
-          <div class="reveal reveal-delay-3">
-            <div class="step-num">04</div>
-            <div class="w-full h-px bg-white/15 my-5"></div>
-            <h3 class="font-serif text-xl text-white">Hand Over Keys</h3>
-            <p class="text-white/55 text-sm mt-2 leading-relaxed">A completed sale, a tenanted asset, or a family settled into a place to call home.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ PORTFOLIO TEASER ════════════════════════════════════════════════ -->
-    <section class="py-24 sm:py-32 px-6 lg:px-12" aria-label="Portfolio">
-      <div class="max-w-7xl mx-auto">
-        <div class="flex flex-wrap items-end justify-between gap-6 reveal">
-          <div class="max-w-xl">
-            <span class="section-label">Selected Work</span>
-            <span class="accent-line"></span>
-            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-ink">A glimpse of our portfolio</h2>
-          </div>
-          <p class="max-w-sm text-sm" style="color:var(--muted)">Placeholder imagery shown — real project photography will replace these tiles.</p>
-        </div>
-
-        <div class="portfolio-grid mt-12">
-          <div class="portfolio-item tall clip-reveal">
-            <div class="portfolio-item-inner ph-prop-1 ph-sheen"></div>
-            <span class="portfolio-tag">Refurbishment</span>
-            <div class="portfolio-cap"><div class="font-serif text-lg">Victorian Conversion</div><div class="text-white/70 text-xs mt-0.5">Buy · Refurbish · Sell</div></div>
-          </div>
-          <div class="portfolio-item clip-reveal">
-            <div class="portfolio-item-inner ph-prop-3 ph-sheen"></div>
-            <span class="portfolio-tag">Lettings</span>
-            <div class="portfolio-cap"><div class="font-serif text-lg">City Apartment</div><div class="text-white/70 text-xs mt-0.5">Rent-to-Rent</div></div>
-          </div>
-          <div class="portfolio-item clip-reveal">
-            <div class="portfolio-item-inner ph-prop-5 ph-sheen"></div>
-            <span class="portfolio-tag">Contractor Stay</span>
-            <div class="portfolio-cap"><div class="font-serif text-lg">Executive Townhouse</div><div class="text-white/70 text-xs mt-0.5">Professional Accommodation</div></div>
-          </div>
-          <div class="portfolio-item clip-reveal">
-            <div class="portfolio-item-inner ph-prop-2 ph-sheen"></div>
-            <span class="portfolio-tag">Sourcing</span>
-            <div class="portfolio-cap"><div class="font-serif text-lg">Off-Market Deal</div><div class="text-white/70 text-xs mt-0.5">Investor Client</div></div>
-          </div>
-          <div class="portfolio-item clip-reveal">
-            <div class="portfolio-item-inner ph-prop-6 ph-sheen"></div>
-            <span class="portfolio-tag">Family Home</span>
-            <div class="portfolio-cap"><div class="font-serif text-lg">Suburban Semi</div><div class="text-white/70 text-xs mt-0.5">A Place to Call Home</div></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ EA INTERIORS ════════════════════════════════════════════════════ -->
-    <section class="py-24 sm:py-32 px-6 lg:px-12" style="background:var(--stone)" aria-label="EA Interiors">
-      <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
-        <div class="reveal">
-          <div class="relative">
-            <div class="ph-interior-1 ph-sheen aspect-[4/5] w-full"></div>
-            <div class="ph-interior-2 ph-sheen absolute -bottom-8 -right-4 w-2/5 aspect-square border-4 hidden sm:block" style="border-color:var(--stone)"></div>
-          </div>
-        </div>
-        <div class="reveal reveal-delay-1">
-          <span class="section-label">Home Design &amp; Renovation</span>
-          <span class="accent-line"></span>
-          <h2 class="font-serif text-4xl sm:text-5xl text-ink leading-none">EA Interiors</h2>
-          <p class="font-serif italic text-lg mt-2" style="color:var(--accent)">Emmanuella Akua Interiors</p>
-          <p class="mt-6 leading-relaxed" style="color:var(--muted)">
-            Many of our homes are designed and renovated by <strong class="font-semibold text-ink">EA Interiors</strong> —
-            led by <strong class="font-semibold text-ink">Emmanuella Akua</strong>, a home designer and renovator.
-            From refurbishment to the final styling, EA Interiors turns houses into homes that are
-            beautiful to live in and hold their value.
-          </p>
-          <div class="grid grid-cols-2 gap-x-6 gap-y-3 mt-7">
-            <div class="flex items-center gap-2.5 text-sm text-ink"><span style="color:var(--accent)">✦</span> Home Design</div>
-            <div class="flex items-center gap-2.5 text-sm text-ink"><span style="color:var(--accent)">✦</span> Home Renovation</div>
-            <div class="flex items-center gap-2.5 text-sm text-ink"><span style="color:var(--accent)">✦</span> Refurbishment</div>
-            <div class="flex items-center gap-2.5 text-sm text-ink"><span style="color:var(--accent)">✦</span> Styling &amp; Staging</div>
-          </div>
-          <div class="mt-8 pt-6 border-t" style="border-color:var(--border)">
-            <p class="signature">Emmanuella Akua</p>
-            <p class="text-xs tracking-widest uppercase mt-2" style="color:var(--muted)">Home Designer &amp; Renovator · EA Interiors</p>
-          </div>
-          <a href="services.html#interiors" class="btn-ink mt-8">Discover EA Interiors</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ INVESTOR / TRUST BAND ═══════════════════════════════════════════ -->
-    <section class="py-20 px-6 lg:px-12 text-center" style="background:var(--deep)" aria-label="Backed by">
-      <div class="max-w-5xl mx-auto reveal">
-        <span class="section-label" style="color:var(--gold)">Backed By</span>
-        <h2 class="font-serif text-2xl sm:text-3xl text-white">Serious capital behind serious property</h2>
-        <p class="text-white/50 mt-4 max-w-2xl mx-auto text-sm leading-relaxed">
-          Kemek Enterprise combines committed founder capital with private investment
-          partners and specialist lenders — alongside <span style="color:var(--gold)">Ten Talents</span>,
-          an income stream within our group — giving us the strength to move quickly and complete with certainty.
-        </p>
-        <div class="trust-row mt-10">
-          <span class="trust-logo"><span class="dot"></span>Ten Talents</span>
-          <span class="trust-logo"><span class="dot"></span>Private Investors</span>
-          <span class="trust-logo"><span class="dot"></span>Lending Partners</span>
-          <span class="trust-logo"><span class="dot"></span>Trade Network</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ TESTIMONIALS ════════════════════════════════════════════════════ -->
-    <section class="py-24 sm:py-32 px-6 lg:px-12" style="background:var(--stone)" aria-label="Testimonials">
-      <div class="max-w-7xl mx-auto">
-        <div class="text-center max-w-2xl mx-auto reveal">
-          <span class="section-label">Kind Words</span>
-          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-ink">Trusted by clients &amp; partners</h2>
-        </div>
-        <div class="grid md:grid-cols-3 gap-6 mt-16">
-          <figure class="testimonial-card reveal">
-            <span class="quote-mark" aria-hidden="true">“</span>
-            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <blockquote class="mt-3 leading-relaxed" style="color:var(--text)">I wanted property income without the hassle. Kemek found the deal, refurbished it and filled it — I just see the returns.</blockquote>
-            <figcaption class="mt-5 text-sm font-medium text-ink">Daniel O. <span class="font-normal" style="color:var(--muted)">· Hands-off Investor</span></figcaption>
-          </figure>
-          <figure class="testimonial-card reveal reveal-delay-1">
-            <span class="quote-mark" aria-hidden="true">“</span>
-            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <blockquote class="mt-3 leading-relaxed" style="color:var(--text)">As a contractor moving between sites, they sorted comfortable accommodation near work every time. Genuinely first class.</blockquote>
-            <figcaption class="mt-5 text-sm font-medium text-ink">Dr. A. Mensah <span class="font-normal" style="color:var(--muted)">· Locum Consultant</span></figcaption>
-          </figure>
-          <figure class="testimonial-card reveal reveal-delay-2">
-            <span class="quote-mark" aria-hidden="true">“</span>
-            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <blockquote class="mt-3 leading-relaxed" style="color:var(--text)">They sold our home quickly and fairly, and treated us like family throughout. You can feel this is a values-led business.</blockquote>
-            <figcaption class="mt-5 text-sm font-medium text-ink">The Okoye Family <span class="font-normal" style="color:var(--muted)">· Vendors</span></figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ CTA ═════════════════════════════════════════════════════════════ -->
-    <section class="relative py-28 sm:py-36 px-6 text-center overflow-hidden" aria-label="Get started">
-      <div class="absolute inset-0 ph-cta" aria-hidden="true"></div>
-      <div class="relative z-10 max-w-2xl mx-auto reveal">
-        <span class="section-label" style="color:var(--gold)">Let's Talk Property</span>
-        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-white leading-tight">Ready to make your next move?</h2>
-        <p class="text-white/55 mt-5 leading-relaxed">Book a free, no-pressure discovery call. Tell us your goals and we'll show you the simplest way forward.</p>
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mt-9">
-          <a href="contact.html#book" class="btn-primary">Book a Discovery Call</a>
-          <a href="tel:+447476656712" class="btn-outline">Call Us Today</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- ═══ FOOTER ════════════════════════════════════════════════════════════ -->
-  <footer class="pt-20 pb-10 px-6 lg:px-12">
-    <div class="max-w-7xl mx-auto">
-      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 pb-14 border-b border-white/10">
-        <div class="lg:col-span-1">
-          <a href="index.html" class="nav-mark mb-5" aria-label="Kemek Enterprise home">
-            <span class="monogram" aria-hidden="true">K</span>
-            <span class="wordmark">KEMEK<span class="wordmark-sub">Enterprise</span></span>
-          </a>
-          <p class="text-sm text-white/45 leading-relaxed">A UK family property company — buying, selling, sourcing and managing property, and building homes people are proud of.</p>
-        </div>
-        <div>
-          <h3 class="text-white text-sm font-semibold tracking-wider uppercase mb-4">Explore</h3>
-          <ul class="space-y-2.5 text-sm">
-            <li><a href="index.html" class="text-white/50">Home</a></li>
-            <li><a href="services.html" class="text-white/50">Services</a></li>
-            <li><a href="pipeline.html" class="text-white/50">Deal Pipeline</a></li>
-            <li><a href="about.html" class="text-white/50">About</a></li>
-            <li><a href="contact.html" class="text-white/50">Contact</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3 class="text-white text-sm font-semibold tracking-wider uppercase mb-4">Services</h3>
-          <ul class="space-y-2.5 text-sm">
-            <li><a href="services.html" class="text-white/50">Buy &amp; Sell</a></li>
-            <li><a href="services.html" class="text-white/50">Rent-to-Rent</a></li>
-            <li><a href="services.html" class="text-white/50">Property Sourcing</a></li>
-            <li><a href="services.html" class="text-white/50">Contractor Stays</a></li>
-            <li><a href="services.html#interiors" class="text-white/50">EA Interiors</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3 class="text-white text-sm font-semibold tracking-wider uppercase mb-4">Get in Touch</h3>
-          <ul class="space-y-2.5 text-sm">
-            <li><a href="tel:+447476656712" class="text-white/50">+44 7476 656712</a></li>
-            <li><a href="mailto:contact@kemekenterprise.com" class="text-white/50">contact@kemekenterprise.com</a></li>
-            <li><a href="https://wa.me/447476656712" class="text-white/50">WhatsApp Us</a></li>
-            <li class="text-white/40">United Kingdom</li>
-          </ul>
-        </div>
-      </div>
-      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 text-xs text-white/35">
-        <p>© 2026 Kemek Enterprise. All rights reserved. A family business.</p>
-        <p>Supported by <span style="color:var(--gold)">Ten Talents</span> &amp; partners.</p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- ═══ QUICK-CONTACT WIDGET ══════════════════════════════════════════════ -->
-  <div id="chat-widget" aria-label="Quick contact">
-    <div id="chat-menu">
-      <a class="chat-opt" href="https://wa.me/447476656712" aria-label="Message us on WhatsApp">
-        <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.2 13.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1-1.4-1-2.6s.6-1.8.9-2.1c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.2.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.9.9c.2.1.4.2.4.3.1.1.1.6-.1 1.2Z"/></svg></span>
-        WhatsApp
-      </a>
-      <a class="chat-opt" href="tel:+447476656712" aria-label="Call us">
-        <span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.5 5.5c0 8.3 6.7 15 15 15 .9 0 1.8-.7 1.9-1.6l.3-2.2c.1-.7-.3-1.4-1-1.6l-3-1c-.6-.2-1.3 0-1.6.5l-.8 1.1A11.5 11.5 0 0 1 7.8 9l1.1-.8c.5-.4.7-1 .5-1.7l-1-3c-.2-.7-.9-1.1-1.6-1l-2.2.3c-.9.1-1.6 1-1.6 1.9Z"/></svg></span>
-        Call Us
-      </a>
-      <a class="chat-opt" href="contact.html#book" aria-label="Book a discovery call">
-        <span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 3v3M17 3v3M4 8h16M5 6h14a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Z"/></svg></span>
-        Book a Call
-      </a>
-    </div>
-    <button id="chat-toggle" aria-label="Open quick contact" aria-expanded="false">
-      <svg class="chat-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.4 8.4 0 0 1-12 7.6L3 21l1.9-5.5A8.5 8.5 0 1 1 21 11.5Z"/></svg>
-      <svg class="chat-icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"/></svg>
-    </button>
   </div>
-
-  <script src="js/main.js" defer></script>
+  <div id="kx-mobile-menu" hidden class="lg:hidden bg-[#111317] border-b border-[#444846]/40 px-6 py-6 space-y-4">
+    <div class="flex flex-col space-y-3">
+      <a href="index.html" aria-current="page" class="block text-left py-2 text-sm uppercase tracking-widest font-sans border-b border-[#444846]/20 text-[#e9c349] font-bold">Home</a>
+      <a href="about.html" class="block text-left py-2 text-sm uppercase tracking-widest font-sans border-b border-[#444846]/20 text-[#c4c7c5]">About</a>
+      <a href="services.html" class="block text-left py-2 text-sm uppercase tracking-widest font-sans border-b border-[#444846]/20 text-[#c4c7c5]">Services</a>
+      <a href="pipeline.html" class="block text-left py-2 text-sm uppercase tracking-widest font-sans border-b border-[#444846]/20 text-[#c4c7c5]">Deal Pipeline</a>
+      <a href="contact.html" class="block text-left py-2 text-sm uppercase tracking-widest font-sans border-b border-[#444846]/20 text-[#c4c7c5]">Contact</a>
+    </div>
+    <a href="book-a-call.html" class="block text-center w-full py-3 bg-white text-[#111317] font-sans text-xs uppercase tracking-[0.14em] font-bold hover:bg-[#e2e2e6] transition-colors">Book a Discovery Call</a>
+  </div>
+</header>
+<main class="min-h-screen" id="main"><section class="relative min-h-[55vh] sm:min-h-[60vh] md:min-h-[70vh] lg:min-h-[82vh] pt-16 pb-0 sm:pt-24 flex flex-col justify-center overflow-hidden border-b border-[#444846]/30"><div class="absolute inset-0 z-0 pointer-events-none"><div aria-label="Warm contemporary British family home exterior at dusk" class="w-full h-full object-cover object-center filter brightness-[0.80] contrast-[1.08] kx-img-fallback kx-hero-fallback" role="img"></div><div class="absolute inset-0 bg-gradient-to-t from-[#111317] via-[#111317]/35 to-transparent"></div><div class="absolute inset-0 bg-gradient-to-r from-[#111317]/70 via-transparent to-[#111317]/40"></div></div><div class="relative z-20 max-w-[1440px] w-full mx-auto px-4 sm:px-6 md:px-14"><div class="max-w-4xl space-y-4 sm:space-y-6"><div class="flex items-center gap-2 text-[10px] sm:text-xs uppercase font-sans tracking-[0.16em] font-semibold"><span class="text-white">A UK Family Property Company</span><span class="text-[#8e928f]">|</span><span class="text-[#e9c349]">"Property, done properly."</span></div><h1 class="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-[72px] text-white tracking-tight select-none leading-[0.98] font-light">Kemek Enterprise</h1><p class="font-sans text-sm sm:text-base md:text-lg text-[#c4c7c5] leading-relaxed font-light max-w-2xl">We buy, sell, source and manage property across the UK — and we guide busy people through the whole journey: finding the right deal, investing well, filling homes with tenants, and handing someone the keys to a place to call home.</p><div class="pt-2 sm:pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 w-full sm:w-auto"><a class="group inline-flex items-stretch border border-[#444846]/60 hover:border-white transition-all duration-200 w-full sm:w-auto text-center" href="services.html"><span class="bg-[#282a2d]/90 group-hover:bg-[#333538] px-5 sm:px-7 py-3 sm:py-3.5 font-sans text-[10px] sm:text-xs uppercase tracking-[0.14em] font-semibold text-white flex items-center justify-center">Explore What We Do</span><span class="bg-white text-[#111317] px-3 sm:px-4 flex items-center justify-center group-hover:bg-[#e2e2e6] transition-colors duration-200"><svg aria-hidden="true" class="lucide lucide-arrow-right w-4 h-4 group-hover:translate-x-0.5 transition-transform" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></span></a><a class="inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-3 sm:py-3.5 font-sans text-[10px] sm:text-xs font-semibold uppercase tracking-[0.14em] text-white hover:text-[#e9c349] transition-colors border border-[#444846]/60 hover:border-[#e9c349] bg-[#161a20]/80 w-full sm:w-auto text-center" href="book-a-call.html"><svg aria-hidden="true" class="lucide lucide-phone w-3.5 h-3.5 text-[#e9c349]" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg><span>Book a Discovery Call</span></a></div></div></div></section><section class="relative py-12 sm:py-16 bg-[#0c0e11] border-b border-[#444846]/30" id="enterprises"><div class="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-14"><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 divide-y sm:divide-y-0 lg:divide-y-0 lg:divide-x divide-[#444846]/25"><div class="pt-4 sm:pt-0 sm:px-4 lg:px-6 first:pl-0 cursor-pointer group transition-colors"><div class="font-serif text-2xl sm:text-3xl lg:text-4xl xl:text-5xl text-white group-hover:text-[#e9c349] font-light mb-2 transition-colors flex items-center justify-between"><span>£500k+</span><span class="opacity-0 group-hover:opacity-100 transition-opacity"><svg aria-hidden="true" class="lucide lucide-trending-up w-4 h-4 text-[#e9c349]" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M16 7h6v6"></path><path d="m22 7-8.5 8.5-5-5L2 17"></path></svg></span></div><p class="font-sans text-[10px] sm:text-[11px] uppercase tracking-wider font-semibold text-[#c4c7c5] group-hover:text-white transition-colors">Property Equity Held</p></div><div class="pt-4 sm:pt-0 sm:px-4 lg:px-6 first:pl-0 cursor-pointer group transition-colors"><div class="font-serif text-2xl sm:text-3xl lg:text-4xl xl:text-5xl text-white group-hover:text-[#e9c349] font-light mb-2 transition-colors flex items-center justify-between"><span>6 Revenue Streams</span><span class="opacity-0 group-hover:opacity-100 transition-opacity"><svg aria-hidden="true" class="lucide lucide-layers w-4 h-4 text-[#e9c349]" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg></span></div><p class="font-sans text-[10px] sm:text-[11px] uppercase tracking-wider font-semibold text-[#c4c7c5] group-hover:text-white transition-colors">Across the Group</p></div><div class="pt-4 sm:pt-0 sm:px-4 lg:px-6 first:pl-0 cursor-pointer group transition-colors"><div class="font-serif text-2xl sm:text-3xl lg:text-4xl xl:text-5xl text-white group-hover:text-[#e9c349] font-light mb-2 transition-colors flex items-center justify-between"><span>100%</span><span class="opacity-0 group-hover:opacity-100 transition-opacity"><svg aria-hidden="true" class="lucide lucide-percent w-4 h-4 text-[#e9c349]" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><line x1="19" x2="5" y1="5" y2="19"></line><circle cx="6.5" cy="6.5" r="2.5"></circle><circle cx="17.5" cy="17.5" r="2.5"></circle></svg></span></div><p class="font-sans text-[10px] sm:text-[11px] uppercase tracking-wider font-semibold text-[#c4c7c5] group-hover:text-white transition-colors">Hands-Off Option</p></div></div></div></section><section class="relative py-12 sm:py-16 lg:py-20 bg-[#161a20] border-b border-[#444846]/30"><div class="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-14 space-y-8 sm:space-y-10"><div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 sm:gap-6 pb-4 sm:pb-6 border-b border-[#444846]/30"><div class=""><span class="font-sans text-[10px] sm:text-[11px] text-[#e9c349] uppercase tracking-[0.16em] font-semibold block mb-3 sm:mb-4">What We Do</span><h2 class="font-serif text-white font-light leading-[1.15] text-2xl sm:text-3xl lg:text-4xl">Six ways we work in property</h2></div><a class="inline-flex items-center gap-2 text-xs uppercase font-sans font-semibold tracking-wider text-white hover:text-[#e9c349] transition-colors shrink-0 text-center" href="services.html"><span>See Full Service Details</span><svg aria-hidden="true" class="lucide lucide-arrow-right w-4 h-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4"><div class="p-5 sm:p-6 bg-[#111317] border border-[#444846]/35 flex flex-col justify-between space-y-3 sm:space-y-4 relative group hover:border-[#e9c349] transition-colors"><div class="space-y-2"><h3 class="font-serif text-lg sm:text-2xl text-white font-normal">Buy &amp; Sell</h3><p class="font-sans text-[11px] sm:text-xs text-[#8e928f] leading-relaxed">We acquire and sell residential property — securing fair value whether you’re buying your next home or releasing equity quickly.</p></div></div><div class="p-5 sm:p-6 bg-[#111317] border border-[#444846]/35 flex flex-col justify-between space-y-3 sm:space-y-4 relative group hover:border-[#e9c349] transition-colors"><div class="space-y-2"><h3 class="font-serif text-lg sm:text-2xl text-white font-normal">Rent-to-Rent &amp; Lettings</h3><p class="font-sans text-[11px] sm:text-xs text-[#8e928f] leading-relaxed">We rent properties, add value, and let them well — giving landlords guaranteed peace of mind and tenants a home that’s properly run.</p></div></div><div class="p-5 sm:p-6 bg-[#111317] border border-[#444846]/35 flex flex-col justify-between space-y-3 sm:space-y-4 relative group hover:border-[#e9c349] transition-colors"><div class="space-y-2"><h3 class="font-serif text-lg sm:text-2xl text-white font-normal">Property Sourcing</h3><p class="font-sans text-[11px] sm:text-xs text-[#8e928f] leading-relaxed">We find off-market and below-value deals for clients to buy — doing the legwork so you only see opportunities worth your time.</p></div></div><div class="p-5 sm:p-6 bg-[#111317] border border-[#444846]/35 flex flex-col justify-between space-y-3 sm:space-y-4 relative group hover:border-[#e9c349] transition-colors"><div class="space-y-2"><h3 class="font-serif text-lg sm:text-2xl text-white font-normal">Done-For-You Investing</h3><p class="font-sans text-[11px] sm:text-xs text-[#8e928f] leading-relaxed">Too busy for property? We handle everything — finding, investing, and then selling or filling with tenants on your behalf.</p></div></div><div class="p-5 sm:p-6 bg-[#111317] border border-[#444846]/35 flex flex-col justify-between space-y-3 sm:space-y-4 relative group hover:border-[#e9c349] transition-colors"><div class="space-y-2"><h3 class="font-serif text-lg sm:text-2xl text-white font-normal">Contractor Accommodation</h3><p class="font-sans text-[11px] sm:text-xs text-[#8e928f] leading-relaxed">A premium portfolio for doctors, footballers and contracted staff who need quality accommodation close to where they work.</p></div></div><div class="p-5 sm:p-6 bg-[#111317] border border-[#444846]/35 flex flex-col justify-between space-y-3 sm:space-y-4 relative group hover:border-[#e9c349] transition-colors"><div class="space-y-2"><h3 class="font-serif text-lg sm:text-2xl text-white font-normal">Social Housing (Coming Soon)</h3><p class="font-sans text-[11px] sm:text-xs text-[#8e928f] leading-relaxed">Soon providing dignified homes for elderly and less fortunate members of society — our commitment to housing with heart.</p></div></div></div></div></section><section class="relative py-20 bg-[#0c0e11] border-b border-[#444846]/30"><div class="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-14"><div class="p-6 sm:p-12 bg-[#161a20] border border-[#444846]/40 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center"><div class="lg:col-span-8 space-y-5"><div class="flex flex-wrap items-center gap-3"><span class="font-mono text-xs text-[#e9c349] font-semibold uppercase tracking-wider">Who We Are</span><span class="text-[#8e928f]">·</span><span class="font-mono text-xs text-[#8e928f]">Kemek Enterprise Ltd · A UK Family Property Company</span></div><h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-white font-light leading-tight">A family business built on trust, returns &amp; real homes.</h2><p class="font-sans text-sm sm:text-base text-[#c4c7c5] leading-relaxed font-light">Kemek Enterprise is a UK family-run property company. We work at both ends of the market — securing the right deals for investors and landlords, and creating quality homes for the people who live in them.</p><p class="font-sans text-sm sm:text-base text-[#c4c7c5] leading-relaxed font-light">Whether you want to invest without lifting a finger, sell quickly, source your next property, or simply find somewhere to call home, our team manages the whole process with care, discretion and a long-term view.</p></div><div class="lg:col-span-4 p-6 bg-[#111317] border border-[#444846]/40 space-y-5"><div class="space-y-3"><div class="flex items-center gap-2.5"><svg aria-hidden="true" class="lucide lucide-circle-check w-4 h-4 text-[#e9c349] shrink-0" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg><span class="font-sans text-sm text-white"><span>Six Service Lines</span></span></div><div class="flex items-center gap-2.5"><svg aria-hidden="true" class="lucide lucide-circle-check w-4 h-4 text-[#e9c349] shrink-0" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg><span class="font-sans text-sm text-white"><span>UK Wide Reach</span></span></div><div class="flex items-center gap-2.5"><svg aria-hidden="true" class="lucide lucide-circle-check w-4 h-4 text-[#e9c349] shrink-0" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg><span class="font-sans text-sm text-white"><span>★★★★★ Client Care</span></span></div></div><div class="pt-2 flex flex-col gap-2"><a class="w-full py-2.5 bg-white text-[#111317] font-sans text-xs uppercase tracking-wider font-bold hover:bg-[#e2e2e6] transition-colors text-center block" href="about.html">Our Story</a><a class="w-full py-2.5 border border-[#444846] text-white font-sans text-xs uppercase tracking-wider font-semibold hover:border-white transition-colors text-center block" href="book-a-call.html">Work With Us</a></div></div></div></div></section><section class="relative py-20 md:py-28 bg-[#0c0e11] overflow-hidden border-b border-[#444846]/30" id="portfolios"><div class="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-14"><div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center"><div class="md:col-span-6 relative"><div class="relative border border-[#444846]/40 bg-[#1e2023] p-2"><div aria-label="EA Interiors styled home interior" class="w-full h-[320px] sm:h-[400px] md:h-[520px] object-cover filter contrast-[1.05] kx-img-fallback" role="img"></div><div class="absolute -bottom-6 -right-6 hidden sm:block p-6 smoked-glass max-w-xs border border-[#444846]/50"><p class="font-sans text-[10px] uppercase text-[#e9c349] mb-2 tracking-[0.16em] font-semibold">EA Interiors</p><p class="font-serif text-sm text-[#e2e2e6] italic">"From refurbishment to the final styling, we turn houses into homes."</p></div></div></div><div class="md:col-span-6 md:pl-8 space-y-6 sm:space-y-8 mt-8 md:mt-0"><div class=""><span class="font-sans text-[10px] sm:text-[11px] text-[#8e928f] uppercase tracking-[0.16em] font-semibold block mb-3 sm:mb-4">Home Design &amp; Renovation</span><h2 class="font-serif text-white font-light leading-[1.15] text-3xl sm:text-4xl md:text-5xl">Emmanuella Akua <br/><span class="italic text-[#c4c7c5]">EA Interiors</span></h2></div><p class="font-sans text-[14px] sm:text-[15px] text-[#c4c7c5] leading-relaxed font-light">Many of our homes are designed and renovated by EA Interiors — led by Emmanuella Akua, a home designer and renovator. From refurbishment to the final styling, EA Interiors turns houses into homes that are beautiful to live in and hold their value.</p><div class="space-y-4 sm:space-y-5 pt-2"><div class="pb-3 sm:pb-4 border-b border-[#444846]/20"><h4 class="font-sans text-sm font-semibold text-white mb-1">✦ Home Design</h4><p class="font-sans text-xs sm:text-sm text-[#8e928f] leading-relaxed">Space planning and interior design that makes a house feel like somewhere to belong.</p></div><div class="pb-3 sm:pb-4 border-b border-[#444846]/20"><h4 class="font-sans text-sm font-semibold text-white mb-1">✦ Home Renovation</h4><p class="font-sans text-xs sm:text-sm text-[#8e928f] leading-relaxed">Full renovation and refurbishment, from tired property to polished home.</p></div><div class="pb-3 sm:pb-4 border-b border-[#444846]/20"><h4 class="font-sans text-sm font-semibold text-white mb-1">✦ Refurbishment</h4><p class="font-sans text-xs sm:text-sm text-[#8e928f] leading-relaxed">Quality upgrades and finishes that help a home hold its value.</p></div><div class=""><h4 class="font-sans text-sm font-semibold text-white mb-1">✦ Styling &amp; Staging</h4><p class="font-sans text-xs sm:text-sm text-[#8e928f] leading-relaxed">Interior styling and staging for sale or let, ready for the market.</p></div></div><p class="font-sans text-xs text-[#8e928f]">Emmanuella Akua, Home Designer &amp; Renovator · EA Interiors</p><div class="pt-2"><a class="inline-flex items-center space-x-2 text-white font-sans text-xs sm:text-sm uppercase tracking-[0.14em] font-semibold border-b border-white pb-1 hover:text-[#e9c349] hover:border-[#e9c349] transition-colors text-center" href="services.html#ea-interiors"><span>Discover EA Interiors</span><svg aria-hidden="true" class="lucide lucide-arrow-right w-3.5 h-3.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div></div></section><section class="relative py-24 bg-[#1e2023] border-b border-[#444846]/30 overflow-hidden" id="partner"><div class="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-14 relative z-10"><div class="max-w-3xl space-y-6"><div class=""><span class="font-sans text-[11px] text-[#e9c349] uppercase tracking-[0.16em] font-semibold block mb-3 sm:mb-4">Let’s Talk Property</span><h2 class="font-serif text-white font-light leading-[1.15] text-3xl sm:text-4xl md:text-5xl">Ready to make your next move?</h2><p class="font-sans text-[15px] sm:text-base text-[#c4c7c5] leading-relaxed font-light mt-3 sm:mt-4">Book a free, no-pressure discovery call. Tell us your goals and we’ll show you the simplest way forward.</p></div><div class="pt-4 flex flex-wrap gap-4"><a class="px-8 py-4 bg-white text-[#111317] font-sans text-xs uppercase tracking-[0.14em] font-bold hover:bg-[#e2e2e6] transition-colors text-center" href="book-a-call.html">Book a Discovery Call</a><a class="px-8 py-4 border border-[#444846]/60 text-white font-sans text-xs uppercase tracking-[0.14em] font-semibold hover:border-white transition-colors inline-flex items-center justify-center" href="tel:+447476656712">Call Us Today</a></div></div></div></section></main>
+<footer class="bg-[#0c0e11] border-t border-[#444846]/30 text-[#8e928f]">
+  <div class="w-full px-4 sm:px-6 md:px-14 mx-auto py-12 sm:py-16 max-w-[1440px] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
+    <div class="sm:col-span-2 lg:col-span-5 space-y-6">
+      <div class="flex items-center gap-3">
+        <img alt="Kemek Enterprises logo" class="w-8 h-8 object-contain" src="assets/kemek-logo.png" width="32" height="32" loading="lazy">
+        <span class="font-sans text-sm uppercase tracking-widest text-white font-bold">Kemek Enterprises</span>
+      </div>
+      <p class="font-sans text-xs sm:text-[13px] text-[#c4c7c5] max-w-sm leading-relaxed font-light">A UK family property company — buying, selling, sourcing and managing property, and building homes people are proud of.</p>
+      <div class="pt-2">
+        <a href="book-a-call.html" class="inline-flex items-center gap-2 bg-white text-[#111317] px-4 py-2.5 font-sans text-xs uppercase font-bold tracking-wider hover:bg-[#e2e2e6] transition-colors">Book a Discovery Call <svg aria-hidden="true" class="lucide lucide-arrow-right w-4 h-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+      </div>
+    </div>
+    <div class="lg:col-span-4 space-y-3">
+      <h2 class="font-sans text-[11px] uppercase tracking-[0.16em] font-semibold text-white pb-2">Company &amp; Strategy</h2>
+      <ul class="space-y-2.5 font-sans text-xs">
+          <li><a href="about.html" class="text-[#c4c7c5] hover:text-white transition-colors">About &amp; Generational Vision</a></li>
+          <li><a href="model.html" class="text-[#c4c7c5] hover:text-white transition-colors">5-Step Capital Recycling Engine</a></li>
+          <li><a href="services.html" class="text-[#c4c7c5] hover:text-white transition-colors">6 Income Pillars Architecture</a></li>
+          <li><a href="investors.html" class="text-[#c4c7c5] hover:text-white transition-colors">Investor Relations (Routes A &amp; B)</a></li>
+          <li><a href="deal.html?id=KEM-027" class="text-[#e9c349] hover:text-white transition-colors">KEM-027 Track Record</a></li>
+          <li><a href="book-a-call.html" class="text-[#c4c7c5] hover:text-white transition-colors">Book a Discovery Call</a></li>
+      </ul>
+    </div>
+    <div class="lg:col-span-3 space-y-3">
+      <h2 class="font-sans text-[11px] uppercase tracking-[0.16em] font-semibold text-white pb-2">Get in Touch</h2>
+      <ul class="space-y-2.5 font-sans text-xs">
+          <li><a href="tel:+447476656712" class="text-[#c4c7c5] hover:text-white transition-colors">+44 7476 656712</a></li>
+          <li><a href="mailto:contact@kemekenterprise.com" class="text-[#c4c7c5] hover:text-white transition-colors">contact@kemekenterprise.com</a></li>
+          <li><a href="https://wa.me/447476656712" class="text-[#c4c7c5] hover:text-white transition-colors">WhatsApp</a></li>
+          <li><a href="pipeline.html" class="text-[#c4c7c5] hover:text-white transition-colors">Deal Pipeline</a></li>
+          <li><a href="property-prize-draw.html" class="text-[#c4c7c5] hover:text-white transition-colors">Property Prize Draw</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-[#444846]/20 py-6 mt-8">
+    <div class="w-full px-4 sm:px-6 md:px-14 mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 font-sans text-xs text-[#8e928f] max-w-[1440px] text-center sm:text-left">
+      <p>© 2026 Kemek Enterprise. All rights reserved. A family business.</p>
+      <p class="text-[#8e928f]">Supported by Ten Talents &amp; partners.</p>
+    </div>
+    <div class="w-full px-4 sm:px-6 md:px-14 mx-auto max-w-[1440px] mt-3">
+      <p class="kx-legal font-sans text-[11px] text-[#8e928f] text-center sm:text-left">Kemek Enterprise Ltd · Company no. 16766198 · Indicative figures, not a valuation or financial advice.</p>
+    </div>
+  </div>
+</footer>
+</div>
+<script src="js/site.js" defer></script>
 </body>
 </html>
