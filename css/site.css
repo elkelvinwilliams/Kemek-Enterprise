@@ -55,3 +55,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .kx-strip.kx-dark { background: transparent; overflow: visible; }
 /* css/style.css (loaded on the deal pages) styles bare `footer`; keep the Netlify footer colours */
 body footer { background: #0c0e11; color: #8e928f; }
+
+/* Lease-or-rent callout */
+@media (min-width: 64rem) { .lg\:justify-end { justify-content: flex-end; } }
