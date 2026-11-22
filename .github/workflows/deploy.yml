@@ -48,6 +48,8 @@ jobs:
           [ -d deal-room ] && cp -r deal-room _site/ || true
           cp favicon.svg site.webmanifest robots.txt sitemap.xml _site/ 2>/dev/null || true
           [ -d assets ] && cp -r assets _site/ || true
+          # Hagiazo Homes leasing site (self-contained static site)
+          [ -d leasing ] && cp -r leasing _site/ || true
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
