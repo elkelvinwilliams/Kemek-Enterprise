@@ -44,7 +44,7 @@ const HERO = {
   cards: [
     { id: 'blueprint', label: 'Portfolio Blueprint', img: 'assets/arch-blueprint.jpg', alt: 'Portfolio Blueprint',
       blurb: 'Every home we lease starts as a drawing: layout, compliance checklist, furnishing schedule and rent case, agreed with the owner before a key changes hands.' },
-    { id: 'victorian', label: 'Victorian Let', img: 'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=900&q=75', alt: 'Victorian Let',
+    { id: 'victorian', label: 'Victorian Let', img: 'assets/arch-victorian.jpg', alt: 'Victorian Let',
       blurb: 'Period terraces and semis taken on long company leases, brought up to a compliant, modern standard and let to vetted professional households.' },
     { id: 'spatial', label: 'Spatial Geometry', img: 'assets/arch-spatial.jpg', alt: 'Spatial Geometry',
       blurb: 'Light, storage and flow are what tenants pay for. Our interiors studio re-plans tired layouts so each home lets faster and holds its rent.' },
@@ -52,7 +52,7 @@ const HERO = {
       blurb: 'Fully serviced, furnished stays for relocating professionals, project directors and clinicians, let on corporate terms at a premium to a standard tenancy.' },
     { id: 'turnkey', label: 'Turnkey Let', img: 'assets/arch-terracotta.jpg', alt: 'Turnkey Let',
       blurb: 'Furnished, dressed and photographed to a fixed specification, so a home is ready to occupy the day the lease begins.' },
-    { id: 'refurb', label: 'Adaptive Refurb', img: 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=75', alt: 'Adaptive Refurb',
+    { id: 'refurb', label: 'Adaptive Refurb', img: 'assets/arch-refurb.jpg', alt: 'Adaptive Refurb',
       blurb: 'Compliance-led refurbishment delivered by our own trades: EPC C+, electrical and gas certification, fire safety and licensing, in two to six weeks.' },
     { id: 'family', label: 'Family-Run Discipline', img: 'assets/arch-townhouse.jpg', alt: 'Family-Run Discipline',
       blurb: 'Two generations of the same family sign every lease, pay every landlord and answer every tenant call. We have grown our portfolio, not our bureaucracy.' },
@@ -185,7 +185,7 @@ const CASES = {
   items: [
     {
       id: 'brampton', badge: 'Leased & Occupied', title: 'The Brampton Terraces', meta: 'South Yorkshire // Guaranteed Rent Lease',
-      img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=75',
+      img: 'assets/case-brampton.jpg',
       desc: 'Three-bedroom terrace taken on a five-year company lease from a retiring landlord. Delivered a compliance refresh, new kitchen and full furnishing before letting to a professional household.',
       stats: [['Guaranteed Rent', '£1,150 / mo'], ['Set-Up Spend', '£8,500'], ['Achieved Rent', '£1,650 / mo', true], ['Occupancy', '100% (26 Mos)']],
       tiles: [['Owner Rent', '£1,150'], ['Set-Up Spend', '£8,500'], ['Achieved Rent', '£1,650', true]],
@@ -193,7 +193,7 @@ const CASES = {
     },
     {
       id: 'kingsway', badge: 'Leased // HMO Operation', title: 'Kingsway Manor Co-Living', meta: 'Midlands Corridor // Professional Lets',
-      img: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=75',
+      img: 'assets/case-kingsway.jpg',
       desc: 'Licensed six-room HMO leased for seven years from a portfolio landlord. Rooms furnished and let individually to engineering contractors and hospital staff.',
       stats: [['Guaranteed Rent', '£2,400 / mo'], ['Set-Up Spend', '£14,000'], ['Gross Room Income', '£4,150 / mo', true], ['Net Cashflow', '£1,180 / mo']],
       tiles: [['Owner Rent', '£2,400'], ['Set-Up Spend', '£14,000'], ['Room Income', '£4,150', true]],

@@ -146,17 +146,7 @@ function engineSection() {
   return `<section class="w-full py-16 sm:py-20 md:py-24 px-6 sm:px-10 md:px-12 bg-[#F6F5F2] border-b border-neutral-200" id="engine"><div class="max-w-7xl mx-auto space-y-10 sm:space-y-14"><div class="flex flex-col md:flex-row md:items-end justify-between gap-6"><div class="space-y-2 sm:space-y-3"><span class="text-xs uppercase tracking-[0.25em] font-semibold text-neutral-500 font-mono">${E.eyebrow}</span><h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-medium tracking-tight text-neutral-950">${E.title}</h2></div><p class="text-xs sm:text-sm md:text-base text-neutral-600 max-w-md">${E.intro}</p></div><div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4 relative">${steps}</div><div class="p-5 sm:p-6 md:p-7 rounded-2xl bg-white border border-neutral-200/80 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xs"><div class="flex items-center gap-3 sm:gap-4"><div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-neutral-100 flex items-center justify-center text-neutral-900 shrink-0">${icon('refresh-cw', 'w-5 h-5 text-neutral-900')}</div><div><h4 class="text-sm font-semibold text-neutral-900">${E.noteTitle}</h4><p class="text-xs text-neutral-500 mt-0.5">${E.noteText}</p></div></div><a href="partnership.html" class="text-xs uppercase tracking-widest font-semibold text-neutral-950 hover:underline flex items-center gap-1.5 group shrink-0 cursor-pointer">${E.noteCta}${icon('arrow-right', 'w-4 h-4 transition-transform group-hover:translate-x-1')}</a></div></div></section>`;
 }
 
-const galleryImages = [
-  'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=700&q=70',
-  'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=700&q=70',
-  'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=700&q=70',
-  'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=700&q=70',
-  'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=700&q=70',
-  'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=700&q=70',
-  'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=70',
-  'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=700&q=70',
-  'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=700&q=70',
-];
+const galleryImages = Array.from({ length: 9 }, (_, i) => `assets/gallery-${i + 1}.jpg`);
 const gallerySection = () => `<section class="pg" aria-label="Portfolio gallery"><div class="pg-stage" data-images="${attr(JSON.stringify(galleryImages))}"></div></section>`;
 
 function servicesSection() {
