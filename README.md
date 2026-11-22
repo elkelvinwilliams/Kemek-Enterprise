@@ -68,3 +68,25 @@ Supported by committed investment partners, including **Ten Talents Bank** as a 
 
 ---
 A family business. © 2026 Kemek Enterprise.
+
+## Leasing site (`leasing/`)
+A second, self-contained static site under `leasing/` — a replica of the Hagiazo Homes design
+(hagiazohomes.netlify.app) re-focused on leasing: guaranteed-rent company leases, managed
+lettings, professional stays, block leases and supported-housing leases. It shares nothing with
+the Kemek pages above and can be deployed on its own (Netlify, GitHub Pages at `/leasing/`, etc.).
+
+| File | Purpose |
+|------|---------|
+| `leasing/index.html` | Overview — hero, standard, 5-step lease cycle, services, who we help, partnership models + rent estimator, case studies, backed by, testimonials, FAQ, contact |
+| `leasing/engine.html` | The 5-Step Lease Cycle — stats, interactive phase breakdown, self-managed vs Hagiazo table |
+| `leasing/services.html` | Six core operational areas, EA Interiors studio, strengths |
+| `leasing/partnership.html` | Guaranteed Rent Landlord / Portfolio Income Partner, estimator, security protocols, how rent is secured |
+| `leasing/track-record.html` | Case studies with income-breakdown modals, portfolio stats |
+| `leasing/lease-pipeline.html` | Homes under review for lease — cards + sortable comparison table |
+| `leasing/faq.html` | Searchable, filterable FAQ, document vault |
+| `leasing/contact.html` | Inquiry form (opens a pre-filled email), contact cards |
+
+- Copy lives in `tools/leasing-content.cjs`; markup in `tools/build-leasing.cjs`. Edit, then `npm run build:leasing`.
+- `leasing/css/hagiazo.css` is the reference site's compiled Tailwind v4 stylesheet (classes are used verbatim); `leasing/css/site.css` holds the few additions.
+- `leasing/js/site.js` provides the mobile menu, hero cards, 3D gallery, filters, FAQ accordion, rent estimator, modals, phase tabs, form and table sorting (no framework).
+- Forms open the visitor's email client addressed to the contact address in `leasing-content.cjs`; swap in a form service if preferred.
