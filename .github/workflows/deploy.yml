@@ -38,7 +38,7 @@ jobs:
       - name: Assemble site
         run: |
           mkdir -p _site
-          cp index.html services.html about.html contact.html pipeline.html deal.html property-prize-draw.html _site/
+          cp index.html services.html about.html contact.html book-a-call.html investors.html model.html pipeline.html deal.html property-prize-draw.html _site/
           cp -r css js _site/
           # Deal Pipeline: only the PUBLIC dataset is ever published; the private one is git-ignored
           mkdir -p _site/data _site/admin

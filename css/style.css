@@ -956,3 +956,198 @@ footer a:hover { color: var(--gold); }
 .mini-deal__foot { display: flex; align-items: center; gap: 0.6rem; margin-top: 0.8rem; font-size: 0.68rem; color: var(--muted); flex-wrap: wrap; }
 .na { color: #8E2E22; font-family: 'Jost', sans-serif; font-size: 0.78rem; font-style: italic; font-weight: 400; }
 .deal-kv dd .na { font-size: 0.85rem; }
+
+/* ════════════════════════════════════════════════════════════════════════ */
+/* ─── Netlify look — dark theme for the pipeline, deal & prize-draw pages ── */
+/*     Scoped to body.kx-dark so the admin tools keep their light theme.     */
+/* ════════════════════════════════════════════════════════════════════════ */
+.kx-dark {
+  --accent:       #e9c349;
+  --accent-hover: #f2d675;
+  --gold:         #e9c349;
+  --gold-soft:    #f2d675;
+  --label:        #8e928f;
+  --ink:          #ffffff;
+  --navy:         #111317;
+  --deep:         #0c0e11;
+  --graphite:     #444846;
+  --stone:        #0c0e11;
+  --cream:        #111317;
+  --text:         #e2e2e6;
+  --muted:        #c4c7c5;
+  --border:       rgba(68, 72, 70, 0.45);
+  --card:         rgba(26, 28, 31, 0.9);
+  --panel:        #161a20;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #111317;
+  color: #e2e2e6;
+  overflow-x: hidden;
+}
+.kx-dark ::selection { background: #fff; color: #090a0d; }
+.kx-dark .font-serif, .kx-dark .deal-kv dd, .kx-dark .deal-stats b, .kx-dark .mini-deal dd,
+.kx-dark .calc-table tr.strong td { font-family: "Newsreader", Georgia, serif; font-weight: 300; }
+.kx-dark .font-sans, .kx-dark .deal-kv dd small, .kx-dark .mini-deal dd small, .kx-dark .deal-link, .kx-dark .conf,
+.kx-dark .calc-field input, .kx-dark .calc-table tr.strong th, .kx-dark .na { font-family: "Plus Jakarta Sans", sans-serif; }
+.kx-dark .font-mono { font-family: "JetBrains Mono", monospace; }
+.kx-dark .text-ink { color: #fff; }
+.kx-dark h1.font-semibold, .kx-dark h2.font-semibold { font-weight: 300; }
+.kx-dark ::-webkit-scrollbar-track { background: #111317; }
+.kx-dark footer { background: #0c0e11; color: #8e928f; }
+
+/* Section labels & accent line */
+.kx-dark .section-label { font-size: 11px; letter-spacing: 0.16em; color: #e9c349; }
+.kx-dark .accent-line { background: #e9c349; }
+
+/* Buttons — white primary / outlined secondary, square corners as on Netlify */
+.kx-dark .btn-primary, .kx-dark .btn-ink {
+  background: #fff; color: #111317; border: 1px solid #fff; font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; padding: 0.85rem 1.5rem;
+}
+.kx-dark .btn-primary:hover, .kx-dark .btn-ink:hover { background: #e2e2e6; color: #111317; border-color: #e2e2e6; }
+.kx-dark .btn-outline, .kx-dark .btn-outline-dark {
+  background: transparent; color: #fff; border: 1px solid #444846; font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; padding: 0.85rem 1.5rem;
+}
+.kx-dark .btn-outline:hover, .kx-dark .btn-outline-dark:hover { background: transparent; color: #fff; border-color: #fff; }
+.kx-dark .btn-primary::after, .kx-dark .btn-ink::after, .kx-dark .btn-outline::after, .kx-dark .btn-outline-dark::after { display: none; }
+
+/* Filters & form fields */
+.kx-dark .form-label { color: #8e928f; font-size: 10px; letter-spacing: 0.14em; }
+.kx-dark .form-field { background: #1e2023; border: 1px solid rgba(68,72,70,0.5); color: #fff; font-family: "Plus Jakarta Sans", sans-serif; }
+.kx-dark .form-field:focus { border-color: #fff; box-shadow: none; }
+.kx-dark .form-field::placeholder { color: #8e928f; }
+.kx-dark .filter-btn { border: 1px solid rgba(68,72,70,0.5); background: #111317; color: #c4c7c5; font-family: "Plus Jakarta Sans", sans-serif; font-weight: 600; }
+.kx-dark .filter-btn:hover { border-color: #fff; color: #fff; }
+.kx-dark .filter-btn.active { background: #fff; border-color: #fff; color: #111317; }
+
+/* Deal cards — Netlify pipeline card: flat panel, mono id chip, outlined stage chip */
+.kx-dark .deal-card { background: var(--card); border: 1px solid rgba(68,72,70,0.35); }
+.kx-dark .deal-card:hover { transform: none; box-shadow: 0 25px 50px -12px rgba(0,0,0,0.4); border-color: rgba(255,255,255,0.6); }
+.kx-dark .deal-card__media { aspect-ratio: auto; background: none !important; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; padding: 1.5rem 1.5rem 0; }
+.kx-dark .deal-card__media::before, .kx-dark .deal-card__media::after { display: none !important; }
+.kx-dark .deal-card__media .deal-card__id, .kx-dark .deal-card__media .deal-badge { position: static !important; }
+.kx-dark .deal-card__media .deal-badge[style] { order: 3; flex-basis: 100%; width: max-content; max-width: max-content; background: transparent !important; border: 0; padding: 0; color: #e9c349 !important; }
+.kx-dark .deal-card__id { background: #111317; border: 1px solid rgba(68,72,70,0.5); color: #e9c349; font-family: "JetBrains Mono", monospace; font-size: 10px; letter-spacing: 0.05em; padding: 4px 10px; }
+.kx-dark .deal-card__body { padding: 1rem 1.5rem 1.5rem; }
+.kx-dark .deal-card__body .section-label { color: #8e928f; font-size: 11px; letter-spacing: 0.14em; font-weight: 500; }
+.kx-dark .deal-card h3 { font-weight: 300; color: #fff; }
+.kx-dark .deal-card__area { color: #c4c7c5; font-size: 0.75rem; }
+.kx-dark .deal-kv { border-top-color: rgba(68,72,70,0.2); }
+.kx-dark .deal-kv dt, .kx-dark .deal-stats span, .kx-dark .mini-deal dt { color: #8e928f; font-size: 10px; letter-spacing: 0.05em; }
+.kx-dark .deal-kv dd { color: #fff; }
+.kx-dark .deal-kv dd small, .kx-dark .deal-stats small, .kx-dark .mini-deal dd small { color: #e9c349; }
+.kx-dark .deal-card__note { color: #8e928f; font-style: normal; font-size: 11px; }
+.kx-dark .deal-card__note b[style] { color: #c4c7c5 !important; font-weight: 500; }
+.kx-dark .deal-kv dd.neg, .kx-dark .neg { color: #f08a6c; }
+.kx-dark .na { color: #f0a08a; }
+
+/* Stage & confidence chips */
+.kx-dark .deal-badge { background: #111317; border: 1px solid rgba(68,72,70,0.5); color: #fff; font-family: "Plus Jakarta Sans", sans-serif; font-size: 10px; letter-spacing: 0.05em; padding: 4px 10px; }
+.kx-dark .stage-short { color: #e9c349; border-color: rgba(233,195,73,0.5); }
+.kx-dark .stage-go { background: #e9c349; color: #111317; border-color: #e9c349; }
+.kx-dark .stage-passed { color: #8e928f; }
+.kx-dark .conf { background: #111317; border: 1px solid rgba(68,72,70,0.5); color: #fff; padding: 0.45rem 0.75rem; font-size: 0.72rem; font-weight: 400; letter-spacing: 0.05em; }
+.kx-dark .conf-high { color: #fff; }
+.kx-dark .conf-med { color: #fff; }
+.kx-dark .conf-low { color: #f0a08a; border-color: rgba(240,160,138,0.45); }
+
+/* Comparison table */
+.kx-dark .compare-wrap { background: #161a20; border: 1px solid rgba(68,72,70,0.4); }
+.kx-dark .compare-table th { color: #8e928f; border-bottom: 1px solid #444846; }
+.kx-dark .compare-table td { border-bottom: 1px solid rgba(68,72,70,0.25); color: #e2e2e6; }
+.kx-dark .compare-table td small { color: #8e928f; }
+.kx-dark .compare-table tr:hover td { background: #1e2023; }
+
+/* Calculator */
+.kx-dark .calc-group { background: #161a20; border: 1px solid rgba(68,72,70,0.4); }
+.kx-dark .calc-group legend { color: #e9c349; }
+.kx-dark .calc-field { color: #e2e2e6; }
+.kx-dark .calc-field span em { color: #8e928f; }
+.kx-dark .calc-field input { background: #1e2023; border: 1px solid rgba(233,195,73,0.35); color: #fff; }
+.kx-dark .calc-field input:focus { border-color: #fff; }
+.kx-dark .calc-field.is-tbd input { background: #2a1d1b; border-color: rgba(240,138,108,0.55); }
+.kx-dark .calc-field span b { background: rgba(240,138,108,0.15); color: #f0a08a; }
+.kx-dark .calc-tbd { background: rgba(240,138,108,0.08); border-left-color: #f08a6c; color: #f3c2b4; }
+.kx-dark .calc-table { background: #161a20; border: 1px solid rgba(68,72,70,0.4); }
+.kx-dark .calc-table th, .kx-dark .calc-table td { color: #e2e2e6; border-bottom-color: rgba(68,72,70,0.25); }
+.kx-dark .calc-table thead th { color: #8e928f; border-bottom: 1px solid #444846; }
+.kx-dark .calc-table tr.strong th, .kx-dark .calc-table tr.strong td { background: #1e2023; color: #fff; }
+.kx-dark .calc-defs { color: #8e928f; }
+
+/* Deal detail */
+.kx-dark .kx-deal-hero .section-label { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.kx-dark .kx-deal-hero h1 { font-weight: 300; line-height: 1.15; }
+.kx-dark .kx-deal-hero p { margin-left: 0; color: #c4c7c5; }
+.kx-dark .deal-stats { background: rgba(68,72,70,0.35); border-color: rgba(68,72,70,0.35); }
+.kx-dark .deal-stats > div { background: #161a20; }
+.kx-dark .deal-stats b { color: #fff; }
+.kx-dark .deal-stats small { color: #c4c7c5; }
+.kx-dark .deal-basis { color: #c4c7c5; }
+.kx-dark .deal-basis b { color: #fff; }
+
+/* Drawer, modal & evidence */
+.kx-dark .pl-overlay { background: rgba(0,0,0,0.6); }
+.kx-dark .pl-modal, .kx-dark .pl-drawer { background: #111317; border: 1px solid rgba(68,72,70,0.5); }
+.kx-dark .pl-panel__head { border-bottom: 1px solid #444846; }
+.kx-dark .pl-close { border: 1px solid #444846; color: #fff; }
+.kx-dark .pl-close:hover { border-color: #fff; background: transparent; }
+.kx-dark .ev-list .ev-row { border-bottom-color: rgba(68,72,70,0.3); }
+.kx-dark .ev-list dd a { color: #e9c349; }
+.kx-dark .ev-comps td { border-bottom-color: rgba(68,72,70,0.3); }
+.kx-dark .ev-gate { background: #1e2023; border: 1px solid rgba(233,195,73,0.4); color: #c4c7c5; }
+
+/* Services — live pipeline strip */
+.kx-dark .mini-deal { background: #111317; border: 1px solid rgba(68,72,70,0.4); border-top: 2px solid #e9c349; color: #e2e2e6; }
+.kx-dark .mini-deal:hover { border-color: rgba(255,255,255,0.6); border-top-color: #e9c349; }
+.kx-dark .mini-deal__id { color: #e9c349; font-family: "JetBrains Mono", monospace; letter-spacing: 0.05em; }
+.kx-dark .mini-deal b { color: #fff; font-weight: 300; }
+.kx-dark .mini-deal__meta, .kx-dark .mini-deal__foot { color: #8e928f; }
+.kx-dark .mini-deal dl { border-top-color: rgba(68,72,70,0.3); }
+.kx-dark .mini-deal dd { color: #fff; }
+
+/* Investor room: the gate is themed; the unlocked room keeps the light document
+   colours it was written for, whatever markup the room file holds. */
+.kx-dark #investor-gate { background: #161a20 !important; border: 1px solid rgba(233,195,73,0.4) !important; }
+.kx-dark #investor-gate p { color: #c4c7c5 !important; }
+.kx-dark #investor-pass { background: #1e2023; color: #fff; border: 1px solid rgba(68,72,70,0.6) !important; font-family: "Plus Jakarta Sans", sans-serif !important; }
+.kx-dark #investor-pass:focus { outline: 2px solid #e9c349; outline-offset: 2px; border-color: #fff !important; }
+.kx-dark #investor-err { color: #f0a08a !important; }
+.kx-dark #investor-content:not(:empty) {
+  --accent: #B8893B; --accent-hover: #C8A24B; --gold: #C8A24B; --gold-soft: #E3C988; --label: #7E8794;
+  --ink: #0C1F38; --navy: #0A1A30; --deep: #050D1A; --graphite: #33415A; --stone: #ECE9E2;
+  --cream: #F8F6F1; --text: #15202E; --muted: #5E6B7A; --border: #E2DED5;
+  background: #F8F6F1; color: #15202E; padding: clamp(1rem, 3vw, 2rem); margin-top: 1rem;
+  font-family: 'Jost', system-ui, sans-serif;
+}
+.kx-dark #investor-content .text-ink { color: #0C1F38; }
+.kx-dark #investor-content .font-serif { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; }
+.kx-dark #investor-content .section-label { color: var(--label); font-size: 0.68rem; letter-spacing: 0.24em; }
+.kx-dark #investor-content img { max-width: 100%; height: auto; }
+
+/* Page heroes (prize draw keeps its original hero markup) */
+.kx-dark .page-hero { padding-top: 5rem; }
+.kx-dark .page-hero-bg { background: linear-gradient(180deg, #1b1e23 0%, #111317 100%); }
+
+/* ─── Phone overflow fix: nothing may be wider than the viewport ─────────── */
+.kx-dark .hero-aurora { inset: 0; }                                  /* was -25% — it pushed the page sideways */
+.kx-dark .calc, .kx-dark .calc__inputs, .kx-dark .calc__output, .kx-dark #deal-calc { min-width: 0; max-width: 100%; }
+.kx-dark .calc__inputs-head { flex-wrap: wrap; gap: 0.5rem; }
+.kx-dark .calc-field { grid-template-columns: minmax(0, 1fr) 96px; }
+.kx-dark .calc-field span { min-width: 0; overflow-wrap: anywhere; }
+.kx-dark .calc__output { overflow-x: auto; }
+.kx-dark .deal-actions { min-width: 0; }
+.kx-dark .deal-actions > * { max-width: 100%; white-space: normal; }
+.kx-dark .deal-link { white-space: normal; overflow-wrap: anywhere; }
+.kx-dark #investor-form > * { min-width: 0; }
+.kx-dark #investor-pass { min-width: 0 !important; flex: 1 1 12rem; }
+.kx-dark #deal-hero, .kx-dark #deal-detail, .kx-dark #investor-content { overflow-wrap: anywhere; }
+.kx-dark #investor-content { overflow-x: auto; }
+@media (max-width: 480px) {
+  .kx-dark .deal-stats { grid-template-columns: minmax(0, 1fr); }
+  .kx-dark .calc-table { font-size: 0.74rem; }
+  .kx-dark .calc-table th, .kx-dark .calc-table td { padding: 0.45rem 0.5rem; }
+  .kx-dark .filter-row .filter-btn { padding: 0.4rem 0.7rem; }
+  .kx-dark .flex.gap-4.items-end { flex-wrap: wrap; }
+  .kx-dark #deal-search { min-width: 0 !important; width: 100%; }
+  .kx-dark .btn-primary, .kx-dark .btn-ink, .kx-dark .btn-outline, .kx-dark .btn-outline-dark { white-space: normal; max-width: 100%; justify-content: center; text-align: center; }
+}

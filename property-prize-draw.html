@@ -1,19 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB" class="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="A premium UK property opportunity by Kemek Enterprise — not yet open.">
   <title>Property Prize Draw | Kemek Enterprise</title>
+  <link rel="stylesheet" href="css/kemek.css">
   <link rel="stylesheet" href="css/tailwind.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..600;1,6..72,200..400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="icon" href="assets/kemek-logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/kemek-logo.png">
   <link rel="manifest" href="site.webmanifest">
-  <meta name="theme-color" content="#0A1A30">
+  <meta name="theme-color" content="#111317">
   
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Kemek Enterprise">
@@ -25,44 +27,43 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="robots" content="noindex, nofollow">
 </head>
-<body class="font-sans bg-cream text-ink">
+<body class="kx-dark bg-[#111317] text-[#e2e2e6] font-sans selection:bg-white selection:text-[#090A0D] min-h-screen">
+<a href="#pd-main" class="kx-skip">Skip to content</a>
 
   <!-- ═══ NAVIGATION ════════════════════════════════════════════════════════ -->
-  <nav id="site-nav" aria-label="Main navigation">
-    <div class="max-w-7xl mx-auto px-6 lg:px-12">
-      <div class="flex items-center justify-between h-20">
-        <a href="index.html" class="nav-mark" aria-label="Kemek Enterprise home">
-          <span class="monogram" aria-hidden="true">K</span>
-          <span class="wordmark">KEMEK<span class="wordmark-sub">Enterprise</span></span>
-        </a>
-        <div class="hidden md:flex items-center gap-8" role="list">
-          <a href="index.html"    data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide transition-colors py-2" role="listitem">Home</a>
-          <a href="services.html" data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide transition-colors py-2" role="listitem">Services</a>
-          <a href="pipeline.html" data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide transition-colors py-2" role="listitem">Deal Pipeline</a>
-          <a href="about.html"    data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide transition-colors py-2" role="listitem">About</a>
-          <a href="contact.html"  data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide transition-colors py-2" role="listitem">Contact</a>
-        </div>
-        <div class="flex items-center gap-4">
-          <a href="contact.html#book" class="btn-primary !hidden sm:!inline-flex text-sm px-5 py-2.5">Book a Call</a>
-          <button id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"
-                  class="md:hidden text-white p-2 -mr-2 min-w-[44px] min-h-[44px] flex items-center justify-center">
-            <svg id="menu-icon-open" xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5"/></svg>
-            <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" class="hidden" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
-          </button>
-        </div>
-      </div>
-      <div id="mobile-menu" role="navigation" aria-label="Mobile menu">
-        <div class="pb-6 pt-2 flex flex-col gap-1 border-t border-white/10">
-          <a href="index.html"    data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide py-3 px-1 transition-colors">Home</a>
-          <a href="services.html" data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide py-3 px-1 transition-colors">Services</a>
-          <a href="pipeline.html" data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide py-3 px-1 transition-colors">Deal Pipeline</a>
-          <a href="about.html"    data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide py-3 px-1 transition-colors">About</a>
-          <a href="contact.html"  data-nav-link class="text-white/65 hover:text-white text-sm tracking-wide py-3 px-1 transition-colors">Contact</a>
-          <a href="contact.html#book" class="btn-primary text-center mt-3">Book a Discovery Call</a>
-        </div>
-      </div>
+<header id="kx-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 ease-out bg-gradient-to-b from-black/60 via-black/20 to-transparent border-b border-white/10">
+  <div class="w-full px-4 sm:px-6 md:px-12 mx-auto flex items-center justify-between gap-3 sm:gap-6 lg:gap-10 h-20 max-w-[1440px]">
+    <a class="flex items-center gap-3 group shrink-0 select-none mr-2" href="index.html" aria-label="Kemek Enterprises — home">
+      <img alt="Kemek Enterprises logo" class="w-9 h-9 object-contain transition-opacity duration-200 group-hover:opacity-80" src="assets/kemek-logo.png" width="36" height="36">
+      <span class="hidden sm:inline font-sans text-[15px] sm:text-[16px] uppercase tracking-wider text-white font-bold whitespace-nowrap">Kemek Enterprises</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-4 lg:gap-6 2xl:gap-8 shrink-0" aria-label="Main navigation">
+      <a href="index.html" class="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] transition-colors duration-200 whitespace-nowrap text-[#c4c7c5] hover:text-white">Home</a>
+      <a href="about.html" class="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] transition-colors duration-200 whitespace-nowrap text-[#c4c7c5] hover:text-white">About</a>
+      <a href="services.html" class="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] transition-colors duration-200 whitespace-nowrap text-[#c4c7c5] hover:text-white">Services</a>
+      <a href="pipeline.html" class="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] transition-colors duration-200 whitespace-nowrap text-[#c4c7c5] hover:text-white">Deal Pipeline</a>
+      <a href="contact.html" class="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] transition-colors duration-200 whitespace-nowrap text-[#c4c7c5] hover:text-white">Contact</a>
+      <a href="book-a-call.html" class="font-sans text-[11px] font-semibold uppercase tracking-[0.14em] transition-colors duration-200 whitespace-nowrap bg-white text-[#111317] px-4 py-2 hover:bg-[#e2e2e6]">Book a Call</a>
+    </nav>
+    <div class="flex items-center space-x-1.5 sm:space-x-3 shrink-0">
+      <a href="investors.html" class="inline-flex items-center justify-center px-3 sm:px-4 py-2 bg-white text-[#111317] font-sans text-[11px] uppercase tracking-wider font-bold hover:bg-[#e2e2e6] transition-colors duration-200 whitespace-nowrap"><span class="hidden sm:inline">Invest With Us</span><span class="sm:hidden">Invest</span></a>
+      <button id="kx-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="kx-mobile-menu" class="lg:hidden p-2 text-white border border-[#444846]/50 hover:border-white transition-colors">
+        <svg aria-hidden="true" data-icon="open" class="lucide lucide-menu w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M4 12h16"></path><path d="M4 18h16"></path><path d="M4 6h16"></path></svg>
+        <svg aria-hidden="true" data-icon="close" hidden class="lucide lucide-x w-5 h-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+      </button>
     </div>
-  </nav>
+  </div>
+  <div id="kx-mobile-menu" hidden class="lg:hidden bg-[#111317] border-b border-[#444846]/40 px-6 py-6 space-y-4">
+    <div class="flex flex-col space-y-3">
+      <a href="index.html" class="block text-left py-2 text-sm uppercase tracking-widest font-sans border-b border-[#444846]/20 text-[#c4c7c5]">Home</a>
+      <a href="about.html" class="block text-left py-2 text-sm uppercase tracking-widest font-sans border-b border-[#444846]/20 text-[#c4c7c5]">About</a>
+      <a href="services.html" class="block text-left py-2 text-sm uppercase tracking-widest font-sans border-b border-[#444846]/20 text-[#c4c7c5]">Services</a>
+      <a href="pipeline.html" class="block text-left py-2 text-sm uppercase tracking-widest font-sans border-b border-[#444846]/20 text-[#c4c7c5]">Deal Pipeline</a>
+      <a href="contact.html" class="block text-left py-2 text-sm uppercase tracking-widest font-sans border-b border-[#444846]/20 text-[#c4c7c5]">Contact</a>
+    </div>
+    <a href="book-a-call.html" class="block text-center w-full py-3 bg-white text-[#111317] font-sans text-xs uppercase tracking-[0.14em] font-bold hover:bg-[#e2e2e6] transition-colors">Book a Discovery Call</a>
+  </div>
+</header>
 
   <main id="pd-main">
 <header class="page-hero page-hero-bg px-6">
@@ -122,58 +123,56 @@
     <div class="pl-panel__head"><div><h3 id="pl-drawer-title" class="font-serif text-2xl text-ink" data-title></h3><p class="text-sm" style="color:var(--muted)" data-sub></p></div><button class="pl-close" data-close aria-label="Close">✕</button></div>
     <div class="pl-panel__body" data-body></div>
   </aside>
-
-  <!-- ═══ FOOTER ════════════════════════════════════════════════════════════ -->
-  <footer class="pt-20 pb-10 px-6 lg:px-12">
-    <div class="max-w-7xl mx-auto">
-      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 pb-14 border-b border-white/10">
-        <div class="lg:col-span-1">
-          <a href="index.html" class="nav-mark mb-5" aria-label="Kemek Enterprise home">
-            <span class="monogram" aria-hidden="true">K</span>
-            <span class="wordmark">KEMEK<span class="wordmark-sub">Enterprise</span></span>
-          </a>
-          <p class="text-sm text-white/45 leading-relaxed">A UK family property company — buying, selling, sourcing and managing property, and building homes people are proud of.</p>
-        </div>
-        <div>
-          <h3 class="text-white text-sm font-semibold tracking-wider uppercase mb-4">Explore</h3>
-          <ul class="space-y-2.5 text-sm">
-            <li><a href="index.html" class="text-white/50">Home</a></li>
-            <li><a href="services.html" class="text-white/50">Services</a></li>
-            <li><a href="pipeline.html" class="text-white/50">Deal Pipeline</a></li>
-            <li><a href="about.html" class="text-white/50">About</a></li>
-            <li><a href="contact.html" class="text-white/50">Contact</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3 class="text-white text-sm font-semibold tracking-wider uppercase mb-4">Services</h3>
-          <ul class="space-y-2.5 text-sm">
-            <li><a href="services.html" class="text-white/50">Buy &amp; Sell</a></li>
-            <li><a href="services.html" class="text-white/50">Rent-to-Rent</a></li>
-            <li><a href="services.html#sourcing" class="text-white/50">Property Sourcing</a></li>
-            <li><a href="services.html" class="text-white/50">Contractor Stays</a></li>
-            <li><a href="services.html#interiors" class="text-white/50">EA Interiors</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3 class="text-white text-sm font-semibold tracking-wider uppercase mb-4">Get in Touch</h3>
-          <ul class="space-y-2.5 text-sm">
-            <li><a href="tel:+447476656712" class="text-white/50">+44 7476 656712</a></li>
-            <li><a href="mailto:contact@kemekenterprise.com" class="text-white/50">contact@kemekenterprise.com</a></li>
-            <li><a href="https://wa.me/447476656712" class="text-white/50">WhatsApp Us</a></li>
-            <li class="text-white/40">United Kingdom</li>
-          </ul>
-        </div>
+<div class="kx-page-note border-t border-[#444846]/30 bg-[#0c0e11]"><div class="w-full max-w-[1440px] mx-auto px-4 sm:px-6 md:px-14 py-5 font-sans text-xs text-[#8e928f] flex flex-col sm:flex-row gap-2 sm:items-center justify-between"><p>Indicative figures only — not valuations, not advice, not an offer to the public.</p></div></div>
+<footer class="bg-[#0c0e11] border-t border-[#444846]/30 text-[#8e928f]">
+  <div class="w-full px-4 sm:px-6 md:px-14 mx-auto py-12 sm:py-16 max-w-[1440px] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
+    <div class="sm:col-span-2 lg:col-span-5 space-y-6">
+      <div class="flex items-center gap-3">
+        <img alt="Kemek Enterprises logo" class="w-8 h-8 object-contain" src="assets/kemek-logo.png" width="32" height="32" loading="lazy">
+        <span class="font-sans text-sm uppercase tracking-widest text-white font-bold">Kemek Enterprises</span>
       </div>
-      <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 text-xs text-white/35">
-        <p>© 2026 Kemek Enterprise. All rights reserved. A family business.</p>
-        <p>Indicative figures only — not valuations, not advice, not an offer to the public.</p>
+      <p class="font-sans text-xs sm:text-[13px] text-[#c4c7c5] max-w-sm leading-relaxed font-light">A UK family property company — buying, selling, sourcing and managing property, and building homes people are proud of.</p>
+      <div class="pt-2">
+        <a href="book-a-call.html" class="inline-flex items-center gap-2 bg-white text-[#111317] px-4 py-2.5 font-sans text-xs uppercase font-bold tracking-wider hover:bg-[#e2e2e6] transition-colors">Book a Discovery Call <svg aria-hidden="true" class="lucide lucide-arrow-right w-4 h-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
       </div>
     </div>
-  </footer>
+    <div class="lg:col-span-4 space-y-3">
+      <h2 class="font-sans text-[11px] uppercase tracking-[0.16em] font-semibold text-white pb-2">Company &amp; Strategy</h2>
+      <ul class="space-y-2.5 font-sans text-xs">
+          <li><a href="about.html" class="text-[#c4c7c5] hover:text-white transition-colors">About &amp; Generational Vision</a></li>
+          <li><a href="model.html" class="text-[#c4c7c5] hover:text-white transition-colors">5-Step Capital Recycling Engine</a></li>
+          <li><a href="services.html" class="text-[#c4c7c5] hover:text-white transition-colors">6 Income Pillars Architecture</a></li>
+          <li><a href="investors.html" class="text-[#c4c7c5] hover:text-white transition-colors">Investor Relations (Routes A &amp; B)</a></li>
+          <li><a href="deal.html?id=KEM-027" class="text-[#e9c349] hover:text-white transition-colors">KEM-027 Track Record</a></li>
+          <li><a href="book-a-call.html" class="text-[#c4c7c5] hover:text-white transition-colors">Book a Discovery Call</a></li>
+      </ul>
+    </div>
+    <div class="lg:col-span-3 space-y-3">
+      <h2 class="font-sans text-[11px] uppercase tracking-[0.16em] font-semibold text-white pb-2">Get in Touch</h2>
+      <ul class="space-y-2.5 font-sans text-xs">
+          <li><a href="tel:+447476656712" class="text-[#c4c7c5] hover:text-white transition-colors">+44 7476 656712</a></li>
+          <li><a href="mailto:contact@kemekenterprise.com" class="text-[#c4c7c5] hover:text-white transition-colors">contact@kemekenterprise.com</a></li>
+          <li><a href="https://wa.me/447476656712" class="text-[#c4c7c5] hover:text-white transition-colors">WhatsApp</a></li>
+          <li><a href="pipeline.html" class="text-[#c4c7c5] hover:text-white transition-colors">Deal Pipeline</a></li>
+          <li><a href="property-prize-draw.html" class="text-[#c4c7c5] hover:text-white transition-colors">Property Prize Draw</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-[#444846]/20 py-6 mt-8">
+    <div class="w-full px-4 sm:px-6 md:px-14 mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 font-sans text-xs text-[#8e928f] max-w-[1440px] text-center sm:text-left">
+      <p>© 2026 Kemek Enterprise. All rights reserved. A family business.</p>
+      <p class="text-[#8e928f]">Supported by Ten Talents &amp; partners.</p>
+    </div>
+    <div class="w-full px-4 sm:px-6 md:px-14 mx-auto max-w-[1440px] mt-3">
+      <p class="kx-legal font-sans text-[11px] text-[#8e928f] text-center sm:text-left">Kemek Enterprise Ltd · Company no. 16766198 · Indicative figures, not a valuation or financial advice.</p>
+    </div>
+  </div>
+</footer>
 
   <script src="data/pipeline.public.js"></script>
   <script src="js/pipeline-engine.js"></script>
   <script src="js/main.js" defer></script>
+  <script src="js/site.js" defer></script>
   <script src="js/pipeline-ui.js" defer></script>
 </body>
 </html>
