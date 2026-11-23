@@ -4,6 +4,7 @@ One line per correction or stage decision. The full entry (with private evidence
 
 | Date | Deal | PR | Entry |
 |---|---|---|---|
+| 2026-11-23 | KEM-072 | #80 | Value changed to the director's view from Zoopla's automated estimate for the house: £80k / £89k / £98k (Zoopla rates it medium confidence; an automated estimate, not a valuation). Kemek's reading of the local evidence (£65k / £75k / £85k) kept beside it. Confidence unchanged (Low–Medium). |
 | 2026-11-23 | KEM-072 | #79 | New record at Screening: two-bed terraced house in Peterlee, County Durham, presented ready to let (SR8), £55,000 guide · closing 24 Nov 2026. Kemek's analytical resale range £65k / £75k / £85k; confidence Low–Medium. Tax basis SDLT_RES_HIGHER. |
 | 2026-11-23 | KEM-071 | #79 | New record at Screening: three-bed stone coach house with courtyard in the centre of Rothbury, Northumberland (NE65), £177,000 guide · closing 24 Nov 2026. Kemek's analytical resale range £210k / £240k / £270k; confidence Low. Tax basis SDLT_RES_HIGHER. |
 | 2026-11-23 | KEM-070 | #79 | New record at Screening: three-bed semi-detached house in Kelloe, County Durham (DH6), £65,000 guide · closing 24 Nov 2026. Kemek's analytical resale range £85k / £100k / £115k; confidence Low. Tax basis SDLT_RES_HIGHER. |

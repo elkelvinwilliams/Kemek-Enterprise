@@ -305,6 +305,11 @@ window.KEMEK_PIPELINE = {
   {
    "date": "2026-11-23",
    "deal": "KEM-072",
+   "pr": "#80"
+  },
+  {
+   "date": "2026-11-23",
+   "deal": "KEM-072",
    "pr": "#79"
   },
   {
@@ -3155,7 +3160,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-072",
-   "value_source": "Kemek's analytical range, 23 Nov 2026, with vacant possession: £65k / £75k / £85k · evidence: houses in the same postcode sold for £90,000 (Jun 2024) and £71,500 (Mar 2023), and another for about £64,000–£74,000 (early 2023; records differ) · reported in good condition and ready to let · tenure not stated, so check the legal pack for a lease; occupancy to confirm",
+   "value_source": "Director's view, 23 Nov 2026: £80k / £89k / £98k from Zoopla's automated estimate for the house (£89,000; range £80k–£98k; Zoopla rates it medium confidence) · evidence beside it: houses in the same postcode sold for £90,000 (Jun 2024) and £71,500 (Mar 2023), and another for about £64,000–£74,000 (early 2023; records differ); Kemek's reading of the local evidence £65k–£85k · reported in good condition and ready to let · tenure not stated, so check the legal pack for a lease; occupancy to confirm",
    "headline": "Two-bed terraced house in Peterlee, County Durham, presented ready to let — closing 24 Nov, guide £55,000",
    "area": "Peterlee, County Durham",
    "outcode": "SR8",
@@ -3170,12 +3175,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£55,000 guide · closing 24 Nov 2026",
    "value": [
-    65000,
-    75000,
-    85000
+    80000,
+    89000,
+    98000
    ],
-   "value_label": "£65k–£85k",
-   "value_kind": "Resale value · analytical",
+   "value_label": "£80k–£98k",
+   "value_kind": "Resale value · director's view",
    "confidence": "Low–Medium",
    "auction_date": "2026-11-24",
    "tax": "SDLT_RES_HIGHER",
