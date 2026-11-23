@@ -304,6 +304,11 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-23",
+   "deal": "KEM-052",
+   "pr": "#74"
+  },
+  {
+   "date": "2026-11-23",
    "deal": "KEM-051",
    "pr": "#73"
   },
@@ -3289,6 +3294,60 @@ window.KEMEK_PIPELINE = {
    "value_kind": "Resale value · analytical",
    "confidence": "Low",
    "auction_date": null,
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-052",
+   "value_source": "Not yet assessed: a £90,000 guide is about a third of local prices, so the reason (a sitting tenant, the construction type or the condition) must come from the legal pack first · evidence: a terraced house on the same street sold for £235,000 in Apr 2021; a three-bed terraced house on the same street was offered at a £190,000 guide (asking, date unclear); terraced sales in the wider area averaged £267,093 over the last year",
+   "headline": "Three-bed terraced house in Colchester — auction 9 Dec, guide £90,000+",
+   "area": "Colchester, Essex",
+   "outcode": "CO4",
+   "region": "East of England",
+   "nation": "England",
+   "type": "Terraced house",
+   "category": "Residential",
+   "config": "3 bed · freehold",
+   "guide": [
+    90000,
+    90000
+   ],
+   "guide_label": "£90,000+ guide (plus fees) · Auction House London · 9 Dec 2026, lot 60A",
+   "value": [
+    0,
+    0,
+    0
+   ],
+   "value_label": "NOT ASSESSED — reason for the low guide needed",
+   "value_kind": "Resale value (not yet assessed)",
+   "confidence": "Low",
+   "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-23",
