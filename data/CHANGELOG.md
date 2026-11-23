@@ -4,6 +4,7 @@ One line per correction or stage decision. The full entry (with private evidence
 
 | Date | Deal | PR | Entry |
 |---|---|---|---|
+| 2026-11-23 | KEM-052 | #74 | New record at Screening from the director's auction screenshot: three-bed freehold terraced house in Colchester (CO4), Auction House London, 9 December 2026, lot 60A, guide £90,000+ plus fees. Value not yet assessed: the guide is about a third of local terraced prices (same street £235,000 in 2021; wider area average about £267,000), so the reason — a sitting tenant, the construction type or the condition — comes from the legal pack first; confidence Low. Tax basis SDLT_RES_HIGHER. |
 | 2026-11-23 | KEM-051 | #73 | New record at Screening from the director's auction screenshots: detached house in Broughton, Milton Keynes (MK10), £330,000 guide (plus fees). Kemek's analytical resale range £420k / £470k / £520k; confidence Low. |
 | 2026-11-23 | KEM-050 | #73 | New record at Screening from the director's auction screenshots: apartment in central Milton Keynes (MK9), £90,000 guide (plus fees). Kemek's value not yet assessed (bedrooms and tenure needed); confidence Low. |
 | 2026-11-23 | KEM-049 | #73 | New record at Screening from the director's auction screenshots: apartment in central Milton Keynes (MK9), £90,000 guide (plus fees). Kemek's value not yet assessed (bedrooms and tenure needed); confidence Low. |
