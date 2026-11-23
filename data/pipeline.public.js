@@ -304,6 +304,11 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-23",
+   "deal": "KEM-078",
+   "pr": "#91"
+  },
+  {
+   "date": "2026-11-23",
    "deal": "KEM-077",
    "pr": "#90"
   },
@@ -3554,6 +3559,67 @@ window.KEMEK_PIPELINE = {
     {
      "src": "assets/deals/kem-077/09-utility.jpg",
      "alt": "Utility room"
+    }
+   ],
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date",
+    "photos"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-078",
+   "value_source": "Kemek's analytical range, 23 Nov 2026, with vacant possession: £170k / £190k / £210k · evidence: this flat sold for £210,000 (Aug 2023), £165,000 (2021) and about £114,600 (2018); flats in the same development sold for £202,500 (Aug 2024), £185,000 (Sep 2023) and £215,000 (Aug 2022), and a two-bed for £170,000; another two-bed in the development was offered at a £145,000 guide against a reported Home Report valuation of £180,000 · two-bed flats nearby are advertised to let at about £1,075–£1,395 a month · the guide is about £61,000 below this flat's 2023 price, so check the Home Report, the factor's charges, the building's external-wall (cladding) paperwork and occupancy in the legal pack · a company buyer pays the 8% Additional Dwelling Supplement on top of LBTT",
+   "headline": "Two-bed riverside flat with balcony and river views near Glasgow city centre — closing 26 Nov, guide £149,000",
+   "area": "Glasgow (south bank of the Clyde)",
+   "outcode": "G5",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "type": "Flat (purpose-built)",
+   "category": "Residential",
+   "config": "2 bed · balcony · river views · lounge with dining area · kitchen · freehold (outright ownership)",
+   "guide": [
+    149000,
+    149000
+   ],
+   "guide_label": "£149,000 guide · closing 26 Nov 2026",
+   "value": [
+    170000,
+    190000,
+    210000
+   ],
+   "value_label": "£170k–£210k",
+   "value_kind": "Resale value · analytical",
+   "confidence": "Low–Medium",
+   "auction_date": "2026-11-26",
+   "tax": "LBTT_RES_ADS",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "photos": [
+    {
+     "src": "assets/deals/kem-078/01-living-room.jpg",
+     "alt": "Living room with balcony doors and river views"
     }
    ],
    "published": true,
