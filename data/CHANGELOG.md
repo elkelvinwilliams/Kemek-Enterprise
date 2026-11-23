@@ -4,6 +4,9 @@ One line per correction or stage decision. The full entry (with private evidence
 
 | Date | Deal | PR | Entry |
 |---|---|---|---|
+| 2026-11-23 | KEM-067 | #77 | New record at Screening: three-bed semi on a corner plot with reported planning permission for a second house, Darlington (DL1), £88,000–£108,000 guide · closing 24 Nov 2026. Kemek's analytical resale range for the existing house only £85k / £95k / £110k; planning upside not counted; confidence Low–Medium. Tax basis SDLT_RES_HIGHER. |
+| 2026-11-23 | KEM-066 | #77 | New record at Screening: three-bed mid-terrace house with two receptions and a rear garden in Darlington (DL3), £75,000 guide · closing 15 Dec 2026. Kemek's analytical resale range £80k / £92k / £105k; confidence Medium. Tax basis SDLT_RES_HIGHER. |
+| 2026-11-23 | KEM-065 | #77 | New record at Screening: two-bed mid-terrace house in Darlington (DL3), £39,500 guide · closing 15 Dec 2026. Kemek's analytical resale range £50k / £56k / £62k; confidence Low–Medium. Tax basis SDLT_RES_HIGHER. |
 | 2026-11-23 | All | #76 | Removed 26 old Screening records that had not moved since they were added in September–October 2026 and had no investor room: KEM-001 to KEM-013, KEM-015 to KEM-024, KEM-026, KEM-029 and KEM-030. Kept: every deal with an investor room, an offer or a later stage, and all November additions. Earlier log rows for the removed records stay as history. |
 | 2026-11-23 | KEM-064 | #75 | New record at Screening: vacant one-bed end-of-terrace house with garden in Hollingbourne, Maidstone (ME17), Guide not yet published. Value not yet assessed (guide not yet published); confidence Low. Tax basis SDLT_RES_HIGHER. |
 | 2026-11-23 | KEM-063 | #75 | New record at Screening: semi-detached building arranged as two vacant flats, with parking and garden, in Erdington, Birmingham (B24), £175,000–£200,000 guide. Kemek's analytical resale range £240k / £265k / £290k; confidence Low. Tax basis SDLT_RES_HIGHER. |
