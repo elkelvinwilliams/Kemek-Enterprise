@@ -304,6 +304,11 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-23",
+   "deal": "KEM-076",
+   "pr": "#89"
+  },
+  {
+   "date": "2026-11-23",
    "deal": "KEM-075",
    "pr": "#88"
   },
@@ -3398,6 +3403,60 @@ window.KEMEK_PIPELINE = {
    "confidence": "Low–Medium",
    "auction_date": "2026-11-26",
    "tax": "LBTT_RES_ADS",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-076",
+   "value_source": "Kemek's analytical range, 23 Nov 2026, with vacant possession: £270k / £320k / £370k (low as it stands, high after modernisation) · evidence: houses on the same street sold for £225,000 (a semi, Sep 2025), £317,500 (Sep 2019) and £283,000 (Jun 2018), and a larger listed house for £460,000 (Dec 2022); sales in the postcode averaged about £390,700 across 16 sales, from flats to large riverside houses; across the town, prices averaged about £332,000–£337,000 over the last year, and semis sold for £300,000 (Jan 2026) and £400,000 (Feb 2026) · reported as vacant; needs full modernisation (dated kitchen and bathroom, textured ceilings, worn floors) · period timber-clad house in a conservation area, close to the river, so the condition of the timber and the flood risk need a survey and searches · the guide is a little over half of this range, so the legal pack must explain why before this range is relied on · director's desktop valuation to follow",
+   "headline": "Three-bed period weatherboarded cottage in Wivenhoe old town, Essex — closing 9 Dec, guide £180,000",
+   "area": "Wivenhoe, Essex",
+   "outcode": "CO7",
+   "region": "East of England",
+   "nation": "England",
+   "type": "Semi-detached house (period, weatherboarded)",
+   "category": "Residential",
+   "config": "3 bed · through lounge and dining room with fireplace · kitchen · bathroom · courtyard garden · freehold · vacant (reported) · needs modernisation",
+   "guide": [
+    180000,
+    180000
+   ],
+   "guide_label": "£180,000 guide · closing 9 Dec 2026",
+   "value": [
+    270000,
+    320000,
+    370000
+   ],
+   "value_label": "£270k–£370k",
+   "value_kind": "Resale value · analytical",
+   "confidence": "Low",
+   "auction_date": "2026-12-09",
+   "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-23",
    "published": true,
