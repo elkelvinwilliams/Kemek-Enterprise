@@ -304,6 +304,11 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-23",
+   "deal": "KEM-063",
+   "pr": "#83"
+  },
+  {
+   "date": "2026-11-23",
    "deal": "KEM-053",
    "pr": "#82"
   },
@@ -2684,7 +2689,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-063",
-   "value_source": "Kemek's analytical range, 23 Nov 2026, as two flats: £240k / £265k / £290k · evidence: semi-detached houses in the same postcode sold for £255,000 (May 2019) and £356,250 (Aug 2017); no recent sales on the road · a one-bed ground-floor flat and a two-bed flat over the first and second floors, about 1,955 sq ft in all, both needing refurbishment; freehold, vacant · sales on the road average about £2,668 per sq m, so the building may be worth more as one house, but that needs planning permission and conversion costs",
+   "value_source": "Director's view, 23 Nov 2026: end value £361k for the building after a light refurbishment of about £8,000 · three bedrooms in all, arranged as a one-bed ground-floor flat and a two-bed flat on the floors above, about 1,955 sq ft; freehold, vacant · evidence beside it: semi-detached houses in the same postcode sold for £255,000 (May 2019) and £356,250 (Aug 2017); no recent sales on the road; sales on the road average about £2,668 per sq m; Kemek's reading as two flats £240k–£290k",
    "headline": "Semi-detached building arranged as two vacant flats, with parking and garden, in Erdington, Birmingham — closing 10 Dec, guide £175,000–£200,000",
    "area": "Erdington, Birmingham",
    "outcode": "B24",
@@ -2692,24 +2697,29 @@ window.KEMEK_PIPELINE = {
    "nation": "England",
    "type": "Semi-detached building arranged as two flats",
    "category": "Residential",
-   "config": "1-bed flat + 2-bed flat · about 1,955 sq ft · parking for two · large garden · freehold · vacant",
+   "config": "3 bed in all: 1-bed ground-floor flat + 2-bed flat above · about 1,955 sq ft · parking for two · large garden · freehold · vacant",
    "guide": [
     175000,
     200000
    ],
    "guide_label": "£175,000–£200,000 guide · closing 10 Dec 2026",
    "value": [
-    240000,
-    265000,
-    290000
+    361000,
+    361000,
+    361000
    ],
-   "value_label": "£240k–£290k",
-   "value_kind": "Resale value · analytical",
+   "value_label": "£361k",
+   "value_kind": "End value after light refurbishment · director's view",
    "confidence": "Low",
    "auction_date": "2026-12-10",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-23",
+   "overrides": {
+    "refurb": 8000,
+    "auction_fee": 1950,
+    "_note": "Refurbishment: director's light refurbishment estimate, 23 Nov 2026. Buyer's fee: £1,950 including VAT, from the sale terms."
+   },
    "published": true,
    "public_fields": [
     "pinned",
@@ -2732,7 +2742,8 @@ window.KEMEK_PIPELINE = {
     "date_checked",
     "stage",
     "tax",
-    "auction_date"
+    "auction_date",
+    "overrides"
    ],
    "research_date": "2026-11-23"
   },
