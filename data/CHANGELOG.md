@@ -4,6 +4,9 @@ One line per correction or stage decision. The full entry (with private evidence
 
 | Date | Deal | PR | Entry |
 |---|---|---|---|
+| 2026-11-23 | KEM-072 | #79 | New record at Screening: two-bed terraced house in Peterlee, County Durham, presented ready to let (SR8), £55,000 guide · closing 24 Nov 2026. Kemek's analytical resale range £65k / £75k / £85k; confidence Low–Medium. Tax basis SDLT_RES_HIGHER. |
+| 2026-11-23 | KEM-071 | #79 | New record at Screening: three-bed stone coach house with courtyard in the centre of Rothbury, Northumberland (NE65), £177,000 guide · closing 24 Nov 2026. Kemek's analytical resale range £210k / £240k / £270k; confidence Low. Tax basis SDLT_RES_HIGHER. |
+| 2026-11-23 | KEM-070 | #79 | New record at Screening: three-bed semi-detached house in Kelloe, County Durham (DH6), £65,000 guide · closing 24 Nov 2026. Kemek's analytical resale range £85k / £100k / £115k; confidence Low. Tax basis SDLT_RES_HIGHER. |
 | 2026-11-23 | KEM-069 | #78 | New record at Screening: two adjoining terraced houses in Coventry let as five en-suite rooms and a studio (CV2), £260,000–£280,000 guide · closing 15 Dec 2026. Listed rents up to £43,440 a year, to be checked against the tenancy agreements. Kemek's analytical range as a let investment £280k / £310k / £340k; confidence Low–Medium. Tax basis SDLT_RES_HIGHER. |
 | 2026-11-23 | KEM-068 | #78 | New record at Screening: three-bed end-of-terrace cottage with garage, driveway and gardens near Biddulph, Staffordshire (ST8), £120,000–£150,000 guide · closing 12 Jan 2027. Kemek's analytical resale range £140k / £160k / £180k (low as it stands, high after modernisation); confidence Low–Medium. Tax basis SDLT_RES_HIGHER. |
 | 2026-11-23 | KEM-063 | #78 | Key date added (closing 10 Dec 2026) with details from the full particulars: a one-bed and a two-bed flat, about 1,955 sq ft in all, parking for two, freehold, vacant. Value range unchanged. |
