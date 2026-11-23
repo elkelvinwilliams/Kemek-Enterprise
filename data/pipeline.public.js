@@ -304,6 +304,11 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-23",
+   "deal": "KEM-077",
+   "pr": "#90"
+  },
+  {
+   "date": "2026-11-23",
    "deal": "KEM-076",
    "pr": "#89"
   },
@@ -3482,6 +3487,99 @@ window.KEMEK_PIPELINE = {
     "stage",
     "tax",
     "auction_date"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-077",
+   "value_source": "Kemek's analytical range, 23 Nov 2026, with vacant possession: £420k / £470k / £520k · evidence: the seller's Home Report valuation is reported at about £575,000 (to confirm from the Home Report); the house has been on the market since at least September 2026, first at offers over £575,000 and then twice at a £475,000 guide, without selling; it last sold for £328,800 (Jan 2023) before a renovation; a smaller semi on the same street sold for £279,000 (Sep 2024); semi-detached houses in the area averaged about £297,000 over the last year · seven bedrooms and four or five bathrooms (listings differ) · used as a guest house before 2023, so confirm its lawful use as a single house; letting it as a shared house would need an HMO licence · a company buyer pays the 8% Additional Dwelling Supplement on top of LBTT",
+   "headline": "Seven-bed renovated granite Victorian semi with parking, Aberdeen — closing 17 Dec, guide £450,000",
+   "area": "Aberdeen",
+   "outcode": "AB11",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "type": "Semi-detached house (granite, Victorian)",
+   "category": "Residential",
+   "config": "7 bed · 4–5 bathrooms (listings differ) · lounge with wood burner · kitchen with island and dining area · family room with wood burner · cloakroom · utility · off-road parking · freehold (outright ownership)",
+   "guide": [
+    450000,
+    450000
+   ],
+   "guide_label": "£450,000 guide · closing 17 Dec 2026",
+   "value": [
+    420000,
+    470000,
+    520000
+   ],
+   "value_label": "£420k–£520k",
+   "value_kind": "Resale value · analytical",
+   "confidence": "Low",
+   "auction_date": "2026-12-17",
+   "tax": "LBTT_RES_ADS",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "photos": [
+    {
+     "src": "assets/deals/kem-077/01-front.jpg",
+     "alt": "Front: granite semi-detached villa with bay windows and off-road parking"
+    },
+    {
+     "src": "assets/deals/kem-077/02-lounge.jpg",
+     "alt": "Lounge with bay window, panelling and a wood burner"
+    },
+    {
+     "src": "assets/deals/kem-077/03-lounge-fireplace.jpg",
+     "alt": "Lounge: fireplace with wood burner and alcove shelving"
+    },
+    {
+     "src": "assets/deals/kem-077/04-kitchen.jpg",
+     "alt": "Kitchen with island, open to the dining area"
+    },
+    {
+     "src": "assets/deals/kem-077/05-dining.jpg",
+     "alt": "Dining area with bay window"
+    },
+    {
+     "src": "assets/deals/kem-077/06-family-room.jpg",
+     "alt": "Family room with wood burner"
+    },
+    {
+     "src": "assets/deals/kem-077/07-hall.jpg",
+     "alt": "Entrance hall with original tiled floor"
+    },
+    {
+     "src": "assets/deals/kem-077/08-cloakroom.jpg",
+     "alt": "Cloakroom"
+    },
+    {
+     "src": "assets/deals/kem-077/09-utility.jpg",
+     "alt": "Utility room"
+    }
+   ],
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date",
+    "photos"
    ],
    "research_date": "2026-11-23"
   }
