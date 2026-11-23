@@ -4,6 +4,7 @@ One line per correction or stage decision. The full entry (with private evidence
 
 | Date | Deal | PR | Entry |
 |---|---|---|---|
+| 2026-11-23 | KEM-073 | #85 | New record at Screening: vacant one-bed lower-ground-floor flat with a rear yard in Islington (N1), £240,000+ guide · closing 25 Nov 2026. Kemek's analytical resale range £310k / £340k / £370k; confidence Low–Medium. Tax basis SDLT_RES_HIGHER. |
 | 2026-11-23 | KEM-063 | #84 | Modelled at the director's purchase price of £205,000 (all three cases), above the £175,000–£200,000 guide; the label keeps the guide. |
 | 2026-11-23 | KEM-063 | #83 | Value changed to the director's view: end value £361k for the building after a light refurbishment of about £8,000 (entered as this deal's refurbishment cost); the £1,950 buyer's fee from the sale terms also entered for this deal. Three bedrooms in all, arranged as a one-bed ground-floor flat and a two-bed flat above. Kemek's reading as two flats (£240k–£290k) and the postcode sales kept beside it. Confidence stays Low. |
 | 2026-11-23 | KEM-053 | #82 | Value changed to the director's own figures: £355k conservative / £365k base (the midpoint) / £375k high, replacing the average of the portal estimates. The portal estimates (Zoopla £342,000; Rightmove £355,000) and Kemek's reading of the local evidence (£280k–£320k) are kept beside it. Confidence Low: the conservative figure sits above Zoopla's central estimate and above recent sales in the postcode. |
