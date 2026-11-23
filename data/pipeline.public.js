@@ -305,6 +305,11 @@ window.KEMEK_PIPELINE = {
   {
    "date": "2026-11-23",
    "deal": "KEM-053",
+   "pr": "#82"
+  },
+  {
+   "date": "2026-11-23",
+   "deal": "KEM-053",
    "pr": "#81"
   },
   {
@@ -2139,7 +2144,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-053",
-   "value_source": "Director's view, 23 Nov 2026: £304k / £348.5k / £393k, the average of Zoopla's estimate (£342,000; range £308k–£376k; Zoopla rates it medium confidence) and Rightmove's estimate (£355,000; range £300k–£410k; 21 Nov 2026) · both are automated estimates with vacant possession, not valuations · evidence beside it: three-bed terraced houses in the same postcode sold for £305,000 (Apr 2026) and £365,000 (Jan 2025); a two-bed in the same postcode sold for £329,000 (Aug 2018); Kemek's reading of the local evidence £280k–£320k · about 65 sq m · let at £1,450 a month (£17,400 a year), so vacant possession is not immediate and a buyer taking on the tenancy may pay less",
+   "value_source": "Director's view, 23 Nov 2026: £355k conservative / £365k base / £375k high (base is the midpoint) · portal estimates beside it: Zoopla £342,000 (range £308k–£376k; medium confidence) and Rightmove £355,000 (range £300k–£410k; 21 Nov 2026), both automated and assuming vacant possession · evidence beside it: three-bed terraced houses in the same postcode sold for £305,000 (Apr 2026) and £365,000 (Jan 2025); a two-bed in the same postcode sold for £329,000 (Aug 2018); Kemek's reading of the local evidence £280k–£320k · about 65 sq m · let at £1,450 a month (£17,400 a year), so vacant possession is not immediate and a buyer taking on the tenancy may pay less",
    "headline": "Freehold two-bed house in Rainham, let at £1,450 a month — guide £200,000+",
    "area": "Rainham, London",
    "outcode": "RM13",
@@ -2154,13 +2159,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£200,000+ guide · closing 17 Dec 2026",
    "value": [
-    304000,
-    348500,
-    393000
+    355000,
+    365000,
+    375000
    ],
-   "value_label": "£304k–£393k",
+   "value_label": "£355k–£375k",
    "value_kind": "Resale value · director's view",
-   "confidence": "Low–Medium",
+   "confidence": "Low",
    "auction_date": "2026-12-17",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
