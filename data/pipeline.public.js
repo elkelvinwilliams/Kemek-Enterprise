@@ -304,6 +304,11 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-23",
+   "deal": "KEM-074",
+   "pr": "#87"
+  },
+  {
+   "date": "2026-11-23",
    "deal": "KEM-052",
    "pr": "#86"
   },
@@ -3300,6 +3305,65 @@ window.KEMEK_PIPELINE = {
     "stage",
     "tax",
     "auction_date"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-074",
+   "value_source": "Not yet assessed: last used as a care home for up to nine adults, whose care registration ended in January 2022, so the value depends on its permitted use. Using it again for care stays within its current use; using it as a house, flats or a shared house would need planning permission. Desktop valuation to follow · evidence so far: detached houses on the same road sold for £675,000 (5-bed, about 202 sq m, Jun 2024) and £800,000 (5-bed, about 252 sq m, Dec 2020); detached houses across the town averaged about £383,000 over the last year · director's refurbishment estimate £25,000; the photographs show damaged ceilings, a stripped kitchen and worn floors throughout",
+   "headline": "Ten-bedroom detached former care home with parking in Brightlingsea, Essex — closing 9 Dec, guide £400,000–£450,000",
+   "area": "Brightlingsea, Essex",
+   "outcode": "CO7",
+   "region": "East of England",
+   "nation": "England",
+   "type": "Detached former care home",
+   "category": "Residential",
+   "config": "10 bed · detached · forecourt parking · freehold · empty (care home until 2022)",
+   "guide": [
+    400000,
+    450000
+   ],
+   "guide_label": "£400,000–£450,000 guide · closing 9 Dec 2026",
+   "value": [
+    0,
+    0,
+    0
+   ],
+   "value_label": "NOT ASSESSED — use and planning to confirm",
+   "value_kind": "Resale value (not yet assessed)",
+   "confidence": "Low",
+   "auction_date": "2026-12-09",
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "overrides": {
+    "refurb": 25000,
+    "_note": "Director's refurbishment estimate, 23 Nov 2026"
+   },
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date",
+    "overrides"
    ],
    "research_date": "2026-11-23"
   }
