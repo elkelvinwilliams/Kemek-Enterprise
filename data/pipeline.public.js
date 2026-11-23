@@ -304,6 +304,11 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-23",
+   "deal": "KEM-075",
+   "pr": "#88"
+  },
+  {
+   "date": "2026-11-23",
    "deal": "KEM-074",
    "pr": "#87"
   },
@@ -3364,6 +3369,60 @@ window.KEMEK_PIPELINE = {
     "tax",
     "auction_date",
     "overrides"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-075",
+   "value_source": "Director's view, 23 Nov 2026: £573k from Zoopla's estimate for the flat (another flat in the same building carries the same estimate) · evidence beside it: two-bed flats in the same development sold for £575,000 (Dec 2025) and £450,000 (Feb 2025); a two-bed in the same building is offered at over £525,000, and another sold for £580,000 in Feb 2017; flats across the postcode district averaged about £440,700 over the last year; Kemek's reading of the local evidence £500k–£575k · occupancy, factor's charges and the Home Report to check in the legal pack · a company buyer pays the 8% Additional Dwelling Supplement on top of LBTT",
+   "headline": "Two-bed flat in a prime development by the Meadows, Edinburgh — closing 26 Nov, guide £475,000",
+   "area": "Lauriston, Edinburgh",
+   "outcode": "EH3",
+   "region": "Scotland",
+   "nation": "Scotland",
+   "type": "Flat",
+   "category": "Residential",
+   "config": "2 bed · bathroom + en-suite shower room · open-plan living, dining and kitchen · freehold (outright ownership) · occupancy to confirm",
+   "guide": [
+    475000,
+    475000
+   ],
+   "guide_label": "£475,000 guide · closing 26 Nov 2026",
+   "value": [
+    573000,
+    573000,
+    573000
+   ],
+   "value_label": "£573k",
+   "value_kind": "Resale value · director's view",
+   "confidence": "Low–Medium",
+   "auction_date": "2026-11-26",
+   "tax": "LBTT_RES_ADS",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
    ],
    "research_date": "2026-11-23"
   }
