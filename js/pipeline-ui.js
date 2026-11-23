@@ -230,7 +230,7 @@
         <dl><div><dt>Guide</dt><dd>${d.guide[1] ? esc(d.guide_label || range(d.guide[0], d.guide[1])) : '<span class="na">' + esc(d.guide_label || 'Not published') + '</span>'}</dd></div>
             <div><dt>Indicative value</dt><dd>${range(d.value[0], d.value[2])}</dd></div>
             <div><dt>Base uplift</dt><dd class="${b.gross_uplift < 0 ? 'neg' : ''}">${gbpK(b.gross_uplift)} <small>(${pct(b.gross_uplift_pct)})</small></dd></div></dl>
-        <span class="mini-deal__foot"><span class="conf ${confClass(d.confidence)}">${esc(d.confidence)}</span> <small>${d.value_source ? 'valuation on file' : 'not a valuation'} · checked ${fmtDate(d.date_checked)}</small></span>
+        <span class="mini-deal__foot"><span class="conf ${confClass(d.confidence)}">${esc(d.confidence)}</span> <small>${/valuation by|RICS/i.test(d.value_source || '') ? 'valuation on file' : 'not a valuation'} · checked ${fmtDate(d.date_checked)}</small></span>
       </a>`;
     }).join('');
     const count = document.getElementById('sourcing-pipeline-count'); if (count) count.textContent = D.deals.length;
