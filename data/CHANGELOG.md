@@ -4,6 +4,7 @@ One line per correction or stage decision. The full entry (with private evidence
 
 | Date | Deal | PR | Entry |
 |---|---|---|---|
+| 2026-11-23 | All | #76 | Removed 26 old Screening records that had not moved since they were added in September–October 2026 and had no investor room: KEM-001 to KEM-013, KEM-015 to KEM-024, KEM-026, KEM-029 and KEM-030. Kept: every deal with an investor room, an offer or a later stage, and all November additions. Earlier log rows for the removed records stay as history. |
 | 2026-11-23 | KEM-064 | #75 | New record at Screening: vacant one-bed end-of-terrace house with garden in Hollingbourne, Maidstone (ME17), Guide not yet published. Value not yet assessed (guide not yet published); confidence Low. Tax basis SDLT_RES_HIGHER. |
 | 2026-11-23 | KEM-063 | #75 | New record at Screening: semi-detached building arranged as two vacant flats, with parking and garden, in Erdington, Birmingham (B24), £175,000–£200,000 guide. Kemek's analytical resale range £240k / £265k / £290k; confidence Low. Tax basis SDLT_RES_HIGHER. |
 | 2026-11-23 | KEM-062 | #75 | New record at Screening: freehold detached house on just over half an acre near Much Wenlock (TF13), £420,000 guide. Kemek's analytical resale range £480k / £530k / £580k; confidence Low–Medium. Tax basis SDLT_RES_HIGHER. |
