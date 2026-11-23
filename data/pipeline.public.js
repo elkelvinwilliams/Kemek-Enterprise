@@ -304,6 +304,11 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-23",
+   "deal": "KEM-075",
+   "pr": "#92"
+  },
+  {
+   "date": "2026-11-23",
    "deal": "KEM-078",
    "pr": "#91"
   },
@@ -3397,7 +3402,7 @@ window.KEMEK_PIPELINE = {
    "nation": "Scotland",
    "type": "Flat",
    "category": "Residential",
-   "config": "2 bed · bathroom + en-suite shower room · open-plan living, dining and kitchen · freehold (outright ownership) · occupancy to confirm",
+   "config": "2 bed · bathroom, shower room and cloakroom · open-plan living, dining and kitchen with floor-to-ceiling windows · freehold (outright ownership) · occupancy to confirm",
    "guide": [
     475000,
     475000
@@ -3415,6 +3420,68 @@ window.KEMEK_PIPELINE = {
    "tax": "LBTT_RES_ADS",
    "stage": "Screening",
    "date_checked": "2026-11-23",
+   "photos": [
+    {
+     "src": "assets/deals/kem-075/01-exterior.jpg",
+     "alt": "Building exterior"
+    },
+    {
+     "src": "assets/deals/kem-075/02-living-dining.jpg",
+     "alt": "Living and dining room with floor-to-ceiling windows"
+    },
+    {
+     "src": "assets/deals/kem-075/03-living-dining-kitchen.jpg",
+     "alt": "Living and dining room, open to the kitchen"
+    },
+    {
+     "src": "assets/deals/kem-075/04-open-plan.jpg",
+     "alt": "Open-plan kitchen, living and dining area with views over the trees"
+    },
+    {
+     "src": "assets/deals/kem-075/05-kitchen.jpg",
+     "alt": "Kitchen with integrated appliances"
+    },
+    {
+     "src": "assets/deals/kem-075/06-main-bedroom.jpg",
+     "alt": "Main bedroom"
+    },
+    {
+     "src": "assets/deals/kem-075/07-main-bedroom-window.jpg",
+     "alt": "Main bedroom with floor-to-ceiling window"
+    },
+    {
+     "src": "assets/deals/kem-075/08-bathroom.jpg",
+     "alt": "Bathroom with bath and shower screen"
+    },
+    {
+     "src": "assets/deals/kem-075/09-shower-room.jpg",
+     "alt": "Shower room"
+    },
+    {
+     "src": "assets/deals/kem-075/10-second-bedroom.jpg",
+     "alt": "Second bedroom"
+    },
+    {
+     "src": "assets/deals/kem-075/11-second-bedroom-window.jpg",
+     "alt": "Second bedroom with floor-to-ceiling window"
+    },
+    {
+     "src": "assets/deals/kem-075/12-second-bedroom-wardrobe.jpg",
+     "alt": "Second bedroom with fitted wardrobe"
+    },
+    {
+     "src": "assets/deals/kem-075/13-cloakroom.jpg",
+     "alt": "Cloakroom with WC"
+    },
+    {
+     "src": "assets/deals/kem-075/14-cloakroom-basin.jpg",
+     "alt": "Cloakroom basin"
+    },
+    {
+     "src": "assets/deals/kem-075/15-entrance-hall.jpg",
+     "alt": "Communal entrance hall"
+    }
+   ],
    "published": true,
    "public_fields": [
     "pinned",
@@ -3437,7 +3504,8 @@ window.KEMEK_PIPELINE = {
     "date_checked",
     "stage",
     "tax",
-    "auction_date"
+    "auction_date",
+    "photos"
    ],
    "research_date": "2026-11-23"
   },
