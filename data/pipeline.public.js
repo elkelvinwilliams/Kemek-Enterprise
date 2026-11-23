@@ -304,6 +304,11 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-23",
+   "deal": "KEM-073",
+   "pr": "#85"
+  },
+  {
+   "date": "2026-11-23",
    "deal": "KEM-063",
    "pr": "#84"
   },
@@ -3209,6 +3214,60 @@ window.KEMEK_PIPELINE = {
    "value_kind": "Resale value · director's view",
    "confidence": "Low–Medium",
    "auction_date": "2026-11-24",
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-073",
+   "value_source": "Kemek's analytical range, 23 Nov 2026, with vacant possession: £310k / £340k / £370k · evidence: one-bed flats in the same building sold for about £375,000–£378,000 (2023–2025) and another flat in the building for £362,000 (Jun 2025); two-bed flats in the building sold for £442,500 (Jan 2025) and £475,000 (Jan 2022) · lower ground floor with a rear yard, which usually sells for less than the floors above · leasehold, reported as a 125-year lease with about 106 years left (to confirm) · the guide is about two-thirds of recent one-bed sales in the building, so check the lease, service charge, condition and the building's fire-safety paperwork in the legal pack before relying on this range",
+   "headline": "Vacant one-bed lower-ground-floor flat with a rear yard in Islington — closing 25 Nov, guide £240,000+",
+   "area": "Islington, London",
+   "outcode": "N1",
+   "region": "London",
+   "nation": "England",
+   "type": "Flat (lower ground floor)",
+   "category": "Residential",
+   "config": "1 bed · lower ground floor · rear yard · leasehold (about 106 years left, reported) · vacant",
+   "guide": [
+    240000,
+    240000
+   ],
+   "guide_label": "£240,000+ guide · closing 25 Nov 2026",
+   "value": [
+    310000,
+    340000,
+    370000
+   ],
+   "value_label": "£310k–£370k",
+   "value_kind": "Resale value · analytical",
+   "confidence": "Low–Medium",
+   "auction_date": "2026-11-25",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-23",
