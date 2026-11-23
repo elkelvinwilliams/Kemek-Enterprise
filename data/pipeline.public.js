@@ -304,6 +304,11 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-23",
+   "deal": "KEM-052",
+   "pr": "#86"
+  },
+  {
+   "date": "2026-11-23",
    "deal": "KEM-073",
    "pr": "#85"
   },
@@ -2105,15 +2110,16 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-052",
-   "value_source": "Not yet assessed: a £90,000 guide is about a third of local prices, so the reason (a sitting tenant, the construction type or the condition) must come from the legal pack first · evidence: a terraced house on the same street sold for £235,000 in Apr 2021; a three-bed terraced house on the same street was offered at a £190,000 guide (asking, date unclear); terraced sales in the wider area averaged £267,093 over the last year",
-   "headline": "Three-bed terraced house in Colchester — closing 9 Dec, guide £90,000+",
+   "deal_room": "deal-room/kem-052.json",
+   "value_source": "Not yet assessed: Kemek's desktop valuation to follow · evidence so far: a terraced house on the same street sold for £235,000 in Apr 2021; a three-bed terraced house on the same street was offered at a £190,000 guide (asking, date unclear); terraced sales in the wider area averaged £267,093 over the last year · listed as vacant, though the photographs show the house lived in · the guide is about a third of local prices, so the legal pack must explain why (the construction type, the title or the condition) before any figure is relied on",
+   "headline": "Vacant three-bed mid-terrace house with two receptions and gardens in Colchester — closing 9 Dec, guide £90,000+",
    "area": "Colchester, Essex",
    "outcode": "CO4",
    "region": "East of England",
    "nation": "England",
    "type": "Terraced house",
    "category": "Residential",
-   "config": "3 bed · freehold",
+   "config": "3 bed · 2 receptions · bathroom + separate WC · front and rear gardens · freehold · vacant (listed)",
    "guide": [
     90000,
     90000
@@ -2124,12 +2130,12 @@ window.KEMEK_PIPELINE = {
     0,
     0
    ],
-   "value_label": "NOT ASSESSED — reason for the low guide needed",
+   "value_label": "NOT ASSESSED — desktop valuation to follow",
    "value_kind": "Resale value (not yet assessed)",
    "confidence": "Low",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
+   "stage": "GO — Deal Room",
    "date_checked": "2026-11-23",
    "published": true,
    "public_fields": [
