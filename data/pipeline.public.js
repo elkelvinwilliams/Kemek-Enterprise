@@ -305,6 +305,11 @@ window.KEMEK_PIPELINE = {
   {
    "date": "2026-11-23",
    "deal": "KEM-063",
+   "pr": "#84"
+  },
+  {
+   "date": "2026-11-23",
+   "deal": "KEM-063",
    "pr": "#83"
   },
   {
@@ -2699,10 +2704,10 @@ window.KEMEK_PIPELINE = {
    "category": "Residential",
    "config": "3 bed in all: 1-bed ground-floor flat + 2-bed flat above · about 1,955 sq ft · parking for two · large garden · freehold · vacant",
    "guide": [
-    175000,
-    200000
+    205000,
+    205000
    ],
-   "guide_label": "£175,000–£200,000 guide · closing 10 Dec 2026",
+   "guide_label": "Modelled at £205,000 (director's purchase price) · guide £175,000–£200,000 · closing 10 Dec 2026",
    "value": [
     361000,
     361000,
