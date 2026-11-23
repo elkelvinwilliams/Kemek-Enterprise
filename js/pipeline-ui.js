@@ -17,6 +17,20 @@
   const stageClass = s => /GO/.test(s) ? 'stage-go' : /Passed/.test(s) ? 'stage-passed' : /Shortlist/.test(s) ? 'stage-short' : 'stage-screen';
   const base = d => E.runCase(D, d, 'Base');
 
+  /* ─── Photographs: optional `photos` on a record, [{ src, alt }], local files under assets/deals only ─ */
+  const photosOf = d => (Array.isArray(d.photos) ? d.photos : [])
+    .filter(p => p && typeof p.src === 'string' && /^assets\/deals\/[\w\-./]+$/.test(p.src) && !p.src.includes('..'));
+  const cardPhoto = (d) => {
+    const ph = photosOf(d); if (!ph.length) return '';
+    return `<a class="deal-card__photo" href="deal.html?id=${encodeURIComponent(d.id)}"><img src="${esc(ph[0].src)}" alt="${esc(ph[0].alt || '')}" loading="lazy" decoding="async"><span class="deal-card__photo-count">${ph.length} photo${ph.length > 1 ? 's' : ''}</span></a>`;
+  };
+  const photoGallery = (d) => {
+    const ph = photosOf(d); if (!ph.length) return '';
+    return `<section class="mt-10 deal-photos"><span class="section-label">Photographs</span><span class="accent-line"></span>
+      <div class="deal-gallery">${ph.map((p, k) => `<figure><a href="${esc(p.src)}" target="_blank" rel="noopener"><img src="${esc(p.src)}" alt="${esc(p.alt || '')}" loading="${k < 3 ? 'eager' : 'lazy'}" decoding="async"></a>${p.alt ? `<figcaption>${esc(p.alt)}</figcaption>` : ''}</figure>`).join('')}</div>
+      <p class="deal-photos__credit">Photographs: the selling agent's marketing images.</p></section>`;
+  };
+
   /* ─── Card ────────────────────────────────────────────────────────────── */
   const card = (d, i) => {
     const b = base(d);
@@ -28,7 +42,7 @@
       <div class="deal-card__media ph-prop-${(i % 6) + 1} ph-sheen">
         <span class="deal-card__id">${esc(d.id)}</span>
         <span class="deal-badge ${stageClass(d.stage)}">${esc(d.stage)}</span>${d.pinned ? '<span class="deal-badge" style="background:var(--gold);color:#0A1A30;top:40px">No. 1 · live deal</span>' : ''}
-      </div>
+      </div>${cardPhoto(d)}
       <div class="deal-card__body">
         <span class="section-label" style="margin-bottom:.35rem">${esc(d.category)} · ${esc(d.nation)}</span>
         <h3 class="font-serif text-2xl text-ink leading-tight">${esc(d.headline)}</h3>
@@ -286,7 +300,7 @@
         <div><span>Confidence</span><b><span class="conf ${confClass(d.confidence)}">${esc(d.confidence)}</span></b><small>checked ${fmtDate(d.date_checked)}${d.auction_date ? ' · key date ' + fmtDate(d.auction_date) : ''}</small></div>
       </div>
       <p class="deal-basis"><b>Value basis:</b> ${esc(d.value_kind)}. ${commercial ? 'This is a commercial investment — its value is modelled from current rent, ERV, yield and occupancy, and is never described as GDV.' : 'The range is an analytical estimate built from local evidence; it is not a formal valuation.'} ${/development upside separate/i.test(d.value_kind) ? 'Any planning or development upside is kept separate and is not included in any case.' : ''}</p>
-      <div class="deal-actions"><button class="btn-outline-dark" data-evidence="${esc(d.id)}">Evidence &amp; sources</button><a class="btn-primary" href="contact.html#book">Register interest</a>${d.deal_room ? `<button class="btn-outline-dark" id="btn-investor">Investor access · password</button>` : ''}<a class="deal-link" href="pipeline.html">← All opportunities</a></div>
+      <div class="deal-actions"><button class="btn-outline-dark" data-evidence="${esc(d.id)}">Evidence &amp; sources</button><a class="btn-primary" href="contact.html#book">Register interest</a>${d.deal_room ? `<button class="btn-outline-dark" id="btn-investor">Investor access · password</button>` : ''}<a class="deal-link" href="pipeline.html">← All opportunities</a></div>${photoGallery(d)}
       <section class="mt-10" id="investor-room" hidden><span class="section-label" style="color:var(--gold)">Investor access · private</span><span class="accent-line"></span>
         <div id="investor-gate" style="max-width:520px;border:1px solid var(--border);padding:1.4rem 1.6rem;background:#fff">
           <p class="text-sm" style="color:var(--muted)">This deal's investor room holds the photographs, Kemek's bid figures and the full numbers. Enter the password Kemek gave you; nothing is stored and nothing leaves your browser.</p>

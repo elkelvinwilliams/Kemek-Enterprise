@@ -1151,3 +1151,18 @@ footer a:hover { color: var(--gold); }
   .kx-dark #deal-search { min-width: 0 !important; width: 100%; }
   .kx-dark .btn-primary, .kx-dark .btn-ink, .kx-dark .btn-outline, .kx-dark .btn-outline-dark { white-space: normal; max-width: 100%; justify-content: center; text-align: center; }
 }
+
+/* Deal photographs: cover on the pipeline card, gallery on the deal page (only for records with `photos`) */
+.deal-card__photo { position: relative; display: block; aspect-ratio: 16 / 10; overflow: hidden; background: #0b0d10; }
+.deal-card__photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s cubic-bezier(0.16,1,0.3,1); }
+.deal-card:hover .deal-card__photo img { transform: scale(1.03); }
+.deal-card__photo-count { position: absolute; left: 10px; bottom: 10px; background: rgba(10,12,16,0.72); color: #fff; font-size: 10px; letter-spacing: 0.05em; padding: 4px 10px; }
+.kx-dark .deal-card__photo { margin: 1rem 1.5rem 0; }
+.deal-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0.75rem; margin-top: 1rem; }
+.deal-gallery figure { margin: 0; border: 1px solid var(--border); background: #fff; }
+.deal-gallery a { display: block; }
+.deal-gallery img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
+.deal-gallery figcaption { font-size: 0.78rem; color: var(--muted); padding: 0.45rem 0.65rem; }
+.deal-photos__credit { font-size: 0.75rem; color: var(--muted); margin-top: 0.6rem; }
+.kx-dark .deal-gallery figure { background: var(--card); border-color: rgba(68,72,70,0.35); }
+.kx-dark .deal-gallery figcaption, .kx-dark .deal-photos__credit { color: #8e928f; }

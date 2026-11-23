@@ -75,3 +75,13 @@ test('exactly one deal is pinned and it leads the pipeline', () => {
   assert.equal(pinned[0].id, 'KEM-027');
   assert.equal(pinned[0].stage, 'Exchanged');
 });
+
+test('every published photo is a local file under assets/deals and exists', () => {
+  for (const d of data.deals) {
+    for (const p of d.photos || []) {
+      assert.match(p.src, /^assets\/deals\/[\w\-./]+$/, `${d.id}: photo path "${p.src}" must be a local path under assets/deals`);
+      assert.ok(!p.src.includes('..'), `${d.id}: photo path "${p.src}" must not climb directories`);
+      assert.ok(fs.existsSync(path.join(__dirname, '..', p.src)), `${d.id}: photo file missing: ${p.src}`);
+    }
+  }
+});
