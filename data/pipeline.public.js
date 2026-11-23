@@ -19,15 +19,15 @@ window.KEMEK_PIPELINE = {
    "value": 0.0,
    "unit": "%",
    "status": "ASSUMED",
-   "note": "Auction lots often sell above guide. 0% = buy at guide. Raise this to stress the acquisition price."
+   "note": "Competitive sales often go above the guide. 0% = buy at guide. Raise this to stress the acquisition price."
   },
   {
    "key": "auction_fee",
-   "label": "Auction admin / buyer fee",
+   "label": "Buyer / admin fee",
    "value": null,
    "unit": "£",
    "status": "TBD",
-   "note": "Read the specific lot's buyer-fee page and legal pack; varies by auctioneer and lot."
+   "note": "Read the seller's fee terms and the legal pack; varies by sale."
   },
   {
    "key": "legal",
@@ -35,7 +35,7 @@ window.KEMEK_PIPELINE = {
    "value": null,
    "unit": "£",
    "status": "TBD",
-   "note": "Obtain a quote from Setfords (Omotola Balogun) per lot — legal-pack review + purchase."
+   "note": "Obtain a quote from Setfords (Omotola Balogun) per property — legal-pack review + purchase."
   },
   {
    "key": "survey",
@@ -51,7 +51,7 @@ window.KEMEK_PIPELINE = {
    "value": null,
    "unit": "£",
    "status": "TBD",
-   "note": "No refurb figure is evidenced for any lot. Enter a costed schedule per property (Kemek refurb template)."
+   "note": "No refurb figure is evidenced for any property. Enter a costed schedule per property (Kemek refurb template)."
   },
   {
    "key": "professional",
@@ -302,6 +302,71 @@ window.KEMEK_PIPELINE = {
   "works_basis"
  ],
  "changelog": [
+  {
+   "date": "2026-11-23",
+   "deal": "KEM-064",
+   "pr": "#75"
+  },
+  {
+   "date": "2026-11-23",
+   "deal": "KEM-063",
+   "pr": "#75"
+  },
+  {
+   "date": "2026-11-23",
+   "deal": "KEM-062",
+   "pr": "#75"
+  },
+  {
+   "date": "2026-11-23",
+   "deal": "KEM-061",
+   "pr": "#75"
+  },
+  {
+   "date": "2026-11-23",
+   "deal": "KEM-060",
+   "pr": "#75"
+  },
+  {
+   "date": "2026-11-23",
+   "deal": "KEM-059",
+   "pr": "#75"
+  },
+  {
+   "date": "2026-11-23",
+   "deal": "KEM-058",
+   "pr": "#75"
+  },
+  {
+   "date": "2026-11-23",
+   "deal": "KEM-057",
+   "pr": "#75"
+  },
+  {
+   "date": "2026-11-23",
+   "deal": "KEM-056",
+   "pr": "#75"
+  },
+  {
+   "date": "2026-11-23",
+   "deal": "KEM-055",
+   "pr": "#75"
+  },
+  {
+   "date": "2026-11-23",
+   "deal": "KEM-054",
+   "pr": "#75"
+  },
+  {
+   "date": "2026-11-23",
+   "deal": "KEM-053",
+   "pr": "#75"
+  },
+  {
+   "date": "2026-11-23",
+   "deal": "ALL",
+   "pr": "#75"
+  },
   {
    "date": "2026-11-23",
    "deal": "KEM-052",
@@ -603,7 +668,7 @@ window.KEMEK_PIPELINE = {
    "pr": "#10"
   }
  ],
- "disclaimer": "Indicative end values are analytical ranges, not formal valuations. Every figure carries its source, date checked and confidence. Legal packs, title, planning and surveys must be checked before bidding.",
+ "disclaimer": "Indicative end values are analytical ranges, not formal valuations. Every figure carries its source, date checked and confidence. Legal packs, title, planning and surveys must be checked before any offer is made.",
  "deals": [
   {
    "id": "KEM-001",
@@ -1295,7 +1360,7 @@ window.KEMEK_PIPELINE = {
     160000,
     160000
    ],
-   "guide_label": "£160k+ guide (plus fees)",
+   "guide_label": "£160k+ guide",
    "value": [
     595000,
     662000,
@@ -1879,7 +1944,7 @@ window.KEMEK_PIPELINE = {
     210000,
     210000
    ],
-   "guide_label": "£210k+ guide (plus fees)",
+   "guide_label": "£210k+ guide",
    "value": [
     365000,
     400000,
@@ -1920,7 +1985,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-026",
-   "headline": "4-bed semi, Little Houghton (unsold lot)",
+   "headline": "4-bed semi, Little Houghton",
    "area": "Little Houghton, Northampton",
    "outcode": "NN7",
    "region": "England",
@@ -1932,7 +1997,7 @@ window.KEMEK_PIPELINE = {
     250000,
     275000
    ],
-   "guide_label": "£250k–£275k guide (plus fees)",
+   "guide_label": "£250k–£275k guide",
    "value": [
     270000,
     285000,
@@ -1976,7 +2041,7 @@ window.KEMEK_PIPELINE = {
    "pinned": true,
    "deal_room": "deal-room/horwood.json",
    "value_source": "Valuation by Cockrams Survey Ltd for the bridging lender · reported 28 Sep 2026",
-   "headline": "Grade II listed house in a former manor estate — WON at auction",
+   "headline": "Grade II listed house in a former manor estate",
    "area": "Buckinghamshire",
    "outcode": "MK17",
    "region": "England",
@@ -2041,7 +2106,7 @@ window.KEMEK_PIPELINE = {
     30000,
     30000
    ],
-   "guide_label": "£30k+ guide (plus fees)",
+   "guide_label": "£30k+ guide",
    "value": [
     0,
     0,
@@ -2082,7 +2147,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-031",
-   "headline": "Detached 1850s cottage, 119 sq m, with office/gym and garden room, Crays Hill — pre-auction offer of £480k awaiting acceptance",
+   "headline": "Detached 1850s cottage, 119 sq m, with office/gym and garden room, Crays Hill — offer of £480k awaiting acceptance",
    "area": "Crays Hill, Billericay, Essex",
    "outcode": "CM11",
    "region": "East of England",
@@ -2094,7 +2159,7 @@ window.KEMEK_PIPELINE = {
     480000,
     480000
    ],
-   "guide_label": "Pre-auction offer £480,000 · awaiting acceptance · guide was £445k+ (plus fees)",
+   "guide_label": "Offer £480,000 · awaiting acceptance · guide was £445k+",
    "value": [
     650000,
     700000,
@@ -2149,7 +2214,7 @@ window.KEMEK_PIPELINE = {
     10000,
     30000
    ],
-   "guide_label": "£10k–£30k guide (plus fees)",
+   "guide_label": "£10k–£30k guide",
    "value": [
     0,
     0,
@@ -2190,7 +2255,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-028",
-   "headline": "4-bed semi with annexe, Harwich — online auction, offer £215k, resale £400k+",
+   "headline": "4-bed semi with annexe, Harwich — offer £215k, resale £400k+",
    "area": "Harwich, Essex",
    "outcode": "CO12",
    "region": "England",
@@ -2202,7 +2267,7 @@ window.KEMEK_PIPELINE = {
     190000,
     190000
    ],
-   "guide_label": "£190k guide (plus fees) · minimum opening bid",
+   "guide_label": "£190k guide",
    "value": [
     400000,
     425000,
@@ -2246,7 +2311,7 @@ window.KEMEK_PIPELINE = {
    "id": "KEM-032",
    "deal_room": "deal-room/hillway.json",
    "value_source": "Director's view of the house after turnaround, 16 Oct 2026: £600k / £660k / £750k · evidence beside it: Rightmove estimate £600,000 (range £525k–£675k, subsidence not reflected); 132 sq m × Woburn Sands £/sq m = £495k–£649k",
-   "headline": "Detached 4-bed bungalow, 132 sq m, on a 0.13-acre plot, Woburn Sands — pre-auction offer of £390k awaiting acceptance",
+   "headline": "Detached 4-bed bungalow, 132 sq m, on a 0.13-acre plot, Woburn Sands — offer of £390k awaiting acceptance",
    "area": "Woburn Sands, Milton Keynes, Buckinghamshire",
    "outcode": "MK17",
    "region": "South East",
@@ -2258,7 +2323,7 @@ window.KEMEK_PIPELINE = {
     390000,
     390000
    ],
-   "guide_label": "Pre-auction offer £390,000 · awaiting acceptance (plus fees)",
+   "guide_label": "Offer £390,000 · awaiting acceptance",
    "value": [
     600000,
     660000,
@@ -2299,8 +2364,8 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-033",
    "deal_room": "deal-room/longitude.json",
-   "value_source": "Director's view, 23 Oct 2026: £260k / £295k / £340k · evidence beside it: Flat 53 sold £298,000 (Sep 2020); Rightmove estimate £260,000 (range £210k–£310k, 5 Oct 2026); similar flats nearby £295,000 (range £240k–£350k); shared-ownership full values in the block £280,000–£350,000 (2026); Flat 58 in the block sold £182,650 (Apr 2024); no bids at the £110k–£160k auction guide (Oct 2026); legal pack read 23 Oct: lease to 2198 at a peppercorn, £10,490 of the seller's costs under the special conditions, Southern Housing's clause 3(19) certificate needed on every sale",
-   "headline": "Two-bed first-floor flat, 71 sq m, a hundred yards from East Croydon station — purchase agreed at £165,000 through the auctioneer; completion 1 December",
+   "value_source": "Director's view, 23 Oct 2026: £260k / £295k / £340k · evidence beside it: Flat 53 sold £298,000 (Sep 2020); Rightmove estimate £260,000 (range £210k–£310k, 5 Oct 2026); similar flats nearby £295,000 (range £240k–£350k); shared-ownership full values in the block £280,000–£350,000 (2026); Flat 58 in the block sold £182,650 (Apr 2024); no offers at the £110k–£160k guide (Oct 2026); legal pack read 23 Oct: lease to 2198 at a peppercorn, £10,490 of the seller's costs under the special conditions, Southern Housing's clause 3(19) certificate needed on every sale",
+   "headline": "Two-bed first-floor flat, 71 sq m, a hundred yards from East Croydon station — purchase agreed at £165,000; completion 1 December",
    "area": "Addiscombe Grove, East Croydon",
    "outcode": "CR0",
    "region": "London",
@@ -2312,7 +2377,7 @@ window.KEMEK_PIPELINE = {
     165000,
     165000
    ],
-   "guide_label": "Purchase price £165,000 · auction sales memorandum · completion 1 December 2026 (subject to exchange)",
+   "guide_label": "Purchase price £165,000 · sales memorandum issued · completion 1 December 2026 (subject to exchange)",
    "value": [
     260000,
     295000,
@@ -2354,7 +2419,7 @@ window.KEMEK_PIPELINE = {
    "id": "KEM-034",
    "deal_room": "deal-room/tharp.json",
    "value_source": "Director's view, 4 Nov 2026: £370k / £535k / £700k from Rightmove's estimate (£535,000) and range (£370k–£700k) for similar houses in CB7 · evidence beside it: marketed at a £410,000 guide and then offers over £375,000 without selling; the building's last three-bed sale £380,000 (Jul 2015) and last recorded sale in the postcode £650,000 (Feb 2017); three-bed houses nearby asking £221–£246 a sq ft; Kemek's reading of the local evidence £375k–£445k",
-   "headline": "Three-bed house, 1,801 sq ft, in a Grade II* listed former stable block on a parkland estate near Newmarket — at auction, guide £250,000",
+   "headline": "Three-bed house, 1,801 sq ft, in a Grade II* listed former stable block on a parkland estate near Newmarket — guide £250,000",
    "area": "Chippenham, near Newmarket, Cambridgeshire",
    "outcode": "CB7",
    "region": "East of England",
@@ -2366,7 +2431,7 @@ window.KEMEK_PIPELINE = {
     250000,
     250000
    ],
-   "guide_label": "Auction guide £250,000 plus fees · Auction House East Anglia · auction date to be confirmed",
+   "guide_label": "Guide £250,000 · date to be confirmed",
    "value": [
     370000,
     535000,
@@ -2408,7 +2473,7 @@ window.KEMEK_PIPELINE = {
    "id": "KEM-035",
    "deal_room": "deal-room/mersea.json",
    "value_source": "Kemek's analytical range, 4 Nov 2026: £255k / £275k / £300k after a light refresh · evidence beside it: the house sold for £315,000 in February 2022; a three-bed period terrace on the same road is guided at £270,000–£280,000; terraced houses nearby (CO2) sold for £207,500–£290,000 in 2026, sizes unknown; the low case allows for a loft room without building regulations sign-off",
-   "headline": "Victorian bay-fronted terrace on three floors, a short walk from Colchester city centre, sold empty by a lender — online auction, guide £180,000",
+   "headline": "Victorian bay-fronted terrace on three floors, a short walk from Colchester city centre, sold empty by a lender — guide £180,000",
    "area": "Colchester, Essex",
    "outcode": "CO2",
    "region": "East of England",
@@ -2420,7 +2485,7 @@ window.KEMEK_PIPELINE = {
     180000,
     180000
    ],
-   "guide_label": "Online auction guide £180,000 plus fees · Auction House East Anglia · bidding 23–24 Nov 2026",
+   "guide_label": "Guide £180,000 · closing 24 Nov 2026",
    "value": [
     255000,
     275000,
@@ -2461,8 +2526,8 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-036",
-   "value_source": "Kemek's analytical range, 23 Nov 2026, after a light refresh: £250k / £270k / £290k · evidence: a terraced house on the same road sold for £275,000 (Feb 2025); terraced sales in a nearby ME2 postcode averaged £270,000 in the year to Sep 2025; sizes and condition not seen; lot not yet viewed",
-   "headline": "Vacant three-bed mid-terrace house in Strood, Rochester — auction 25 Nov, guide £175,000+",
+   "value_source": "Kemek's analytical range, 23 Nov 2026, after a light refresh: £250k / £270k / £290k · evidence: a terraced house on the same road sold for £275,000 (Feb 2025); terraced sales in a nearby ME2 postcode averaged £270,000 in the year to Sep 2025; sizes and condition not seen; not yet viewed",
+   "headline": "Vacant three-bed mid-terrace house in Strood, Rochester — closing 25 Nov, guide £175,000+",
    "area": "Strood, Rochester, Kent",
    "outcode": "ME2",
    "region": "South East",
@@ -2474,7 +2539,7 @@ window.KEMEK_PIPELINE = {
     175000,
     175000
    ],
-   "guide_label": "£175k+ guide (plus fees) · Auction House London · live-stream auction 25 Nov 2026",
+   "guide_label": "£175k+ guide · closing 25 Nov 2026",
    "value": [
     250000,
     270000,
@@ -2515,8 +2580,8 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-037",
-   "value_source": "Kemek's analytical range, 23 Nov 2026, after refurbishment as a family house: £280k / £320k / £360k · evidence: PO5 terraced sales averaged £371,978 over the last year (all sizes); nearby houses sold for £260,000–£262,420 in May–June 2026, sizes unknown; the same house was offered at a £250,000+ guide earlier in 2026 and is back at auction; use as an HMO would need planning permission in Portsmouth (to confirm)",
-   "headline": "Vacant five-bed mid-terrace house in Southsea — online auction 30 Nov–1 Dec, guide £210,000+",
+   "value_source": "Kemek's analytical range, 23 Nov 2026, after refurbishment as a family house: £280k / £320k / £360k · evidence: PO5 terraced sales averaged £371,978 over the last year (all sizes); nearby houses sold for £260,000–£262,420 in May–June 2026, sizes unknown; the same house was offered at a £250,000+ guide earlier in 2026 and is back on the market; use as an HMO would need planning permission in Portsmouth (to confirm)",
+   "headline": "Vacant five-bed mid-terrace house in Southsea — closing 1 Dec, guide £210,000+",
    "area": "Southsea, Portsmouth, Hampshire",
    "outcode": "PO5",
    "region": "South East",
@@ -2528,7 +2593,7 @@ window.KEMEK_PIPELINE = {
     210000,
     210000
    ],
-   "guide_label": "£210k+ guide (plus fees) · Auction House London · online auction 30 Nov–1 Dec 2026",
+   "guide_label": "£210k+ guide · closing 1 Dec 2026",
    "value": [
     280000,
     320000,
@@ -2569,26 +2634,26 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-038",
-   "value_source": "Not yet assessed: the lot's house type, condition and tenure are not yet seen · area evidence: DA1 terraced sales averaged £373,591 over the last year; three-bed terraces sold for £370,000–£427,000 in early 2026 · a guide this far below local sales usually means heavy works or a legal issue: read the legal pack first",
-   "headline": "Three-bed house for refurbishment in Dartford — auction 25 Nov, guide £180,000+",
+   "value_source": "Not yet assessed: the house type, condition and tenure are not yet seen · area evidence: DA1 terraced sales averaged £373,591 over the last year; three-bed terraces sold for £370,000–£427,000 in early 2026 · a guide this far below local sales usually means heavy works or a legal issue: read the legal pack first",
+   "headline": "Three-bed house for refurbishment in Dartford — closing 25 Nov, guide £180,000+",
    "area": "Dartford, Kent",
    "outcode": "DA1",
    "region": "South East",
    "nation": "England",
    "type": "House (type to confirm)",
    "category": "Residential",
-   "config": "3 bed · listed by the auctioneer as a refurbishment opportunity",
+   "config": "3 bed · marketed as a refurbishment opportunity",
    "guide": [
     180000,
     180000
    ],
-   "guide_label": "£180k+ guide (plus fees) · Auction House London · live-stream auction 25 Nov 2026",
+   "guide_label": "£180k+ guide · closing 25 Nov 2026",
    "value": [
     0,
     0,
     0
    ],
-   "value_label": "NOT ASSESSED — lot details not yet seen",
+   "value_label": "NOT ASSESSED — property details not yet seen",
    "value_kind": "Resale value (not yet assessed)",
    "tax": "SDLT_RES_HIGHER",
    "confidence": "Low",
@@ -2623,26 +2688,26 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-039",
-   "value_source": "Not yet assessed: the lot's house type, condition and tenure are not yet seen · area evidence: three-bed terraced houses in SE18 sold for £465,000–£565,000 in Nov–Dec 2025; SE18 prices 2–4% below a year earlier · a guide this far below local sales usually means heavy works or a legal issue: read the legal pack first",
-   "headline": "Three-bed house for refurbishment in Woolwich — auction 25 Nov, guide £220,000+",
+   "value_source": "Not yet assessed: the house type, condition and tenure are not yet seen · area evidence: three-bed terraced houses in SE18 sold for £465,000–£565,000 in Nov–Dec 2025; SE18 prices 2–4% below a year earlier · a guide this far below local sales usually means heavy works or a legal issue: read the legal pack first",
+   "headline": "Three-bed house for refurbishment in Woolwich — closing 25 Nov, guide £220,000+",
    "area": "Woolwich, London",
    "outcode": "SE18",
    "region": "London",
    "nation": "England",
    "type": "House (type to confirm)",
    "category": "Residential",
-   "config": "3 bed · listed by the auctioneer as a refurbishment opportunity",
+   "config": "3 bed · marketed as a refurbishment opportunity",
    "guide": [
     220000,
     220000
    ],
-   "guide_label": "£220k+ guide (plus fees) · Auction House London · live-stream auction 25 Nov 2026",
+   "guide_label": "£220k+ guide · closing 25 Nov 2026",
    "value": [
     0,
     0,
     0
    ],
-   "value_label": "NOT ASSESSED — lot details not yet seen",
+   "value_label": "NOT ASSESSED — property details not yet seen",
    "value_kind": "Resale value (not yet assessed)",
    "tax": "SDLT_RES_HIGHER",
    "confidence": "Low",
@@ -2677,26 +2742,26 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-040",
-   "value_source": "Not yet assessed: the lot's house type, condition and tenure are not yet seen · area evidence: TW16 terraced sales averaged £467,819 over three years; the 2026 average is £478,461 from 13 sales · a guide this far below local sales usually means heavy works or a legal issue: read the legal pack first",
-   "headline": "Three-bed house for refurbishment in Sunbury-on-Thames — auction 25 Nov, guide £225,000+",
+   "value_source": "Not yet assessed: the house type, condition and tenure are not yet seen · area evidence: TW16 terraced sales averaged £467,819 over three years; the 2026 average is £478,461 from 13 sales · a guide this far below local sales usually means heavy works or a legal issue: read the legal pack first",
+   "headline": "Three-bed house for refurbishment in Sunbury-on-Thames — closing 25 Nov, guide £225,000+",
    "area": "Sunbury-on-Thames, Surrey",
    "outcode": "TW16",
    "region": "South East",
    "nation": "England",
    "type": "House (type to confirm)",
    "category": "Residential",
-   "config": "3 bed · listed by the auctioneer as a refurbishment opportunity",
+   "config": "3 bed · marketed as a refurbishment opportunity",
    "guide": [
     225000,
     225000
    ],
-   "guide_label": "£225k+ guide (plus fees) · Auction House London · live-stream auction 25 Nov 2026",
+   "guide_label": "£225k+ guide · closing 25 Nov 2026",
    "value": [
     0,
     0,
     0
    ],
-   "value_label": "NOT ASSESSED — lot details not yet seen",
+   "value_label": "NOT ASSESSED — property details not yet seen",
    "value_kind": "Resale value (not yet assessed)",
    "tax": "SDLT_RES_HIGHER",
    "confidence": "Low",
@@ -2732,7 +2797,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-041",
    "value_source": "Kemek's analytical range, 23 Nov 2026: £480k / £530k / £580k · evidence: this house sold for £432,500 in Nov 2020 (146 sq m); a four-bed detached house on the same road sold for £415,000 in Sep 2021; renovated four-bed detached houses on the same road are asking £600,000–£650,000 (asking, not sold); prices locally about 8% lower than a year ago",
-   "headline": "Four-bed detached house in Great Horkesley, Colchester — auction 9 Dec, guide £475,000",
+   "headline": "Four-bed detached house in Great Horkesley, Colchester — closing 9 Dec, guide £475,000",
    "area": "Great Horkesley, Colchester, Essex",
    "outcode": "CO6",
    "region": "East of England",
@@ -2744,7 +2809,7 @@ window.KEMEK_PIPELINE = {
     475000,
     475000
    ],
-   "guide_label": "£475,000 guide (plus fees) · Auction House East Anglia · 9 Dec 2026, lot 64",
+   "guide_label": "£475,000 guide · closing 9 Dec 2026",
    "value": [
     480000,
     530000,
@@ -2786,7 +2851,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-042",
    "value_source": "Kemek's analytical range, 23 Nov 2026: £100k / £112k / £125k · evidence: a two-bed ground-floor flat in the same postcode, with a garden and garage, went under offer at £115,000 asking · lease length not yet seen",
-   "headline": "Two-bed flat in Clacton-on-Sea — auction, guide £65,000",
+   "headline": "Two-bed flat in Clacton-on-Sea — guide £65,000",
    "area": "Clacton-on-Sea, Essex",
    "outcode": "CO15",
    "region": "East of England",
@@ -2798,7 +2863,7 @@ window.KEMEK_PIPELINE = {
     65000,
     65000
    ],
-   "guide_label": "£65,000 guide (plus fees) · Auction House East Anglia · auction date to confirm",
+   "guide_label": "£65,000 guide · closing date to confirm",
    "value": [
     100000,
     112000,
@@ -2839,8 +2904,8 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-043",
-   "value_source": "Kemek's analytical range, 23 Nov 2026: £180k / £200k / £220k · evidence: a two-bed semi-detached bungalow in CO15 sold for £190,500 at auction in Dec 2024; another two-bed semi-detached bungalow in CO15 went under offer at a £170,000 auction guide",
-   "headline": "Two-bed semi-detached bungalow in Clacton-on-Sea — auction, guide £140,000",
+   "value_source": "Kemek's analytical range, 23 Nov 2026: £180k / £200k / £220k · evidence: a two-bed semi-detached bungalow in CO15 sold for £190,500 in Dec 2024; another two-bed semi-detached bungalow in CO15 went under offer at a £170,000 guide",
+   "headline": "Two-bed semi-detached bungalow in Clacton-on-Sea — guide £140,000",
    "area": "Clacton-on-Sea, Essex",
    "outcode": "CO15",
    "region": "East of England",
@@ -2852,7 +2917,7 @@ window.KEMEK_PIPELINE = {
     140000,
     140000
    ],
-   "guide_label": "£140,000 guide (plus fees) · Auction House East Anglia · lot 60 · auction date to confirm",
+   "guide_label": "£140,000 guide · closing date to confirm",
    "value": [
     180000,
     200000,
@@ -2893,8 +2958,8 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-044",
-   "value_source": "Not yet assessed: the lease length decides the value · evidence: a two-bed flat elsewhere in Romford with about 35 years left on its lease sold for £142,000 at auction in Apr 2026; a £90,000 guide on a two-bed flat in this part of Romford usually means a short lease; read the legal pack first",
-   "headline": "Two-bed flat in Romford — auction, guide £90,000+",
+   "value_source": "Not yet assessed: the lease length decides the value · evidence: a two-bed flat elsewhere in Romford with about 35 years left on its lease sold for £142,000 in Apr 2026; a £90,000 guide on a two-bed flat in this part of Romford usually means a short lease; read the legal pack first",
+   "headline": "Two-bed flat in Romford — guide £90,000+",
    "area": "Gidea Park, Romford, London",
    "outcode": "RM2",
    "region": "London",
@@ -2906,7 +2971,7 @@ window.KEMEK_PIPELINE = {
     90000,
     90000
    ],
-   "guide_label": "£90,000+ guide (plus fees) · Auction House · lot 7 · auction date to confirm",
+   "guide_label": "£90,000+ guide · closing date to confirm",
    "value": [
     0,
     0,
@@ -2948,7 +3013,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-045",
    "value_source": "Not yet assessed: the lease, service charge and the building's fire-safety (EWS1) position are not yet seen · evidence: a two-bed, two-bath flat in the same development is asking offers over £250,000 with a long lease; a £100,000 guide suggests a short lease, a shared-ownership share or a building issue; read the legal pack first",
-   "headline": "Two-bed flat in a gated development in Barking — auction, guide £100,000+",
+   "headline": "Two-bed flat in a gated development in Barking — guide £100,000+",
    "area": "Barking, London",
    "outcode": "IG11",
    "region": "London",
@@ -2960,7 +3025,7 @@ window.KEMEK_PIPELINE = {
     100000,
     100000
    ],
-   "guide_label": "£100,000+ guide (plus fees) · Auction House · lot 8 · auction date to confirm",
+   "guide_label": "£100,000+ guide · closing date to confirm",
    "value": [
     0,
     0,
@@ -3002,7 +3067,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-046",
    "value_source": "Kemek's analytical range, 23 Nov 2026: £320k / £350k / £380k · evidence: a one-bed flat in the same building sold for £378,000 in May 2025; this flat sold for £297,000 in Aug 2013; two-bed flats in the building are asking £450,000–£475,000 · the guide is well below the building's sales, so check the lease and the fire-safety (EWS1) position first",
-   "headline": "One-bed flat in a modern block in Islington — auction, guide £240,000+",
+   "headline": "One-bed flat in a modern block in Islington — guide £240,000+",
    "area": "Islington, London",
    "outcode": "N1",
    "region": "London",
@@ -3014,7 +3079,7 @@ window.KEMEK_PIPELINE = {
     240000,
     240000
    ],
-   "guide_label": "£240,000+ guide (plus fees) · Auction House · auction date to confirm",
+   "guide_label": "£240,000+ guide · closing date to confirm",
    "value": [
     320000,
     350000,
@@ -3056,7 +3121,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-047",
    "value_source": "Kemek's analytical range, 23 Nov 2026: £160k / £170k / £180k · evidence: two-bed flats in the same block sold for £170,000 (Mar 2025), £175,000 (Jun 2024) and £165,000 (Apr 2023) · check the lease and the reason for the low guide",
-   "headline": "Two-bed apartment in Colchester — auction, guide £105,000",
+   "headline": "Two-bed apartment in Colchester — guide £105,000",
    "area": "Colchester, Essex",
    "outcode": "CO2",
    "region": "East of England",
@@ -3068,7 +3133,7 @@ window.KEMEK_PIPELINE = {
     105000,
     105000
    ],
-   "guide_label": "£105,000 guide (plus fees) · Auction House · lot 119 · auction date to confirm",
+   "guide_label": "£105,000 guide · closing date to confirm",
    "value": [
     160000,
     170000,
@@ -3110,7 +3175,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-048",
    "value_source": "Kemek's analytical range, 23 Nov 2026: £155k / £170k / £185k · evidence: a two-bed maisonette nearby in Stanway is guided at £170,000 (asking, not sold) · lease not yet seen",
-   "headline": "Two-bed maisonette in Stanway, Colchester — auction, guide £140,000",
+   "headline": "Two-bed maisonette in Stanway, Colchester — guide £140,000",
    "area": "Stanway, Colchester, Essex",
    "outcode": "CO3",
    "region": "East of England",
@@ -3122,7 +3187,7 @@ window.KEMEK_PIPELINE = {
     140000,
     140000
    ],
-   "guide_label": "£140,000 guide (plus fees) · Auction House · lot 120 · auction date to confirm",
+   "guide_label": "£140,000 guide · closing date to confirm",
    "value": [
     155000,
     170000,
@@ -3164,7 +3229,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-049",
    "value_source": "Not yet assessed: bedrooms, tenure and any shared-ownership or cladding terms not yet seen · evidence in the same block: a flat sold for £187,500 in Sep 2023; open-market one-bed flats are asking about £175,000 and two-beds about £230,000 · a £90,000 guide is about half of that, so read the legal pack first",
-   "headline": "Apartment in central Milton Keynes — auction, guide £90,000 (one of two lots in the block)",
+   "headline": "Apartment in central Milton Keynes — guide £90,000 (one of two flats for sale in the block)",
    "area": "Campbell Park, Milton Keynes",
    "outcode": "MK9",
    "region": "South East",
@@ -3176,7 +3241,7 @@ window.KEMEK_PIPELINE = {
     90000,
     90000
    ],
-   "guide_label": "£90,000 guide (plus fees) · Auction House · auction date to confirm",
+   "guide_label": "£90,000 guide · closing date to confirm",
    "value": [
     0,
     0,
@@ -3218,7 +3283,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-050",
    "value_source": "Not yet assessed: bedrooms, tenure and any shared-ownership or cladding terms not yet seen · evidence in the same block: a flat sold for £187,500 in Sep 2023; open-market one-bed flats are asking about £175,000 and two-beds about £230,000 · a £90,000 guide is about half of that, so read the legal pack first",
-   "headline": "Apartment in central Milton Keynes — auction, guide £90,000 (second of two lots in the block)",
+   "headline": "Apartment in central Milton Keynes — guide £90,000 (second of two flats for sale in the block)",
    "area": "Campbell Park, Milton Keynes",
    "outcode": "MK9",
    "region": "South East",
@@ -3230,7 +3295,7 @@ window.KEMEK_PIPELINE = {
     90000,
     90000
    ],
-   "guide_label": "£90,000 guide (plus fees) · Auction House · auction date to confirm",
+   "guide_label": "£90,000 guide · closing date to confirm",
    "value": [
     0,
     0,
@@ -3271,8 +3336,8 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-051",
-   "value_source": "Kemek's analytical range, 23 Nov 2026: £420k / £470k / £520k · evidence: detached houses on the same road sold for £519,000 (Jul 2025), £527,500 (Mar 2025) and £625,000 (Jul 2025), but they may be larger; bedrooms not stated for this lot · a £330,000 guide is well below them, so check size, condition and title first",
-   "headline": "Detached house in Broughton, Milton Keynes — auction, guide £330,000",
+   "value_source": "Kemek's analytical range, 23 Nov 2026: £420k / £470k / £520k · evidence: detached houses on the same road sold for £519,000 (Jul 2025), £527,500 (Mar 2025) and £625,000 (Jul 2025), but they may be larger; bedrooms not stated for this house · a £330,000 guide is well below them, so check size, condition and title first",
+   "headline": "Detached house in Broughton, Milton Keynes — guide £330,000",
    "area": "Broughton, Milton Keynes",
    "outcode": "MK10",
    "region": "South East",
@@ -3284,7 +3349,7 @@ window.KEMEK_PIPELINE = {
     330000,
     330000
    ],
-   "guide_label": "£330,000 guide (plus fees) · Auction House · auction date to confirm",
+   "guide_label": "£330,000 guide · closing date to confirm",
    "value": [
     420000,
     470000,
@@ -3326,7 +3391,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-052",
    "value_source": "Not yet assessed: a £90,000 guide is about a third of local prices, so the reason (a sitting tenant, the construction type or the condition) must come from the legal pack first · evidence: a terraced house on the same street sold for £235,000 in Apr 2021; a three-bed terraced house on the same street was offered at a £190,000 guide (asking, date unclear); terraced sales in the wider area averaged £267,093 over the last year",
-   "headline": "Three-bed terraced house in Colchester — auction 9 Dec, guide £90,000+",
+   "headline": "Three-bed terraced house in Colchester — closing 9 Dec, guide £90,000+",
    "area": "Colchester, Essex",
    "outcode": "CO4",
    "region": "East of England",
@@ -3338,7 +3403,7 @@ window.KEMEK_PIPELINE = {
     90000,
     90000
    ],
-   "guide_label": "£90,000+ guide (plus fees) · Auction House London · 9 Dec 2026, lot 60A",
+   "guide_label": "£90,000+ guide · closing 9 Dec 2026",
    "value": [
     0,
     0,
@@ -3348,6 +3413,654 @@ window.KEMEK_PIPELINE = {
    "value_kind": "Resale value (not yet assessed)",
    "confidence": "Low",
    "auction_date": "2026-12-09",
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-053",
+   "value_source": "Kemek's analytical range, 23 Nov 2026, with vacant possession: £280k / £300k / £320k · evidence: three-bed terraced houses in the same postcode sold for £305,000 (Apr 2026) and £365,000 (Jan 2025); a two-bed in the same postcode sold for £329,000 (Aug 2018) · let at £1,450 a month (£17,400 a year), so vacant possession is not immediate",
+   "headline": "Freehold two-bed house in Rainham, let at £1,450 a month — guide £200,000+",
+   "area": "Rainham, London",
+   "outcode": "RM13",
+   "region": "London",
+   "nation": "England",
+   "type": "House",
+   "category": "Residential",
+   "config": "2 bed · freehold · let at £1,450 a month",
+   "guide": [
+    200000,
+    200000
+   ],
+   "guide_label": "£200,000+ guide · closing 17 Dec 2026",
+   "value": [
+    280000,
+    300000,
+    320000
+   ],
+   "value_label": "£280k–£320k",
+   "value_kind": "Resale value · analytical",
+   "confidence": "Medium",
+   "auction_date": "2026-12-17",
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-054",
+   "value_source": "Kemek's analytical range, 23 Nov 2026: £350k / £385k / £420k · evidence: flats in the same postcode sold for £456,000 (Nov 2025) and £475,000 (May 2026), bedroom counts not stated · lease length not yet seen; availability to confirm",
+   "headline": "Vacant one-bed second-floor flat in Kilburn — guide £275,000+",
+   "area": "Kilburn, London",
+   "outcode": "NW6",
+   "region": "London",
+   "nation": "England",
+   "type": "Flat",
+   "category": "Residential",
+   "config": "1 bed · second floor · leasehold · vacant",
+   "guide": [
+    275000,
+    275000
+   ],
+   "guide_label": "£275,000+ guide · availability to confirm",
+   "value": [
+    350000,
+    385000,
+    420000
+   ],
+   "value_label": "£350k–£420k",
+   "value_kind": "Resale value · analytical",
+   "confidence": "Low–Medium",
+   "auction_date": null,
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-055",
+   "value_source": "Kemek's analytical range, 23 Nov 2026: £260k / £280k / £300k · evidence: one-bed flats in the same development sold for £245,000 (Oct 2023) and £213,000 (Feb 2023); a two-bed in the development let at £1,650 a month · let at £1,650 a month (£19,800 a year); availability to confirm",
+   "headline": "Two-bed first-floor flat in Mitcham, let at £19,800 a year — guide £190,000+",
+   "area": "Mitcham, London",
+   "outcode": "CR4",
+   "region": "London",
+   "nation": "England",
+   "type": "Flat",
+   "category": "Residential",
+   "config": "2 bed · first floor · long leasehold · let at £1,650 a month",
+   "guide": [
+    190000,
+    190000
+   ],
+   "guide_label": "£190,000+ guide · availability to confirm",
+   "value": [
+    260000,
+    280000,
+    300000
+   ],
+   "value_label": "£260k–£300k",
+   "value_kind": "Resale value · analytical",
+   "confidence": "Low–Medium",
+   "auction_date": null,
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-056",
+   "value_source": "Not yet assessed: the guide is not yet published · evidence: this Grade II listed riverside house last sold for £875,000 in June 2007",
+   "headline": "Grade II listed four-bed Georgian riverside house in Chiswick — guide not yet published",
+   "area": "Chiswick, London",
+   "outcode": "W4",
+   "region": "London",
+   "nation": "England",
+   "type": "Terraced house (Grade II listed)",
+   "category": "Residential",
+   "config": "4 bed · Georgian · riverside",
+   "guide": [
+    0,
+    0
+   ],
+   "guide_label": "Guide not yet published",
+   "value": [
+    0,
+    0,
+    0
+   ],
+   "value_label": "NOT ASSESSED — guide not yet published",
+   "value_kind": "Resale value (not yet assessed)",
+   "confidence": "Low",
+   "auction_date": null,
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-057",
+   "value_source": "Kemek's analytical range, 23 Nov 2026: £400k / £440k / £480k · evidence: a three-bed terraced house in Dartington sold for £525,000 (Mar 2025) and a three-bed detached barn conversion for £685,000 (Sep 2025); Dartington prices about 9% lower than a year earlier · condition not yet seen",
+   "headline": "Three-bed house with garage near Dartington, Totnes — guide £350,000–£360,000",
+   "area": "Dartington, Totnes, Devon",
+   "outcode": "TQ9",
+   "region": "South West",
+   "nation": "England",
+   "type": "House",
+   "category": "Residential",
+   "config": "3 bed · garage",
+   "guide": [
+    350000,
+    360000
+   ],
+   "guide_label": "£350,000–£360,000 guide",
+   "value": [
+    400000,
+    440000,
+    480000
+   ],
+   "value_label": "£400k–£480k",
+   "value_kind": "Resale value · analytical",
+   "confidence": "Low",
+   "auction_date": null,
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-058",
+   "value_source": "Kemek's analytical range, 23 Nov 2026: £520k / £560k / £600k · evidence: a six-bed terraced house on the same road sold for £790,000 (Sep 2025); a flat on the same road sold for £290,000 (May 2024) · two self-contained two-bed flats, vacant; check the titles and leases if they are to be sold separately",
+   "headline": "Freehold house arranged as two vacant two-bed flats in Ilford — guide £425,000",
+   "area": "Ilford, London",
+   "outcode": "IG1",
+   "region": "London",
+   "nation": "England",
+   "type": "Terraced house arranged as two flats",
+   "category": "Residential",
+   "config": "2 × 2-bed self-contained flats · freehold · vacant",
+   "guide": [
+    425000,
+    425000
+   ],
+   "guide_label": "£425,000 guide",
+   "value": [
+    520000,
+    560000,
+    600000
+   ],
+   "value_label": "£520k–£600k",
+   "value_kind": "Resale value · analytical",
+   "confidence": "Low–Medium",
+   "auction_date": null,
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-059",
+   "value_source": "Kemek's analytical range, 23 Nov 2026: £850k / £950k / £1.05m · evidence: this house was marketed at £1,295,000 and then £1,050,000 (asking prices) without completing · Grade II listed; refurbishment needs listed building consent",
+   "headline": "Grade II listed six-bed former rectory with mature gardens in Brighstone, Isle of Wight — guide £775,000",
+   "area": "Brighstone, Isle of Wight",
+   "outcode": "PO30",
+   "region": "South East",
+   "nation": "England",
+   "type": "Former rectory (Grade II listed)",
+   "category": "Residential",
+   "config": "6 bed · mature gardens · scope for refurbishment",
+   "guide": [
+    775000,
+    775000
+   ],
+   "guide_label": "£775,000 guide",
+   "value": [
+    850000,
+    950000,
+    1050000
+   ],
+   "value_label": "£850k–£1.05m",
+   "value_kind": "Resale value · analytical",
+   "confidence": "Low–Medium",
+   "auction_date": null,
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-060",
+   "value_source": "Kemek's analytical range, 23 Nov 2026: £540k / £590k / £640k · evidence: this cottage sold for £480,800 in May 2013; a ground-floor two-bed on the same road is under offer at £550,000 asking; a two-bed maisonette on the road is asking £800,000 · tenure not yet confirmed",
+   "headline": "Vacant two-bed cottage with private garden in Acton's Poets' Corner — guide £550,000",
+   "area": "Acton, London",
+   "outcode": "W3",
+   "region": "London",
+   "nation": "England",
+   "type": "Cottage",
+   "category": "Residential",
+   "config": "2 bed · private garden · vacant",
+   "guide": [
+    550000,
+    550000
+   ],
+   "guide_label": "£550,000 guide",
+   "value": [
+    540000,
+    590000,
+    640000
+   ],
+   "value_label": "£540k–£640k",
+   "value_kind": "Resale value · analytical",
+   "confidence": "Low–Medium",
+   "auction_date": null,
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-061",
+   "value_source": "Kemek's analytical range, 23 Nov 2026: £520k / £575k / £630k · evidence: this house is recorded as selling for £635,000 in Mar 2022; Appleshaw sales averaged £642,167 over the last year · the guide is well below its last sale, so check the condition and the thatched roof first",
+   "headline": "Freehold three-bed house with a large garden in Appleshaw, Andover — guide £390,000–£410,000",
+   "area": "Appleshaw, Andover, Hampshire",
+   "outcode": "SP11",
+   "region": "South East",
+   "nation": "England",
+   "type": "House",
+   "category": "Residential",
+   "config": "3 bed · freehold · large garden",
+   "guide": [
+    390000,
+    410000
+   ],
+   "guide_label": "£390,000–£410,000 guide",
+   "value": [
+    520000,
+    575000,
+    630000
+   ],
+   "value_label": "£520k–£630k",
+   "value_kind": "Resale value · analytical",
+   "confidence": "Low–Medium",
+   "auction_date": null,
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-062",
+   "value_source": "Kemek's analytical range, 23 Nov 2026: £480k / £530k / £580k · evidence: in the same postcode a terraced cottage sold for £375,000 (Jan 2025) and detached houses for £522,500 (Mar 2022) and £850,000 (Oct 2022) · development potential is subject to planning",
+   "headline": "Freehold detached house on just over half an acre near Much Wenlock — guide £420,000",
+   "area": "Easthope, Much Wenlock, Shropshire",
+   "outcode": "TF13",
+   "region": "West Midlands",
+   "nation": "England",
+   "type": "Detached house",
+   "category": "Residential",
+   "config": "3 bed · freehold · just over ½ acre · development potential subject to planning",
+   "guide": [
+    420000,
+    420000
+   ],
+   "guide_label": "£420,000 guide",
+   "value": [
+    480000,
+    530000,
+    580000
+   ],
+   "value_label": "£480k–£580k",
+   "value_kind": "Resale value · analytical",
+   "confidence": "Low–Medium",
+   "auction_date": null,
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-063",
+   "value_source": "Kemek's analytical range, 23 Nov 2026: £240k / £265k / £290k · evidence: semi-detached houses in the same postcode sold for £255,000 (May 2019) and £356,250 (Aug 2017); no recent sales on the road · arranged as two self-contained flats, vacant",
+   "headline": "Semi-detached building arranged as two vacant flats, with parking and garden, in Erdington, Birmingham — guide £175,000–£200,000",
+   "area": "Erdington, Birmingham",
+   "outcode": "B24",
+   "region": "West Midlands",
+   "nation": "England",
+   "type": "Semi-detached building arranged as two flats",
+   "category": "Residential",
+   "config": "2 flats · parking · large garden · vacant",
+   "guide": [
+    175000,
+    200000
+   ],
+   "guide_label": "£175,000–£200,000 guide",
+   "value": [
+    240000,
+    265000,
+    290000
+   ],
+   "value_label": "£240k–£290k",
+   "value_kind": "Resale value · analytical",
+   "confidence": "Low",
+   "auction_date": null,
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-23",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-064",
+   "value_source": "Not yet assessed: the guide is not yet published · evidence on the same street: a one-bed terraced house sold for £160,000 in 2014 (unconfirmed); two-bed terraced houses sold for £225,000 (Mar 2020) and £299,125 (Mar 2023)",
+   "headline": "Vacant one-bed end-of-terrace house with garden in Hollingbourne, Maidstone — guide not yet published",
+   "area": "Hollingbourne, Maidstone, Kent",
+   "outcode": "ME17",
+   "region": "South East",
+   "nation": "England",
+   "type": "End-of-terrace house",
+   "category": "Residential",
+   "config": "1 bed · garden · vacant",
+   "guide": [
+    0,
+    0
+   ],
+   "guide_label": "Guide not yet published",
+   "value": [
+    0,
+    0,
+    0
+   ],
+   "value_label": "NOT ASSESSED — guide not yet published",
+   "value_kind": "Resale value (not yet assessed)",
+   "confidence": "Low",
+   "auction_date": null,
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-23",
