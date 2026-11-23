@@ -19,7 +19,7 @@ investing · contractor accommodation · social housing (coming soon).
 | `about.html` | Family story, mission, values, team, investors |
 | `contact.html` | Enquiry form, book-a-call, phone/WhatsApp/email, hours, socials |
 | `pipeline.html` | Deal Pipeline — cards, filters, comparison table, Conservative / Base / Upside calculator, evidence drawer |
-| `deal.html?id=KEM-001` | Property detail page for one pipeline record |
+| `deal.html?id=KEM-025` | Property detail page for one pipeline record |
 | `admin/pipeline-admin.html` | Private admin/edit screen (not linked, `noindex`, blocked in `robots.txt`) |
 
 ## Deal Pipeline — how the data works
