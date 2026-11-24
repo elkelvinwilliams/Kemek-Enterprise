@@ -304,6 +304,16 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-24",
+   "deal": "KEM-081",
+   "pr": "#94"
+  },
+  {
+   "date": "2026-11-24",
+   "deal": "KEM-080",
+   "pr": "#94"
+  },
+  {
+   "date": "2026-11-24",
    "deal": "KEM-079",
    "pr": "#93"
   },
@@ -3780,6 +3790,119 @@ window.KEMEK_PIPELINE = {
     "tax",
     "auction_date",
     "photos"
+   ],
+   "research_date": "2026-11-24"
+  },
+  {
+   "id": "KEM-080",
+   "value_source": "Kemek's analytical range, 24 Nov 2026, after the new roof and renovation, with vacant possession: £300k / £335k / £370k · evidence: houses on the same street sold for £308,000 (Jun 2025), £270,000 (Jun 2024) and £265,000 (Dec 2023), and recent sales on the street average about £2,753 per sq m · a five-bedroom end-of-terrace house in a Grade II listed terrace of about 1820; the roof has to be replaced in slate under the listing, and works need listed building consent · floor area, condition and occupancy to confirm in the legal pack · the guide is about 40% below the mid value, before the roof and renovation costs",
+   "headline": "Five-bed Grade II listed period house needing a new roof in Huntingdon, Cambridgeshire — closing 9 Dec, guide £200,000",
+   "area": "Huntingdon, Cambridgeshire",
+   "outcode": "PE29",
+   "region": "East of England",
+   "nation": "England",
+   "type": "End-of-terrace house (Grade II listed, about 1820)",
+   "category": "Residential",
+   "config": "5 bed · Grade II listed · new slate roof needed · needs renovation · freehold · fast trains to London",
+   "guide": [
+    200000,
+    200000
+   ],
+   "guide_label": "£200,000 guide · closing 9 Dec 2026",
+   "value": [
+    300000,
+    335000,
+    370000
+   ],
+   "value_label": "£300k–£370k",
+   "value_kind": "Resale value · analytical · after roof and renovation",
+   "confidence": "Low",
+   "auction_date": "2026-12-09",
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-24",
+   "overrides": {
+    "auction_fee": 2400,
+    "_note": "Buyer's fees £2,400 including VAT (£1,200 + £1,200), from the sale terms."
+   },
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date",
+    "overrides"
+   ],
+   "research_date": "2026-11-24"
+  },
+  {
+   "id": "KEM-081",
+   "value_source": "Kemek's analytical range, 24 Nov 2026, with vacant possession: £215k / £240k / £260k · evidence: terraced houses in the same postcode sold for £218,000 (two-bed, Feb 2025), £238,500 (Apr 2024), £255,000 (May 2023), £260,000 (Dec 2022) and £253,000 (Aug 2022), and a house next door sold for £295,000 (Nov 2024) · bedrooms, condition, tenure and occupancy to confirm in the legal pack · the guide is about 33% below the mid value",
+   "headline": "Terraced house in Kings Norton, Birmingham — closing 1 Dec, guide £160,000",
+   "area": "Kings Norton, Birmingham",
+   "outcode": "B30",
+   "region": "West Midlands",
+   "nation": "England",
+   "type": "Terraced house",
+   "category": "Residential",
+   "config": "terraced house · near shops, schools and the station · bedrooms, tenure and condition to confirm",
+   "guide": [
+    160000,
+    160000
+   ],
+   "guide_label": "£160,000 guide · closing 1 Dec 2026",
+   "value": [
+    215000,
+    240000,
+    260000
+   ],
+   "value_label": "£215k–£260k",
+   "value_kind": "Resale value · analytical",
+   "confidence": "Low–Medium",
+   "auction_date": "2026-12-01",
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-24",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
    ],
    "research_date": "2026-11-24"
   }
