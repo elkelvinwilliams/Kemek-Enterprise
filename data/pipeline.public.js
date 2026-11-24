@@ -304,6 +304,11 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-24",
+   "deal": "KEM-087",
+   "pr": "#98"
+  },
+  {
+   "date": "2026-11-24",
    "deal": "KEM-086",
    "pr": "#97"
   },
@@ -4172,6 +4177,60 @@ window.KEMEK_PIPELINE = {
    "value_kind": "Resale value · analytical",
    "confidence": "Low",
    "auction_date": "2026-12-02",
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-24",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-24"
+  },
+  {
+   "id": "KEM-087",
+   "value_source": "Kemek's analytical range, 24 Nov 2026, after modernisation, with vacant possession: £215k / £240k / £255k · evidence: three-bedroom semi-detached houses in the same postcode sold for £242,175 (Oct 2025), £212,500 (Nov 2024), £245,000 (Jul 2023), £260,000 (Dec 2022), £240,000 (Dec 2022), £255,000 (Oct 2022) and £205,000 (Mar 2021); semi-detached houses on the street averaged about £253,600 over the last year · confidence is High because the evidence is recent and like-for-like · the guide is about 71% below the mid value, far below local prices: expect strong bidding, and check the legal pack for the reason (construction type, title, structure or occupancy) before relying on this range · vacant; needs modernisation",
+   "headline": "Vacant three-bed semi with garage and gardens in Fordhouses, Wolverhampton — closing 9 Dec, guide from £59,000",
+   "area": "Fordhouses, Wolverhampton",
+   "outcode": "WV10",
+   "region": "West Midlands",
+   "nation": "England",
+   "type": "Semi-detached house",
+   "category": "Residential",
+   "config": "3 bed · 3 receptions · garage · gardens · freehold · vacant · needs modernisation",
+   "guide": [
+    59000,
+    69000
+   ],
+   "guide_label": "£59,000–£69,000 guide (listings differ) · closing 9 Dec 2026",
+   "value": [
+    215000,
+    240000,
+    255000
+   ],
+   "value_label": "£215k–£255k",
+   "value_kind": "Resale value · analytical · after modernisation",
+   "confidence": "High",
+   "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-24",
