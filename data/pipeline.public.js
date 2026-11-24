@@ -303,6 +303,11 @@ window.KEMEK_PIPELINE = {
  ],
  "changelog": [
   {
+   "date": "2026-11-24",
+   "deal": "KEM-079",
+   "pr": "#93"
+  },
+  {
    "date": "2026-11-23",
    "deal": "KEM-075",
    "pr": "#92"
@@ -3716,6 +3721,67 @@ window.KEMEK_PIPELINE = {
     "photos"
    ],
    "research_date": "2026-11-23"
+  },
+  {
+   "id": "KEM-079",
+   "value_source": "Director's view, 24 Nov 2026: £188k / £198k / £208k from Zoopla's estimate for the house (£198,000; range £188k–£208k; Zoopla rates it high confidence) · evidence beside it: houses on the same street sold for £180,000 (May 2025), £165,000 (Sep 2025), £160,000 (Jan 2025) and £156,000 (Feb 2024); a detached house nearby sold for £196,000 (Mar 2026), and detached houses across the village averaged about £230,000–£237,000 over the last year; Kemek's reading of the local evidence £170k–£195k · Zoopla's rental estimate £1,100 a month (range £1,000–£1,150), about 10.4% a year gross of the guide · described as well maintained; previously marketed through an estate agent · tenure and occupancy to confirm in the legal pack",
+   "headline": "Three-bed detached house in Sacriston, near Durham — closing 24 Nov, guide £127,000",
+   "area": "Sacriston, County Durham",
+   "outcode": "DH7",
+   "region": "North East",
+   "nation": "England",
+   "type": "Detached house",
+   "category": "Residential",
+   "config": "3 bed · detached · front garden · well maintained (reported) · tenure to confirm",
+   "guide": [
+    127000,
+    127000
+   ],
+   "guide_label": "£127,000 guide · closing 24 Nov 2026",
+   "value": [
+    188000,
+    198000,
+    208000
+   ],
+   "value_label": "£188k–£208k",
+   "value_kind": "Resale value · director's view",
+   "confidence": "Low–Medium",
+   "auction_date": "2026-11-24",
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-24",
+   "photos": [
+    {
+     "src": "assets/deals/kem-079/01-front.jpg",
+     "alt": "Front: detached house with lawned front garden"
+    }
+   ],
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date",
+    "photos"
+   ],
+   "research_date": "2026-11-24"
   }
  ]
 };
