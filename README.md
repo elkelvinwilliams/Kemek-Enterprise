@@ -19,7 +19,7 @@ investing · contractor accommodation · social housing (coming soon).
 | `about.html` | Family story, mission, values, team, investors |
 | `contact.html` | Enquiry form, book-a-call, phone/WhatsApp/email, hours, socials |
 | `pipeline.html` | Deal Pipeline — cards, filters, comparison table, Conservative / Base / Upside calculator, evidence drawer |
-| `deal.html?id=KEM-025` | Property detail page for one pipeline record |
+| `deal.html?id=KEM-027` | Property detail page for one pipeline record |
 | `admin/pipeline-admin.html` | Private admin/edit screen (not linked, `noindex`, blocked in `robots.txt`) |
 
 ## Deal Pipeline — how the data works
@@ -34,7 +34,7 @@ investing · contractor accommodation · social housing (coming soon).
 
 ## Tests
 ```bash
-npm test   # node --test tests/ — public export leak check, stage/guide validity, KEM-025 facts, engine cost terms, SDLT bands
+npm test   # node --test tests/ — public export leak check, stage/guide validity, engine cost terms, SDLT bands
 ```
 The lot / guide / address consistency test and the appraisal reconciliation run beside the private dataset (`python3 -m unittest test_dataset -v` in the pipeline folder), because the source dataset carries addresses and is never committed.
 
