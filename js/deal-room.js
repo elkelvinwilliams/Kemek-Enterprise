@@ -15,7 +15,20 @@
   const ROUNDS = 310000;
   const bytes = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 
+  // A password copied from a PDF, an email or a message can arrive with a lookalike dash (‐ ‑ – —), an invisible character or
+  // surrounding spaces. The password is tried exactly as typed first, then once more with those put back to plain hyphens.
+  const tidy = p => String(p ?? '').normalize('NFKC').replace(/[­​-‍⁠﻿]/g, '')
+    .replace(/[‐-―−﹘﹣－]/g, '-').trim();
+
   async function open(room, password) {
+    const tries = [...new Set([String(password ?? ''), tidy(password)])].filter(Boolean);
+    for (const p of tries) {
+      try { return await openWith(room, p); } catch (e) { /* try the tidied form, if different */ }
+    }
+    throw new Error('That password did not open the room.');
+  }
+
+  async function openWith(room, password) {
     const subtle = global.crypto.subtle;
     const material = await subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey']);
     const derive = salt => subtle.deriveKey({ name: 'PBKDF2', salt: bytes(salt), iterations: ROUNDS, hash: 'SHA-256' }, material, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
