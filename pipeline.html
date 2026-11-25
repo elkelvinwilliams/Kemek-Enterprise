@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..600;1,6..72,200..400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=20261125d">
   <link rel="stylesheet" href="css/site.css">
   <link rel="icon" href="assets/icons/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="icon" href="assets/icons/icon-192.png" type="image/png" sizes="192x192">
@@ -86,6 +86,7 @@
     <!-- ═══ FILTERS ═════════════════════════════════════════════════════════ -->
     <section class="py-8 border-y border-[#444846]/30 bg-[#0c0e11]" aria-label="Filters">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-14">
+        <div class="mb-6"><span class="form-label">Area</span><div class="filter-row" data-filter-group="area" id="area-filter"><button class="filter-btn active" data-value="all">All</button></div></div>
         <div class="flex flex-col lg:flex-row lg:items-end gap-6">
           <div class="flex-1 grid sm:grid-cols-2 xl:grid-cols-4 gap-5">
             <div><span class="form-label">Nation</span><div class="filter-row" data-filter-group="nation">
@@ -116,6 +117,7 @@
     <!-- ═══ CARDS ═══════════════════════════════════════════════════════════ -->
     <section class="py-12 sm:py-16" aria-label="Opportunities">
       <div id="deal-grid" class="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6"></div>
+      <nav id="deal-pager" class="max-w-[1440px] mx-auto px-4 sm:px-6 md:px-14 mt-8 sm:mt-10" aria-label="Deal pages"></nav>
     </section>
 
     <!-- ═══ COMPARISON ══════════════════════════════════════════════════════ -->
@@ -208,6 +210,6 @@
   <script src="js/site.js" defer></script>
   <script src="js/deal-room.js?v=20261125b" defer></script>
   <script src="js/investor-access.js?v=20261125b" defer></script>
-  <script src="js/pipeline-ui.js?v=20261125c" defer></script>
+  <script src="js/pipeline-ui.js?v=20261125d" defer></script>
 </body>
 </html>

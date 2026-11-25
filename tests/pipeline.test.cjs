@@ -102,3 +102,14 @@ test('the pipeline opens in KEM order and says up front that the purchase price 
   assert.match(html, /KEM code/);
   assert.match(ui, /could be up to £20,000 more/);
 });
+
+test('the pipeline shows 20 deals a page with page controls, and has an area filter', () => {
+  const root = path.join(__dirname, '..');
+  const html = fs.readFileSync(path.join(root, 'pipeline.html'), 'utf8'), ui = fs.readFileSync(path.join(root, 'js', 'pipeline-ui.js'), 'utf8');
+  assert.match(html, /<nav id="deal-pager"/);
+  assert.match(html, /data-filter-group="area" id="area-filter"/);
+  assert.match(ui, /const PAGE = 20;/);
+  for (const area of ['London', 'Essex', 'Kent', 'Milton Keynes', 'Cambridge', 'Birmingham', 'Coventry', 'Manchester', 'Darlington', 'Middlesbrough', 'Hartlepool']) {
+    assert.ok(ui.includes(`['${area}',`), `area ${area} is not defined`);
+  }
+});

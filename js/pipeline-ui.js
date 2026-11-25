@@ -171,8 +171,61 @@
   /* ─── Pipeline page: filters + grid + comparison table ────────────────── */
   const grid = document.getElementById('deal-grid');
   if (grid) {
-    const state = { nation: 'all', category: 'all', confidence: 'all', band: 'all', sort: 'id', q: '', only: null };   // default order: KEM-001 first   // only: a private selection (Set of deal ids) opened with an investor's code
+    const state = { nation: 'all', category: 'all', confidence: 'all', band: 'all', area: 'all', sort: 'id', q: '', only: null, page: 0 };   // default order: KEM-001 first   // only: a private selection (Set of deal ids) opened with an investor's code
     const bandOf = d => d.guide[1] < 250000 ? 'lt250' : d.guide[1] <= 400000 ? '250-400' : 'gt400';
+    /* Areas, from the postcode district (and the region for London). Areas with fewer than three deals go under "Other areas". */
+    const tsNum = d => (/^TS(\d+)$/.exec(d.outcode || '') || [])[1] * 1;
+    const AREAS = [
+      ['London', d => d.region === 'London'],
+      ['Essex', d => /^(CO|CM|SS)\d/.test(d.outcode)],
+      ['Kent', d => /^(ME|CT|TN)\d/.test(d.outcode) || (/^DA\d/.test(d.outcode) && d.region !== 'London')],
+      ['Milton Keynes', d => /^MK\d/.test(d.outcode)],
+      ['Cambridge', d => /^CB\d/.test(d.outcode)],
+      ['Peterborough', d => /^PE\d/.test(d.outcode)],
+      ['Suffolk', d => /^IP\d/.test(d.outcode)],
+      ['Hampshire', d => /^(PO|SO|SP)\d/.test(d.outcode)],
+      ['Birmingham', d => /^B\d/.test(d.outcode)],
+      ['Black Country', d => /^(DY|WS|WV)\d/.test(d.outcode)],
+      ['Coventry', d => /^CV\d/.test(d.outcode)],
+      ['Manchester', d => /^(M|SK|OL|BL|WN)\d/.test(d.outcode)],
+      ['Darlington', d => /^DL[1-3]$/.test(d.outcode)],
+      ['County Durham', d => /^(DL\d+|DH\d+)$/.test(d.outcode) && !/^DL([6-9]|10|11)$/.test(d.outcode)],
+      ['North Yorkshire', d => /^DL([6-9]|10|11)$/.test(d.outcode)],
+      ['Middlesbrough', d => tsNum(d) >= 1 && tsNum(d) <= 9],
+      ['Redcar & Cleveland', d => tsNum(d) >= 10 && tsNum(d) <= 14],
+      ['Stockton-on-Tees', d => tsNum(d) >= 15 && tsNum(d) <= 23],
+      ['Hartlepool', d => tsNum(d) >= 24 && tsNum(d) <= 27],
+      ['Sunderland', d => /^SR\d/.test(d.outcode)],
+      ['Scotland', d => d.nation === 'Scotland'],
+      ['Wales', d => d.nation === 'Wales'],
+    ];
+    const rawArea = d => (AREAS.find(([, t]) => t(d)) || ['Other areas'])[0];
+    const areaCount = D.deals.reduce((m, d) => (m[rawArea(d)] = (m[rawArea(d)] || 0) + 1, m), {});
+    const areaOf = d => (areaCount[rawArea(d)] >= 3 ? rawArea(d) : 'Other areas');
+    const areaBox = document.getElementById('area-filter');
+    if (areaBox) {
+      const counts = D.deals.reduce((m, d) => (m[areaOf(d)] = (m[areaOf(d)] || 0) + 1, m), {});
+      const order = AREAS.map(a => a[0]).concat('Other areas').filter(a => counts[a]);
+      areaBox.insertAdjacentHTML('beforeend', order.map(a => `<button class="filter-btn" data-value="${esc(a)}">${esc(a)} <small style="opacity:.6">${counts[a]}</small></button>`).join(''));
+    }
+    const PAGE = 20;   // deals per page
+    const PAGE_KEY = 'kemek-pipeline-page';
+    const sig = () => JSON.stringify([state.nation, state.category, state.confidence, state.band, state.area, state.sort, state.q, state.only ? [...state.only].sort().join(',') : '']);
+    const pagerMarkup = (page, pages, total) => {
+      if (!total) return '';
+      if (pages <= 1) return `<p class="text-sm text-center" style="color:var(--muted)">Showing all ${total}</p>`;
+      const nums = []; for (let i = 0; i < pages; i++) if (i === 0 || i === pages - 1 || Math.abs(i - page) <= 2) nums.push(i);
+      let prev = -1, links = '';
+      for (const i of nums) {
+        if (i - prev > 1) links += '<span style="color:var(--muted);padding:0 .2rem">…</span>';
+        links += `<button type="button" class="filter-btn${i === page ? ' active' : ''}" data-page="${i}"${i === page ? ' aria-current="page"' : ''}>${i + 1}</button>`; prev = i;
+      }
+      const from = page * PAGE + 1, to = Math.min(total, (page + 1) * PAGE);
+      return `<div class="filter-row" style="justify-content:center;align-items:center">`
+        + `<button type="button" class="filter-btn" data-page="${page - 1}"${page === 0 ? ' disabled' : ''}>← Previous</button>${links}`
+        + `<button type="button" class="filter-btn" data-page="${page + 1}"${page >= pages - 1 ? ' disabled' : ''}>Next →</button></div>`
+        + `<p class="text-sm text-center mt-3" style="color:var(--muted)">Page ${page + 1} of ${pages} · showing ${from}–${to} of ${total}</p>`;
+    };
     const sorters = {
       uplift: (a, b) => base(b).gross_uplift_pct - base(a).gross_uplift_pct,
       guide: (a, b) => a.guide[0] - b.guide[0],
@@ -184,25 +237,36 @@
       (state.category === 'all' || d.category === state.category) &&
       (state.confidence === 'all' || d.confidence === state.confidence) &&
       (state.band === 'all' || bandOf(d) === state.band) &&
+      (state.area === 'all' || areaOf(d) === state.area) &&
       (!state.q || `${d.id} ${d.headline} ${d.area} ${d.type} ${d.outcode}`.toLowerCase().includes(state.q)) &&
       (!state.only || state.only.has(d.id))
     ).sort((a, b) => (state.sort === 'id' ? 0 : (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0)) || sorters[state.sort](a, b));   // KEM order is strict; other sorts put the pinned deal first
 
     const render = () => {
       const list = visible();
-      grid.innerHTML = list.length ? list.map(card).join('') : `<p class="col-span-full text-center py-16" style="color:var(--muted)">No opportunities match those filters.</p>`;
+      const pages = Math.max(1, Math.ceil(list.length / PAGE));
+      state.page = Math.min(Math.max(0, state.page), pages - 1);
+      const shown = list.slice(state.page * PAGE, state.page * PAGE + PAGE);
+      grid.innerHTML = shown.length ? shown.map(card).join('') : `<p class="col-span-full text-center py-16" style="color:var(--muted)">No opportunities match those filters.</p>`;
+      const pager = document.getElementById('deal-pager');
+      if (pager) pager.innerHTML = pagerMarkup(state.page, pages, list.length);
+      try { sessionStorage.setItem(PAGE_KEY, JSON.stringify({ sig: sig(), page: state.page })); } catch (e) { /* the page is not kept */ }
       grid.querySelectorAll('.reveal').forEach(el => requestAnimationFrame(() => el.classList.add('visible')));
       document.getElementById('deal-count').textContent = state.only ? `${list.length} of your ${state.only.size} selected` : `${list.length} of ${D.deals.length}`;
-      renderTable(list);
+      renderTable(shown);   // the comparison table follows the page
     };
     document.querySelectorAll('[data-filter-group]').forEach(group => {
       group.querySelectorAll('.filter-btn').forEach(btn => btn.addEventListener('click', () => {
         group.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active')); btn.classList.add('active');
-        state[group.dataset.filterGroup] = btn.dataset.value; render();
+        state[group.dataset.filterGroup] = btn.dataset.value; state.page = 0; render();
       }));
     });
-    document.getElementById('deal-sort')?.addEventListener('change', e => { state.sort = e.target.value; render(); });
-    document.getElementById('deal-search')?.addEventListener('input', e => { state.q = e.target.value.trim().toLowerCase(); render(); });
+    document.getElementById('deal-sort')?.addEventListener('change', e => { state.sort = e.target.value; state.page = 0; render(); });
+    document.getElementById('deal-search')?.addEventListener('input', e => { state.q = e.target.value.trim().toLowerCase(); state.page = 0; render(); });
+    document.getElementById('deal-pager')?.addEventListener('click', e => {
+      const b = e.target.closest('[data-page]'); if (!b || b.disabled) return;
+      state.page = Number(b.dataset.page); render(); grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
 
     /* Private selection: an investor's code filters the list to their deals (js/investor-access.js). The code itself is never kept;
        the deal ids it opened stay for this browser tab only, so the selection survives a visit to a deal page and back. */
@@ -211,14 +275,14 @@
       state.only = ids && ids.length ? new Set(ids) : null;
       try { state.only ? sessionStorage.setItem(KEY, JSON.stringify(ids)) : sessionStorage.removeItem(KEY); } catch (e) { /* storage unavailable: the selection lasts until the page is left */ }
       if (codeMsg) codeMsg.innerHTML = state.only ? `Private selection on · ${state.only.size} listing${state.only.size > 1 ? 's' : ''} · <button type="button" class="deal-link" id="private-code-clear" style="background:none;border:0;padding:0;cursor:pointer">show everything</button>` : '';
-      document.getElementById('private-code-clear')?.addEventListener('click', () => { setOnly(null); render(); });
+      document.getElementById('private-code-clear')?.addEventListener('click', () => { setOnly(null); state.page = 0; render(); });
     };
     if (codeForm && window.KemekInvestor) {
       try { const kept = JSON.parse(sessionStorage.getItem(KEY) || 'null'); if (Array.isArray(kept)) setOnly(kept.filter(id => D.deals.some(d => d.id === id))); } catch (e) { /* nothing kept */ }
       codeForm.addEventListener('submit', async e => {
         e.preventDefault();
         const input = document.getElementById('private-code'); codeMsg.textContent = 'Checking…';
-        try { const ids = await window.KemekInvestor.openFilter(input.value); input.value = ''; setOnly(ids.filter(id => D.deals.some(d => d.id === id))); render(); document.getElementById('deal-grid').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+        try { const ids = await window.KemekInvestor.openFilter(input.value); input.value = ''; setOnly(ids.filter(id => D.deals.some(d => d.id === id))); state.page = 0; render(); document.getElementById('deal-grid').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
         catch (x) {
           const why = x && x.offline ? 'The selection could not be reached just now: please check your connection and try again.'
             : 'That code was not recognised: please check it and try again.';
@@ -250,9 +314,10 @@
       tbl.innerHTML = `<thead><tr>${cols.map(c => `<th data-sort="${c[0]}" class="${tSort.key === c[0] ? (tSort.dir < 0 ? 'desc' : 'asc') : ''}">${c[1]}</th>`).join('')}<th></th></tr></thead>
         <tbody>${rows.map(d => `<tr>${cols.map(c => `<td class="${['guide','value','uplift','uplift_pct','tax','net'].includes(c[0]) ? 'num' : ''}">${c[2](d)}</td>`).join('')}<td><a class="deal-link" href="deal.html?id=${encodeURIComponent(d.id)}">Open →</a></td></tr>`).join('')}</tbody>`;
       tbl.querySelectorAll('th[data-sort]').forEach(th => th.addEventListener('click', () => {
-        tSort = { key: th.dataset.sort, dir: tSort.key === th.dataset.sort ? -tSort.dir : -1 }; renderTable(visible());
+        tSort = { key: th.dataset.sort, dir: tSort.key === th.dataset.sort ? -tSort.dir : -1 }; renderTable(visible().slice(state.page * PAGE, state.page * PAGE + PAGE));
       }));
     };
+    try { const kept = JSON.parse(sessionStorage.getItem(PAGE_KEY) || 'null'); if (kept && kept.sig === sig()) state.page = kept.page; } catch (e) { /* start on page 1 */ }   // back from a deal page: same page
     render();
   }
 
