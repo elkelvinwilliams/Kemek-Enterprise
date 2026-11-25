@@ -4,6 +4,7 @@ One line per correction or stage decision. The full entry (with private evidence
 
 | Date | Deal | PR | Entry |
 |---|---|---|---|
+| 2026-11-25 | KEM-165 | #104 | New record at the director's request: tenanted two-bed end-terrace house in Darlington (DL3), freehold, EPC D, let at £600 a month as reported. Offered at a £67,000 guide in an online auction that ended 17 Nov 2026 and did not sell (bidding reached £69,000). Analytical range £72k / £85k / £96k from same-street sales, confidence Medium; the guide is about 21% below the mid value, short of the 25% test. Stage Screening; availability after the auction, tenancy terms and the legal pack to check. The address goes in the private master record. |
 | 2026-11-25 | KEM-082 | #102 | Corrected from the live listing: a two-bed semi-detached bungalow, not a house. Value range unchanged. |
 | 2026-11-25 | KEM-062 | #102 | Closing date confirmed from the live listing: 10 Dec 2026. |
 | 2026-11-25 | KEM-061 | #102 | Closing date confirmed from the live listing: 10 Dec 2026. |

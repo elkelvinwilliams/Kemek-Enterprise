@@ -304,6 +304,11 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-25",
+   "deal": "KEM-165",
+   "pr": "#104"
+  },
+  {
+   "date": "2026-11-25",
    "deal": "KEM-082",
    "pr": "#102"
   },
@@ -8309,6 +8314,59 @@ window.KEMEK_PIPELINE = {
    "value_kind": "Resale value · screening estimate · confidence set by the director",
    "confidence": "High",
    "auction_date": "2026-12-09",
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-25",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-25"
+  },
+  {
+   "id": "KEM-165",
+   "value_source": "Kemek's analytical range, 25 Nov 2026, with vacant possession: £72k / £85k / £96k · evidence: houses on the same street sold for £96,000 and £72,000 (both Mar 2026), £86,000 (Sep 2025), £85,000 (Sep 2024) and £87,250 (Oct 2023); the street averaged about £84,700 over the last year; this house last sold for £69,000 in Dec 2018 · bedrooms, size and condition are not matched, and an end terrace may differ from the mid-terraces sold · the guide is about 21% below the mid value, short of Kemek's 25% test · let at £600 a month (£7,200 a year) as reported by the agent, about 10.7% gross on the guide; tenancy terms to confirm from the legal pack · offered in an online auction that ended 17 Nov 2026 and did not sell (bidding reached £69,000); availability and price after the auction to confirm",
+   "headline": "Tenanted two-bed end-terrace house in Darlington, let at £600 a month — unsold at auction 17 Nov, guide £67,000",
+   "area": "Darlington, County Durham",
+   "outcode": "DL3",
+   "region": "North East",
+   "nation": "England",
+   "type": "End-terrace house",
+   "category": "Residential",
+   "config": "2 bed · end terrace · freehold · EPC D · let at £600 a month",
+   "guide": [
+    67000,
+    67000
+   ],
+   "guide_label": "£67,000 guide · unsold at the online auction that ended 17 Nov 2026",
+   "value": [
+    72000,
+    85000,
+    96000
+   ],
+   "value_label": "£72k–£96k",
+   "value_kind": "Resale value · analytical · with vacant possession",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
