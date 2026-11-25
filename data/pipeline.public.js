@@ -305,6 +305,381 @@ window.KEMEK_PIPELINE = {
   {
    "date": "2026-11-25",
    "deal": "KEM-164",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-163",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-162",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-161",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-160",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-159",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-158",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-157",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-156",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-155",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-154",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-153",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-152",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-151",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-150",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-149",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-148",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-147",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-146",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-145",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-144",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-143",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-142",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-141",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-140",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-139",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-138",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-137",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-136",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-135",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-134",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-133",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-132",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-131",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-130",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-129",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-128",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-127",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-126",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-125",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-124",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-123",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-122",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-121",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-120",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-119",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-118",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-117",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-116",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-115",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-114",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-113",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-112",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-111",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-110",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-109",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-108",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-107",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-106",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-105",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-104",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-103",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-102",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-101",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-100",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-099",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-098",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-097",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-096",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-095",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-094",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-093",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-092",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-091",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-090",
+   "pr": "#101"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-164",
    "pr": "#100"
   },
   {
@@ -4755,7 +5130,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-090",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (627 sales compared): lower quartile £67,250, median £90,000, and £74,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £54,000 in 2005 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 54% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (627 sales compared): lower quartile £67,250, median £90,000, and £74,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £54,000 in 2005 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 54% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Two-bed terraced house in Hartlepool — closing 15 Dec, guide £34,000",
    "area": "Hartlepool",
    "outcode": "TS26",
@@ -4775,8 +5150,8 @@ window.KEMEK_PIPELINE = {
     90000
    ],
    "value_label": "£67k–£90k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -4809,7 +5184,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-091",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (77 sales compared): lower quartile £85,000, median £107,000, and £108,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 49% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (77 sales compared): lower quartile £85,000, median £107,000, and £108,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 49% below the mid value",
    "headline": "Two-bed terraced house in Boosbeck, Saltburn-by-the-Sea — closing 15 Dec, guide £55,000",
    "area": "Boosbeck, Saltburn-by-the-Sea",
    "outcode": "TS12",
@@ -4829,8 +5204,8 @@ window.KEMEK_PIPELINE = {
     108500
    ],
    "value_label": "£85k–£108k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -4863,7 +5238,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-092",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (489 sales compared): lower quartile £197,000, median £232,500, and £205,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £122,000 in 2022 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 46% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (489 sales compared): lower quartile £197,000, median £232,500, and £205,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £122,000 in 2022 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 46% below the mid value",
    "headline": "Three-bed semi-detached house in Manchester — closing 15 Dec, guide £110,000",
    "area": "Manchester",
    "outcode": "M9",
@@ -4883,8 +5258,8 @@ window.KEMEK_PIPELINE = {
     232500
    ],
    "value_label": "£197k–£232k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -4917,7 +5292,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-093",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (349 sales compared): lower quartile £200,000, median £235,000, and £218,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 45% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (349 sales compared): lower quartile £200,000, median £235,000, and £218,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 45% below the mid value",
    "headline": "Three-bed semi-detached house in Manchester — closing 15 Dec, guide £120,000",
    "area": "Manchester",
    "outcode": "M40",
@@ -4937,8 +5312,8 @@ window.KEMEK_PIPELINE = {
     235000
    ],
    "value_label": "£200k–£235k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -4971,7 +5346,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-094",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (562 sales compared): lower quartile £70,000, median £90,000, and £78,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £39,999 in 2025 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 29% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (562 sales compared): lower quartile £70,000, median £90,000, and £78,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £39,999 in 2025 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 29% below the mid value",
    "headline": "Two-bed terraced house in Middlesbrough — closing 15 Dec, guide £55,000",
    "area": "Middlesbrough",
    "outcode": "TS1",
@@ -4991,8 +5366,8 @@ window.KEMEK_PIPELINE = {
     90000
    ],
    "value_label": "£70k–£90k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5025,7 +5400,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-095",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (973 sales compared): lower quartile £215,000, median £258,500, and £295,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £39,000 in 2026 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 85% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (973 sales compared): lower quartile £215,000, median £258,500, and £295,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £39,000 in 2026 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 85% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Two-bed terraced house in Kings Heath, Birmingham — closing 9 Dec, guide £39,000",
    "area": "Kings Heath, Birmingham",
    "outcode": "B14",
@@ -5045,8 +5420,8 @@ window.KEMEK_PIPELINE = {
     295000
    ],
    "value_label": "£215k–£295k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5079,7 +5454,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-096",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (356 sales compared): lower quartile £281,500, median £323,000, and £315,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 86% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (356 sales compared): lower quartile £281,500, median £323,000, and £315,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 86% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed detached house in Dudley — closing 9 Dec, guide £44,000",
    "area": "Dudley",
    "outcode": "DY3",
@@ -5099,8 +5474,8 @@ window.KEMEK_PIPELINE = {
     323000
    ],
    "value_label": "£282k–£323k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5133,7 +5508,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-097",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (661 sales compared): lower quartile £185,000, median £213,000, and £237,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 82% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (661 sales compared): lower quartile £185,000, median £213,000, and £237,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 82% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Two-bed terraced house in Sheldon, Birmingham — closing 9 Dec, guide £39,000",
    "area": "Sheldon, Birmingham",
    "outcode": "B26",
@@ -5153,8 +5528,8 @@ window.KEMEK_PIPELINE = {
     237500
    ],
    "value_label": "£185k–£238k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5187,7 +5562,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-098",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (551 sales compared): lower quartile £185,000, median £210,000, and £215,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 81% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (551 sales compared): lower quartile £185,000, median £210,000, and £215,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 81% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Sheldon, Birmingham — closing 9 Dec, guide £39,000",
    "area": "Sheldon, Birmingham",
    "outcode": "B26",
@@ -5207,8 +5582,8 @@ window.KEMEK_PIPELINE = {
     215000
    ],
    "value_label": "£185k–£215k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5241,7 +5616,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-099",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (536 sales compared): lower quartile £181,000, median £205,000, and £214,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £43,000 in 1996 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 81% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (536 sales compared): lower quartile £181,000, median £205,000, and £214,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £43,000 in 1996 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 81% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Shard End, Birmingham — closing 9 Dec, guide £39,000",
    "area": "Shard End, Birmingham",
    "outcode": "B34",
@@ -5261,8 +5636,8 @@ window.KEMEK_PIPELINE = {
     214000
    ],
    "value_label": "£181k–£214k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5295,7 +5670,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-100",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (591 sales compared): lower quartile £200,000, median £265,000, and £265,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £170,000 in 2024 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 82% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (591 sales compared): lower quartile £200,000, median £265,000, and £265,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £170,000 in 2024 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 82% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Balsall Heath, Birmingham — closing 9 Dec, guide £49,000",
    "area": "Balsall Heath, Birmingham",
    "outcode": "B12",
@@ -5315,8 +5690,8 @@ window.KEMEK_PIPELINE = {
     265000
    ],
    "value_label": "£200k–£265k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5349,7 +5724,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-101",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (634 sales compared): lower quartile £187,125, median £215,000, and £216,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 81% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (634 sales compared): lower quartile £187,125, median £215,000, and £216,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 81% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed semi-detached house in Hednesford, Cannock — closing 9 Dec, guide £40,000",
    "area": "Hednesford, Cannock",
    "outcode": "WS12",
@@ -5369,8 +5744,8 @@ window.KEMEK_PIPELINE = {
     216500
    ],
    "value_label": "£187k–£216k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5403,7 +5778,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-102",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (381 sales compared): lower quartile £187,500, median £219,625, and £199,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 80% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (381 sales compared): lower quartile £187,500, median £219,625, and £199,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 80% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Quinton, Birmingham — closing 9 Dec, guide £39,000",
    "area": "Quinton, Birmingham",
    "outcode": "B32",
@@ -5423,8 +5798,8 @@ window.KEMEK_PIPELINE = {
     219500
    ],
    "value_label": "£188k–£220k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5457,7 +5832,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-103",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (586 sales compared): lower quartile £193,025, median £220,000, and £243,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 78% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (586 sales compared): lower quartile £193,025, median £220,000, and £243,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 78% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed semi-detached house in West Bromwich — closing 9 Dec, guide £49,000",
    "area": "West Bromwich",
    "outcode": "B70",
@@ -5477,8 +5852,8 @@ window.KEMEK_PIPELINE = {
     243500
    ],
    "value_label": "£193k–£244k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5511,7 +5886,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-104",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (147 sales compared): lower quartile £240,000, median £280,000, and £230,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £98,000 in 2019 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · let, according to the marketing; condition not stated · the guide is about 79% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (147 sales compared): lower quartile £240,000, median £280,000, and £230,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £98,000 in 2019 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · let, according to the marketing; condition not stated · the guide is about 79% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Detached house in Willenhall — closing 9 Dec, guide £50,000",
    "area": "Willenhall",
    "outcode": "WV13",
@@ -5531,8 +5906,8 @@ window.KEMEK_PIPELINE = {
     280000
    ],
    "value_label": "£230k–£280k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5565,7 +5940,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-105",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (354 sales compared): lower quartile £140,000, median £165,000, and £177,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £95,000 in 2021 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 76% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (354 sales compared): lower quartile £140,000, median £165,000, and £177,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £95,000 in 2021 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 76% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Walsall — closing 9 Dec, guide £39,000",
    "area": "Walsall",
    "outcode": "WS2",
@@ -5585,8 +5960,8 @@ window.KEMEK_PIPELINE = {
     177500
    ],
    "value_label": "£140k–£178k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5619,7 +5994,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-106",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (946 sales compared): lower quartile £175,000, median £200,000, and £177,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 78% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (946 sales compared): lower quartile £175,000, median £200,000, and £177,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 78% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Hay Mills, Birmingham — closing 9 Dec, guide £39,000",
    "area": "Hay Mills, Birmingham",
    "outcode": "B25",
@@ -5639,8 +6014,8 @@ window.KEMEK_PIPELINE = {
     200000
    ],
    "value_label": "£175k–£200k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5673,7 +6048,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-107",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (267 sales compared): lower quartile £170,000, median £191,000, and £179,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £53,000 in 2002 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 78% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (267 sales compared): lower quartile £170,000, median £191,000, and £179,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £53,000 in 2002 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 78% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Two-bed terraced house in Chelmsley Wood, Birmingham — closing 9 Dec, guide £40,000",
    "area": "Chelmsley Wood, Birmingham",
    "outcode": "B37",
@@ -5693,8 +6068,8 @@ window.KEMEK_PIPELINE = {
     191000
    ],
    "value_label": "£170k–£191k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5727,7 +6102,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-108",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (328 sales compared): lower quartile £158,750, median £176,000, and £177,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 75% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (328 sales compared): lower quartile £158,750, median £176,000, and £177,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 75% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Two-bed terraced house in Walsall — closing 9 Dec, guide £44,000",
    "area": "Walsall",
    "outcode": "WS3",
@@ -5747,8 +6122,8 @@ window.KEMEK_PIPELINE = {
     177500
    ],
    "value_label": "£159k–£178k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5781,7 +6156,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-109",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (733 sales compared): lower quartile £180,000, median £207,000, and £192,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £92,500 in 2005 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 75% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (733 sales compared): lower quartile £180,000, median £207,000, and £192,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £92,500 in 2005 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 75% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Kitts Green, Birmingham — closing 9 Dec, guide £49,000",
    "area": "Kitts Green, Birmingham",
    "outcode": "B33",
@@ -5801,8 +6176,8 @@ window.KEMEK_PIPELINE = {
     207000
    ],
    "value_label": "£180k–£207k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5835,7 +6210,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-110",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (500 sales compared): lower quartile £190,000, median £229,500, and £180,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 74% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (500 sales compared): lower quartile £190,000, median £229,500, and £180,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 74% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Quinton, Birmingham — closing 9 Dec, guide £49,000",
    "area": "Quinton, Birmingham",
    "outcode": "B32",
@@ -5855,8 +6230,8 @@ window.KEMEK_PIPELINE = {
     229500
    ],
    "value_label": "£180k–£230k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5889,7 +6264,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-111",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (431 sales compared): lower quartile £160,000, median £185,000, and £181,750 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £107,500 in 2020 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · let, according to the marketing; condition not stated · the guide is about 73% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (431 sales compared): lower quartile £160,000, median £185,000, and £181,750 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £107,500 in 2020 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · let, according to the marketing; condition not stated · the guide is about 73% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Terraced house in Brierley Hill — closing 9 Dec, guide £50,000",
    "area": "Brierley Hill",
    "outcode": "DY5",
@@ -5909,8 +6284,8 @@ window.KEMEK_PIPELINE = {
     185000
    ],
    "value_label": "£160k–£185k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5943,7 +6318,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-112",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (475 sales compared): lower quartile £226,500, median £275,000, and £251,250 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 73% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (475 sales compared): lower quartile £226,500, median £275,000, and £251,250 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 73% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed semi-detached house in Quinton, Birmingham — closing 9 Dec, guide £69,000",
    "area": "Quinton, Birmingham",
    "outcode": "B32",
@@ -5963,8 +6338,8 @@ window.KEMEK_PIPELINE = {
     275000
    ],
    "value_label": "£226k–£275k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5997,7 +6372,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-113",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (674 sales compared): lower quartile £170,000, median £197,000, and £175,750 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 72% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (674 sales compared): lower quartile £170,000, median £197,000, and £175,750 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 72% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Ward End, Birmingham — closing 9 Dec, guide £49,000",
    "area": "Ward End, Birmingham",
    "outcode": "B8",
@@ -6017,8 +6392,8 @@ window.KEMEK_PIPELINE = {
     197000
    ],
    "value_label": "£170k–£197k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6051,7 +6426,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-114",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (773 sales compared): lower quartile £167,000, median £190,000, and £175,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £18,500 in 1999 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 71% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (773 sales compared): lower quartile £167,000, median £190,000, and £175,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £18,500 in 1999 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 71% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Bordesley Green, Birmingham — closing 9 Dec, guide £50,000",
    "area": "Bordesley Green, Birmingham",
    "outcode": "B9",
@@ -6071,8 +6446,8 @@ window.KEMEK_PIPELINE = {
     190000
    ],
    "value_label": "£167k–£190k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6105,7 +6480,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-115",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (328 sales compared): lower quartile £158,750, median £176,000, and £177,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 70% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (328 sales compared): lower quartile £158,750, median £176,000, and £177,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 70% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Walsall — closing 9 Dec, guide £52,000",
    "area": "Walsall",
    "outcode": "WS3",
@@ -6125,8 +6500,8 @@ window.KEMEK_PIPELINE = {
     177500
    ],
    "value_label": "£159k–£178k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6159,7 +6534,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-116",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (249 sales compared): lower quartile £165,000, median £194,995, and £162,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £80,000 in 2008 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 70% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (249 sales compared): lower quartile £165,000, median £194,995, and £162,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £80,000 in 2008 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 70% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Terraced house in Wolverhampton — closing 9 Dec, guide £50,000",
    "area": "Wolverhampton",
    "outcode": "WV8",
@@ -6179,8 +6554,8 @@ window.KEMEK_PIPELINE = {
     195000
    ],
    "value_label": "£162k–£195k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6213,7 +6588,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-117",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (548 sales compared): lower quartile £210,000, median £245,000, and £293,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 61% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (548 sales compared): lower quartile £210,000, median £245,000, and £293,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 61% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed semi-detached house in Coventry — closing 9 Dec, guide £95,000",
    "area": "Coventry",
    "outcode": "CV2",
@@ -6233,8 +6608,8 @@ window.KEMEK_PIPELINE = {
     293000
    ],
    "value_label": "£210k–£293k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6267,7 +6642,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-118",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (1011 sales compared): lower quartile £210,000, median £243,000, and £250,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £157,500 in 2021 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 65% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (1011 sales compared): lower quartile £210,000, median £243,000, and £250,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £157,500 in 2021 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 65% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Two-bed semi-detached house in Amblecote, Stourbridge — closing 9 Dec, guide £85,000",
    "area": "Amblecote, Stourbridge",
    "outcode": "DY8",
@@ -6287,8 +6662,8 @@ window.KEMEK_PIPELINE = {
     250000
    ],
    "value_label": "£210k–£250k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6321,7 +6696,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-119",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (802 sales compared): lower quartile £208,125, median £240,000, and £218,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £90,000 in 2008 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 66% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (802 sales compared): lower quartile £208,125, median £240,000, and £218,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £90,000 in 2008 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 66% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed semi-detached house in Stourbridge — closing 9 Dec, guide £75,000",
    "area": "Stourbridge",
    "outcode": "DY9",
@@ -6341,8 +6716,8 @@ window.KEMEK_PIPELINE = {
     240000
    ],
    "value_label": "£208k–£240k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6375,7 +6750,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-120",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (462 sales compared): lower quartile £211,250, median £240,000, and £263,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 60% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (462 sales compared): lower quartile £211,250, median £240,000, and £263,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 60% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed semi-detached house in Oldbury — closing 9 Dec, guide £95,000",
    "area": "Oldbury",
    "outcode": "B68",
@@ -6395,8 +6770,8 @@ window.KEMEK_PIPELINE = {
     263000
    ],
    "value_label": "£211k–£263k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6429,7 +6804,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-121",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (299 sales compared): lower quartile £180,000, median £205,000, and £185,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 57% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (299 sales compared): lower quartile £180,000, median £205,000, and £185,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 57% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in West Bromwich — closing 9 Dec, guide £79,000",
    "area": "West Bromwich",
    "outcode": "B71",
@@ -6449,8 +6824,8 @@ window.KEMEK_PIPELINE = {
     205000
    ],
    "value_label": "£180k–£205k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6483,7 +6858,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-122",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (295 sales compared): lower quartile £315,000, median £380,000, and £397,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 54% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (295 sales compared): lower quartile £315,000, median £380,000, and £397,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 54% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Two-bed semi-detached house in Sutton Coldfield — closing 9 Dec, guide £175,000",
    "area": "Sutton Coldfield",
    "outcode": "B75",
@@ -6503,8 +6878,8 @@ window.KEMEK_PIPELINE = {
     397000
    ],
    "value_label": "£315k–£397k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6537,7 +6912,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-123",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (253 sales compared): lower quartile £244,500, median £290,000, and £223,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £124,500 in 2003 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 57% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (253 sales compared): lower quartile £244,500, median £290,000, and £223,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £124,500 in 2003 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 57% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Two-bed terraced house in Sutton Coldfield — closing 9 Dec, guide £105,000",
    "area": "Sutton Coldfield",
    "outcode": "B75",
@@ -6557,8 +6932,8 @@ window.KEMEK_PIPELINE = {
     290000
    ],
    "value_label": "£224k–£290k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6591,7 +6966,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-124",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (836 sales compared): lower quartile £232,000, median £280,000, and £367,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 38% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (836 sales compared): lower quartile £232,000, median £280,000, and £367,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 38% below the mid value",
    "headline": "Three-bed terraced house in Selly Oak, Birmingham — closing 9 Dec, guide £175,000",
    "area": "Selly Oak, Birmingham",
    "outcode": "B29",
@@ -6611,8 +6986,8 @@ window.KEMEK_PIPELINE = {
     367500
    ],
    "value_label": "£232k–£368k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6645,7 +7020,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-125",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (202 sales compared): lower quartile £190,000, median £219,975, and £208,250 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 50% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (202 sales compared): lower quartile £190,000, median £219,975, and £208,250 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 50% below the mid value",
    "headline": "Three-bed terraced house in Aldridge, Walsall — closing 9 Dec, guide £104,000",
    "area": "Aldridge, Walsall",
    "outcode": "WS9",
@@ -6665,8 +7040,8 @@ window.KEMEK_PIPELINE = {
     220000
    ],
    "value_label": "£190k–£220k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6699,7 +7074,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-126",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (780 sales compared): lower quartile £200,000, median £225,000, and £244,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 44% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (780 sales compared): lower quartile £200,000, median £225,000, and £244,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 44% below the mid value",
    "headline": "Three-bed semi-detached house in Perry Barr, Birmingham — closing 9 Dec, guide £125,000",
    "area": "Perry Barr, Birmingham",
    "outcode": "B42",
@@ -6719,8 +7094,8 @@ window.KEMEK_PIPELINE = {
     244000
    ],
    "value_label": "£200k–£244k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6753,7 +7128,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-127",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (341 sales compared): lower quartile £285,000, median £370,000, and £267,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £200,000 in 2022 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 51% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (341 sales compared): lower quartile £285,000, median £370,000, and £267,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £200,000 in 2022 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 51% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Four-bed detached house in Wolverhampton — closing 9 Dec, guide £140,000",
    "area": "Wolverhampton",
    "outcode": "WV6",
@@ -6773,8 +7148,8 @@ window.KEMEK_PIPELINE = {
     370000
    ],
    "value_label": "£268k–£370k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6807,7 +7182,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-128",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (420 sales compared): lower quartile £175,000, median £195,500, and £171,250 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £95,000 in 2007 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · let, according to the marketing; condition not stated · the guide is about 49% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (420 sales compared): lower quartile £175,000, median £195,500, and £171,250 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £95,000 in 2007 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · let, according to the marketing; condition not stated · the guide is about 49% below the mid value",
    "headline": "Three-bed terraced house in Tamworth — closing 9 Dec, guide £90,000",
    "area": "Tamworth",
    "outcode": "B77",
@@ -6827,8 +7202,8 @@ window.KEMEK_PIPELINE = {
     195500
    ],
    "value_label": "£171k–£196k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6861,7 +7236,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-129",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (434 sales compared): lower quartile £145,000, median £172,000, and £152,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £87,500 in 2017 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 47% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (434 sales compared): lower quartile £145,000, median £172,000, and £152,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £87,500 in 2017 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 47% below the mid value",
    "headline": "Three-bed terraced house in Wolverhampton — closing 9 Dec, guide £80,000",
    "area": "Wolverhampton",
    "outcode": "WV10",
@@ -6881,8 +7256,8 @@ window.KEMEK_PIPELINE = {
     172000
    ],
    "value_label": "£145k–£172k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6915,7 +7290,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-130",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (574 sales compared): lower quartile £390,000, median £469,500, and £560,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £440,000 in 2024 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 37% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (574 sales compared): lower quartile £390,000, median £469,500, and £560,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £440,000 in 2024 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 37% below the mid value",
    "headline": "Three-bed detached house in Sutton Coldfield — closing 9 Dec, guide £295,000",
    "area": "Sutton Coldfield",
    "outcode": "B72",
@@ -6935,8 +7310,8 @@ window.KEMEK_PIPELINE = {
     560000
    ],
    "value_label": "£390k–£560k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6969,7 +7344,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-131",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (331 sales compared): lower quartile £175,000, median £203,000, and £201,250 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £70,500 in 2006 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · let, according to the marketing; condition not stated · the guide is about 45% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (331 sales compared): lower quartile £175,000, median £203,000, and £201,250 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £70,500 in 2006 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · let, according to the marketing; condition not stated · the guide is about 45% below the mid value",
    "headline": "Three-bed terraced house in Tipton — closing 9 Dec, guide £110,000",
    "area": "Tipton",
    "outcode": "DY4",
@@ -6989,8 +7364,8 @@ window.KEMEK_PIPELINE = {
     203000
    ],
    "value_label": "£175k–£203k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7023,7 +7398,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-132",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (290 sales compared): lower quartile £170,000, median £192,500, and £167,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £76,500 in 2006 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 44% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (290 sales compared): lower quartile £170,000, median £192,500, and £167,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £76,500 in 2006 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 44% below the mid value",
    "headline": "Three-bed terraced house in Rowley Regis — closing 9 Dec, guide £95,000",
    "area": "Rowley Regis",
    "outcode": "B65",
@@ -7043,8 +7418,8 @@ window.KEMEK_PIPELINE = {
     192500
    ],
    "value_label": "£167k–£192k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7077,7 +7452,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-133",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (206 sales compared): lower quartile £185,000, median £211,000, and £184,250 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 41% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (206 sales compared): lower quartile £185,000, median £211,000, and £184,250 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 41% below the mid value",
    "headline": "Two-bed terraced house in Walsall — closing 9 Dec, guide £109,000",
    "area": "Walsall",
    "outcode": "WS5",
@@ -7097,8 +7472,8 @@ window.KEMEK_PIPELINE = {
     211000
    ],
    "value_label": "£184k–£211k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7131,7 +7506,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-134",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (980 sales compared): lower quartile £212,875, median £258,500, and £311,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £175,000 in 2006 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 28% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (980 sales compared): lower quartile £212,875, median £258,500, and £311,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £175,000 in 2006 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 28% below the mid value",
    "headline": "Three-bed terraced house in Kings Heath, Birmingham — closing 9 Dec, guide £185,000",
    "area": "Kings Heath, Birmingham",
    "outcode": "B14",
@@ -7151,8 +7526,8 @@ window.KEMEK_PIPELINE = {
     311000
    ],
    "value_label": "£213k–£311k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7185,7 +7560,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-135",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (441 sales compared): lower quartile £150,000, median £170,000, and £161,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £64,000 in 2008 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · let, according to the marketing; condition not stated · the guide is about 39% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (441 sales compared): lower quartile £150,000, median £170,000, and £161,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £64,000 in 2008 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · let, according to the marketing; condition not stated · the guide is about 39% below the mid value",
    "headline": "Three-bed terraced house in Walsall — closing 9 Dec, guide £99,000",
    "area": "Walsall",
    "outcode": "WS2",
@@ -7205,8 +7580,8 @@ window.KEMEK_PIPELINE = {
     170000
    ],
    "value_label": "£150k–£170k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7239,7 +7614,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-136",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (254 sales compared): lower quartile £266,000, median £310,000, and £322,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £284,500 in 2018 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 35% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (254 sales compared): lower quartile £266,000, median £310,000, and £322,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £284,500 in 2018 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 35% below the mid value",
    "headline": "Three-bed detached house in Nuneaton — closing 9 Dec, guide £200,000",
    "area": "Nuneaton",
    "outcode": "CV10",
@@ -7259,8 +7634,8 @@ window.KEMEK_PIPELINE = {
     322500
    ],
    "value_label": "£266k–£322k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7293,7 +7668,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-137",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (789 sales compared): lower quartile £245,000, median £283,500, and £262,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 37% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (789 sales compared): lower quartile £245,000, median £283,500, and £262,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 37% below the mid value",
    "headline": "Three-bed semi-detached house in Kings Norton, Birmingham — closing 9 Dec, guide £165,000",
    "area": "Kings Norton, Birmingham",
    "outcode": "B30",
@@ -7313,8 +7688,8 @@ window.KEMEK_PIPELINE = {
     283500
    ],
    "value_label": "£245k–£284k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7347,7 +7722,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-138",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (497 sales compared): lower quartile £154,350, median £175,000, and £167,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 37% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (497 sales compared): lower quartile £154,350, median £175,000, and £167,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 37% below the mid value",
    "headline": "Three-bed terraced house in Walsall — closing 9 Dec, guide £106,000",
    "area": "Walsall",
    "outcode": "WS3",
@@ -7367,8 +7742,8 @@ window.KEMEK_PIPELINE = {
     175000
    ],
    "value_label": "£154k–£175k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7401,7 +7776,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-139",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (562 sales compared): lower quartile £170,000, median £195,000, and £177,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 35% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (562 sales compared): lower quartile £170,000, median £195,000, and £177,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 35% below the mid value",
    "headline": "Three-bed terraced house in Oldbury — closing 9 Dec, guide £115,000",
    "area": "Oldbury",
    "outcode": "B69",
@@ -7421,8 +7796,8 @@ window.KEMEK_PIPELINE = {
     195000
    ],
    "value_label": "£170k–£195k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7455,7 +7830,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-140",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (542 sales compared): lower quartile £180,000, median £210,000, and £216,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 33% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (542 sales compared): lower quartile £180,000, median £210,000, and £216,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 33% below the mid value",
    "headline": "Four-bed semi-detached house in Walsall — closing 9 Dec, guide £141,000",
    "area": "Walsall",
    "outcode": "WS2",
@@ -7475,8 +7850,8 @@ window.KEMEK_PIPELINE = {
     216000
    ],
    "value_label": "£180k–£216k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7509,7 +7884,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-141",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (949 sales compared): lower quartile £175,000, median £200,000, and £175,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £86,731 in 2018 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 34% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (949 sales compared): lower quartile £175,000, median £200,000, and £175,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £86,731 in 2018 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 34% below the mid value",
    "headline": "Two-bed terraced house in South Yardley, Birmingham — closing 9 Dec, guide £115,000",
    "area": "South Yardley, Birmingham",
    "outcode": "B25",
@@ -7529,8 +7904,8 @@ window.KEMEK_PIPELINE = {
     200000
    ],
    "value_label": "£175k–£200k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7563,7 +7938,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-142",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (758 sales compared): lower quartile £180,000, median £230,000, and £185,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 34% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (758 sales compared): lower quartile £180,000, median £230,000, and £185,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 34% below the mid value",
    "headline": "Two-bed terraced house in Balsall Heath, Birmingham — closing 9 Dec, guide £123,000",
    "area": "Balsall Heath, Birmingham",
    "outcode": "B12",
@@ -7583,8 +7958,8 @@ window.KEMEK_PIPELINE = {
     230000
    ],
    "value_label": "£180k–£230k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7617,7 +7992,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-143",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (579 sales compared): lower quartile £180,000, median £207,500, and £205,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £115,000 in 2017 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 32% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (579 sales compared): lower quartile £180,000, median £207,500, and £205,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £115,000 in 2017 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 32% below the mid value",
    "headline": "Three-bed semi-detached house in Willenhall — closing 9 Dec, guide £139,000",
    "area": "Willenhall",
    "outcode": "WV12",
@@ -7637,8 +8012,8 @@ window.KEMEK_PIPELINE = {
     207500
    ],
    "value_label": "£180k–£208k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7671,7 +8046,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-144",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (347 sales compared): lower quartile £162,000, median £190,000, and £190,250 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £105,000 in 2006 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 29% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (347 sales compared): lower quartile £162,000, median £190,000, and £190,250 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £105,000 in 2006 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 29% below the mid value",
    "headline": "Three-bed terraced house in West Bromwich — closing 9 Dec, guide £135,000",
    "area": "West Bromwich",
    "outcode": "B70",
@@ -7691,8 +8066,8 @@ window.KEMEK_PIPELINE = {
     190000
    ],
    "value_label": "£162k–£190k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7725,7 +8100,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-145",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (322 sales compared): lower quartile £138,250, median £164,500, and £131,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 31% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (322 sales compared): lower quartile £138,250, median £164,500, and £131,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 31% below the mid value",
    "headline": "Two-bed terraced house in Walsall — closing 9 Dec, guide £95,000",
    "area": "Walsall",
    "outcode": "WS1",
@@ -7745,8 +8120,8 @@ window.KEMEK_PIPELINE = {
     164500
    ],
    "value_label": "£131k–£164k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7779,7 +8154,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-146",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (463 sales compared): lower quartile £192,750, median £220,000, and £200,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 25% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (463 sales compared): lower quartile £192,750, median £220,000, and £200,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 25% below the mid value",
    "headline": "Four-bed semi-detached house in Tipton — closing 9 Dec, guide £150,000",
    "area": "Tipton",
    "outcode": "DY4",
@@ -7799,8 +8174,8 @@ window.KEMEK_PIPELINE = {
     220000
    ],
    "value_label": "£193k–£220k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7833,7 +8208,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-147",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (424 sales compared): lower quartile £159,625, median £200,000, and £221,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 28% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (424 sales compared): lower quartile £159,625, median £200,000, and £221,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 28% below the mid value",
    "headline": "Three-bed terraced house in Hockley, Birmingham — closing 15 Dec, guide £145,000",
    "area": "Hockley, Birmingham",
    "outcode": "B18",
@@ -7853,8 +8228,8 @@ window.KEMEK_PIPELINE = {
     221000
    ],
    "value_label": "£160k–£221k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7887,7 +8262,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-148",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (86 sales compared): lower quartile £261,250, median £312,500, and £325,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 73% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (86 sales compared): lower quartile £261,250, median £312,500, and £325,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 73% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed detached house in Emneth, Wisbech — closing 9 Dec, guide £85,000",
    "area": "Emneth, Wisbech",
    "outcode": "PE14",
@@ -7907,8 +8282,8 @@ window.KEMEK_PIPELINE = {
     325000
    ],
    "value_label": "£261k–£325k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7941,7 +8316,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-149",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (194 sales compared): lower quartile £165,000, median £187,500, and £163,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £100,000 in 2006 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 61% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (194 sales compared): lower quartile £165,000, median £187,500, and £163,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £100,000 in 2006 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 61% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Thetford — closing 9 Dec, guide £65,000",
    "area": "Thetford",
    "outcode": "IP24",
@@ -7961,8 +8336,8 @@ window.KEMEK_PIPELINE = {
     187500
    ],
    "value_label": "£164k–£188k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -7995,7 +8370,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-150",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (486 sales compared): lower quartile £325,000, median £372,500, and £350,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £122,000 in 2004 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 60% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (486 sales compared): lower quartile £325,000, median £372,500, and £350,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £122,000 in 2004 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 60% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed semi-detached house in Southend-on-Sea — closing 9 Dec, guide £140,000",
    "area": "Southend-on-Sea",
    "outcode": "SS2",
@@ -8015,8 +8390,8 @@ window.KEMEK_PIPELINE = {
     372500
    ],
    "value_label": "£325k–£372k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -8049,7 +8424,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-151",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (135 sales compared): lower quartile £317,750, median £360,000, and £316,250 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 59% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (135 sales compared): lower quartile £317,750, median £360,000, and £316,250 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 59% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Four-bed semi-detached house in Ely — closing 9 Dec, guide £130,000",
    "area": "Ely",
    "outcode": "CB7",
@@ -8069,8 +8444,8 @@ window.KEMEK_PIPELINE = {
     360000
    ],
    "value_label": "£316k–£360k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -8103,7 +8478,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-152",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (454 sales compared): lower quartile £242,625, median £277,250, and £318,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing describes it as ready to move into · the guide is about 46% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (454 sales compared): lower quartile £242,625, median £277,250, and £318,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing describes it as ready to move into · the guide is about 46% below the mid value",
    "headline": "Three-bed semi-detached house in Ipswich — closing 9 Dec, guide £150,000",
    "area": "Ipswich",
    "outcode": "IP4",
@@ -8123,8 +8498,8 @@ window.KEMEK_PIPELINE = {
     318500
    ],
    "value_label": "£242k–£318k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -8157,7 +8532,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-153",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (1049 sales compared): lower quartile £365,000, median £395,000, and £415,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 49% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (1049 sales compared): lower quartile £365,000, median £395,000, and £415,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 49% below the mid value",
    "headline": "Two-bed terraced house in Dagenham — closing 9 Dec, guide £200,000",
    "area": "Dagenham",
    "outcode": "RM8",
@@ -8177,8 +8552,8 @@ window.KEMEK_PIPELINE = {
     415000
    ],
    "value_label": "£365k–£415k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -8211,7 +8586,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-154",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (264 sales compared): lower quartile £324,375, median £385,000, and £440,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 43% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (264 sales compared): lower quartile £324,375, median £385,000, and £440,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 43% below the mid value",
    "headline": "Three-bed detached house in Ipswich — closing 9 Dec, guide £220,000",
    "area": "Ipswich",
    "outcode": "IP4",
@@ -8231,8 +8606,8 @@ window.KEMEK_PIPELINE = {
     440000
    ],
    "value_label": "£324k–£440k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -8265,7 +8640,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-155",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (179 sales compared): lower quartile £376,500, median £425,000, and £395,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £325,000 in 2023 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 49% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (179 sales compared): lower quartile £376,500, median £425,000, and £395,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £325,000 in 2023 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 49% below the mid value",
    "headline": "Five-bed semi-detached house in Dagenham — closing 9 Dec, guide £200,000",
    "area": "Dagenham",
    "outcode": "RM10",
@@ -8285,8 +8660,8 @@ window.KEMEK_PIPELINE = {
     425000
    ],
    "value_label": "£376k–£425k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -8319,7 +8694,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-156",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (40 sales compared): lower quartile £348,750, median £428,500, and £517,475 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £725,000 in 2017 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 36% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (40 sales compared): lower quartile £348,750, median £428,500, and £517,475 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £725,000 in 2017 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 36% below the mid value",
    "headline": "Five-bed detached house in Wicken, Ely — closing 9 Dec, guide £275,000",
    "area": "Wicken, Ely",
    "outcode": "CB7",
@@ -8339,8 +8714,8 @@ window.KEMEK_PIPELINE = {
     517500
    ],
    "value_label": "£349k–£518k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -8373,7 +8748,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-157",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (701 sales compared): lower quartile £175,000, median £205,000, and £157,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 51% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (701 sales compared): lower quartile £175,000, median £205,000, and £157,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 51% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range",
    "headline": "Two-bed terraced house in Ipswich — closing 9 Dec, guide £85,000",
    "area": "Ipswich",
    "outcode": "IP4",
@@ -8393,8 +8768,8 @@ window.KEMEK_PIPELINE = {
     205000
    ],
    "value_label": "£158k–£205k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -8427,7 +8802,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-158",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (665 sales compared): lower quartile £386,000, median £430,000, and £367,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £282,000 in 2026 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 48% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (665 sales compared): lower quartile £386,000, median £430,000, and £367,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £282,000 in 2026 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 48% below the mid value",
    "headline": "Three-bed terraced house in Romford — closing 9 Dec, guide £200,000",
    "area": "Romford",
    "outcode": "RM3",
@@ -8447,8 +8822,8 @@ window.KEMEK_PIPELINE = {
     430000
    ],
    "value_label": "£368k–£430k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -8481,7 +8856,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-159",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (639 sales compared): lower quartile £221,375, median £250,000, and £210,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £36,000 in 1998 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 46% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (639 sales compared): lower quartile £221,375, median £250,000, and £210,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £36,000 in 1998 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 46% below the mid value",
    "headline": "Three-bed semi-detached house in Ipswich — closing 9 Dec, guide £120,000",
    "area": "Ipswich",
    "outcode": "IP2",
@@ -8501,8 +8876,8 @@ window.KEMEK_PIPELINE = {
     250000
    ],
    "value_label": "£210k–£250k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -8535,7 +8910,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-160",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (204 sales compared): lower quartile £295,000, median £344,000, and £370,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 36% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of detached houses within about 2 miles over the last 24 months (204 sales compared): lower quartile £295,000, median £344,000, and £370,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 36% below the mid value",
    "headline": "Three-bed detached house in Harwich — closing 9 Dec, guide £220,000",
    "area": "Harwich",
    "outcode": "CO12",
@@ -8555,8 +8930,8 @@ window.KEMEK_PIPELINE = {
     370000
    ],
    "value_label": "£295k–£370k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -8589,7 +8964,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-161",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (245 sales compared): lower quartile £300,000, median £329,000, and £375,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 29% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (245 sales compared): lower quartile £300,000, median £329,000, and £375,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 29% below the mid value",
    "headline": "Three-bed semi-detached house in Braintree — closing 9 Dec, guide £235,000",
    "area": "Braintree",
    "outcode": "CM7",
@@ -8609,8 +8984,8 @@ window.KEMEK_PIPELINE = {
     375000
    ],
    "value_label": "£300k–£375k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -8643,7 +9018,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-162",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (36 sales compared): lower quartile £164,375, median £185,750, and £194,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £77,950 in 2002 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 33% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (36 sales compared): lower quartile £164,375, median £185,750, and £194,000 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £77,950 in 2002 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 33% below the mid value",
    "headline": "Two-bed terraced house in Wittering, Peterborough — closing 9 Dec, guide £125,000",
    "area": "Wittering, Peterborough",
    "outcode": "PE8",
@@ -8663,8 +9038,8 @@ window.KEMEK_PIPELINE = {
     194000
    ],
    "value_label": "£164k–£194k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -8697,7 +9072,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-163",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (919 sales compared): lower quartile £230,000, median £263,000, and £271,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £230,000 in 2024 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 28% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of semi-detached houses within about 2 miles over the last 24 months (919 sales compared): lower quartile £230,000, median £263,000, and £271,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £230,000 in 2024 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · condition not stated · the guide is about 28% below the mid value",
    "headline": "Two-bed semi-detached house in Ipswich — closing 9 Dec, guide £190,000",
    "area": "Ipswich",
    "outcode": "IP4",
@@ -8717,8 +9092,8 @@ window.KEMEK_PIPELINE = {
     271500
    ],
    "value_label": "£230k–£272k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -8751,7 +9126,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-164",
-   "value_source": "Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (579 sales compared): lower quartile £230,000, median £260,000, and £208,750 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £108,000 in 2004 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 35% below the mid value",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (579 sales compared): lower quartile £230,000, median £260,000, and £208,750 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £108,000 in 2004 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 35% below the mid value",
    "headline": "Two-bed terraced house in Colchester — closing 9 Dec, guide £150,000",
    "area": "Colchester",
    "outcode": "CO1",
@@ -8771,8 +9146,8 @@ window.KEMEK_PIPELINE = {
     260000
    ],
    "value_label": "£209k–£260k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "High",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
