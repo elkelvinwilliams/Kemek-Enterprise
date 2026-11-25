@@ -171,7 +171,7 @@
   /* ─── Pipeline page: filters + grid + comparison table ────────────────── */
   const grid = document.getElementById('deal-grid');
   if (grid) {
-    const state = { nation: 'all', category: 'all', confidence: 'all', band: 'all', sort: 'uplift', q: '' };
+    const state = { nation: 'all', category: 'all', confidence: 'all', band: 'all', sort: 'uplift', q: '', only: null };   // only: a private selection (Set of deal ids) opened with an investor's code
     const bandOf = d => d.guide[1] < 250000 ? 'lt250' : d.guide[1] <= 400000 ? '250-400' : 'gt400';
     const sorters = {
       uplift: (a, b) => base(b).gross_uplift_pct - base(a).gross_uplift_pct,
@@ -184,14 +184,15 @@
       (state.category === 'all' || d.category === state.category) &&
       (state.confidence === 'all' || d.confidence === state.confidence) &&
       (state.band === 'all' || bandOf(d) === state.band) &&
-      (!state.q || `${d.id} ${d.headline} ${d.area} ${d.type} ${d.outcode}`.toLowerCase().includes(state.q))
+      (!state.q || `${d.id} ${d.headline} ${d.area} ${d.type} ${d.outcode}`.toLowerCase().includes(state.q)) &&
+      (!state.only || state.only.has(d.id))
     ).sort((a, b) => ((b.pinned ? 1 : 0) - (a.pinned ? 1 : 0)) || sorters[state.sort](a, b));   // pinned deal always first
 
     const render = () => {
       const list = visible();
       grid.innerHTML = list.length ? list.map(card).join('') : `<p class="col-span-full text-center py-16" style="color:var(--muted)">No opportunities match those filters.</p>`;
       grid.querySelectorAll('.reveal').forEach(el => requestAnimationFrame(() => el.classList.add('visible')));
-      document.getElementById('deal-count').textContent = `${list.length} of ${D.deals.length}`;
+      document.getElementById('deal-count').textContent = state.only ? `${list.length} of your ${state.only.size} selected` : `${list.length} of ${D.deals.length}`;
       renderTable(list);
     };
     document.querySelectorAll('[data-filter-group]').forEach(group => {
@@ -202,6 +203,25 @@
     });
     document.getElementById('deal-sort')?.addEventListener('change', e => { state.sort = e.target.value; render(); });
     document.getElementById('deal-search')?.addEventListener('input', e => { state.q = e.target.value.trim().toLowerCase(); render(); });
+
+    /* Private selection: an investor's code filters the list to their deals (js/investor-access.js). The code itself is never kept;
+       the deal ids it opened stay for this browser tab only, so the selection survives a visit to a deal page and back. */
+    const codeForm = document.getElementById('private-code-form'), codeMsg = document.getElementById('private-code-msg'), KEY = 'kemek-private-selection';
+    const setOnly = ids => {
+      state.only = ids && ids.length ? new Set(ids) : null;
+      try { state.only ? sessionStorage.setItem(KEY, JSON.stringify(ids)) : sessionStorage.removeItem(KEY); } catch (e) { /* storage unavailable: the selection lasts until the page is left */ }
+      if (codeMsg) codeMsg.innerHTML = state.only ? `Private selection on · ${state.only.size} listing${state.only.size > 1 ? 's' : ''} · <button type="button" class="deal-link" id="private-code-clear" style="background:none;border:0;padding:0;cursor:pointer">show everything</button>` : '';
+      document.getElementById('private-code-clear')?.addEventListener('click', () => { setOnly(null); render(); });
+    };
+    if (codeForm && window.KemekInvestor) {
+      try { const kept = JSON.parse(sessionStorage.getItem(KEY) || 'null'); if (Array.isArray(kept)) setOnly(kept.filter(id => D.deals.some(d => d.id === id))); } catch (e) { /* nothing kept */ }
+      codeForm.addEventListener('submit', async e => {
+        e.preventDefault();
+        const input = document.getElementById('private-code'); codeMsg.textContent = 'Checking…';
+        try { const ids = await window.KemekInvestor.openFilter(input.value); input.value = ''; setOnly(ids.filter(id => D.deals.some(d => d.id === id))); render(); document.getElementById('deal-grid').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+        catch (x) { codeMsg.textContent = 'That code was not recognised.'; }
+      });
+    }
 
     /* Comparison table (sortable by column) */
     const tbl = document.getElementById('compare-table');

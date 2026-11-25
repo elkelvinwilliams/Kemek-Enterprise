@@ -2,6 +2,8 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 Disallow: /deal-room/
+Disallow: /investor-room/
+Disallow: /investor.html
 Disallow: /property-prize-draw.html
 
 Sitemap: https://elkelvinwilliams.github.io/Kemek-Enterprise/sitemap.xml
