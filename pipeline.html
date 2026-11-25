@@ -103,6 +103,12 @@
           </div>
         </div>
         <p class="mt-5 text-sm" style="color:var(--muted)">Showing <b id="deal-count" class="text-ink">25 of 25</b> opportunities. Addresses, legal packs and full evidence are released under NDA to registered clients.</p>
+        <form id="private-code-form" class="mt-5" style="display:flex;gap:.75rem;flex-wrap:wrap;align-items:flex-end">
+          <label class="block"><span class="form-label">Private code</span><input id="private-code" class="form-field" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Enter the code Kemek gave you" style="min-width:250px"></label>
+          <button class="filter-btn" type="submit" style="margin-bottom:2px">Show my selection</button>
+          <span id="private-code-msg" class="text-sm" style="color:var(--muted);padding-bottom:.55rem" aria-live="polite"></span>
+          <a class="deal-link text-sm" href="investor.html" style="padding-bottom:.55rem;margin-left:auto">Investor login →</a>
+        </form>
       </div>
     </section>
 
@@ -199,6 +205,8 @@
   <script src="js/pipeline-engine.js"></script>
   <script src="js/main.js" defer></script>
   <script src="js/site.js" defer></script>
-  <script src="js/pipeline-ui.js?v=20261123c" defer></script>
+  <script src="js/deal-room.js?v=20261024" defer></script>
+  <script src="js/investor-access.js?v=20261125" defer></script>
+  <script src="js/pipeline-ui.js?v=20261125" defer></script>
 </body>
 </html>
