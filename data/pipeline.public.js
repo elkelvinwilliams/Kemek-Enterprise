@@ -304,6 +304,66 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-25",
+   "deal": "KEM-193",
+   "pr": "#107"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-206",
+   "pr": "#107"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-182",
+   "pr": "#107"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-198",
+   "pr": "#107"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-185",
+   "pr": "#107"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-190",
+   "pr": "#107"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-187",
+   "pr": "#107"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-173",
+   "pr": "#107"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-196",
+   "pr": "#107"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-201",
+   "pr": "#107"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-197",
+   "pr": "#107"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-171",
+   "pr": "#107"
+  },
+  {
+   "date": "2026-11-25",
    "deal": "All",
    "pr": "#105"
   },
@@ -8793,6 +8853,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-171",
+   "deal_room": "deal-room/kem-171.json",
    "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £67k / £72k / £75k, being the medians of the 6 nearest sales, the 15 nearest and all 33 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · sold with a tenant in place; tenancy terms to confirm · the guide is about 51% below the mid value",
    "headline": "Tenanted three-bed terraced house in Bishop Auckland — guide £35,000",
    "area": "Bishop Auckland, County Durham",
@@ -8816,7 +8877,7 @@ window.KEMEK_PIPELINE = {
    "value_kind": "Resale value · screening estimate",
    "confidence": "Low",
    "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
+   "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
    "published": true,
    "public_fields": [
@@ -8899,6 +8960,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-173",
+   "deal_room": "deal-room/kem-173.json",
    "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £126k / £126k / £134k, being the medians of the 6 nearest sales, the 15 nearest and all 8 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 48% below the mid value",
    "headline": "Three-bed terraced house in Bishop Auckland — guide £65,000",
    "area": "Bishop Auckland, County Durham",
@@ -8922,7 +8984,7 @@ window.KEMEK_PIPELINE = {
    "value_kind": "Resale value · screening estimate",
    "confidence": "Low",
    "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
+   "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
    "published": true,
    "public_fields": [
@@ -9270,6 +9332,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-182",
+   "deal_room": "deal-room/kem-182.json",
    "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £92k / £105k / £115k, being the medians of the 6 nearest sales, the 15 nearest and all 42 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · condition: turnkey in the director's view, 25 Nov 2026; not stated in the marketing · the guide is about 34% below the mid value",
    "headline": "Three-bed end-of-terrace house in Stockton-on-Tees — guide £69,000",
    "area": "Stockton-on-Tees",
@@ -9293,7 +9356,7 @@ window.KEMEK_PIPELINE = {
    "value_kind": "Resale value · screening estimate",
    "confidence": "Low",
    "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
+   "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
    "published": true,
    "public_fields": [
@@ -9376,6 +9439,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-185",
+   "deal_room": "deal-room/kem-185.json",
    "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £60k / £63k / £63k, being the medians of the 6 nearest sales, the 15 nearest and all 73 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs work; the director's view, 25 Nov 2026, is modernisation by light refurbishment · the guide is about 37% below the mid value",
    "headline": "Three-bed terraced house in Middlesbrough — guide £40,000",
    "area": "Middlesbrough",
@@ -9399,7 +9463,7 @@ window.KEMEK_PIPELINE = {
    "value_kind": "Resale value · screening estimate",
    "confidence": "Low",
    "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
+   "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
    "published": true,
    "public_fields": [
@@ -9482,6 +9546,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-187",
+   "deal_room": "deal-room/kem-187.json",
    "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £100k / £102k / £110k, being the medians of the 6 nearest sales, the 15 nearest and all 36 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs work; the director's view, 25 Nov 2026, is light refurbishment and modernisation · the guide is about 31% below the mid value",
    "headline": "Three-bed semi-detached house in Middlesbrough — guide £70,000",
    "area": "Middlesbrough",
@@ -9505,7 +9570,7 @@ window.KEMEK_PIPELINE = {
    "value_kind": "Resale value · screening estimate",
    "confidence": "Low",
    "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
+   "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
    "published": true,
    "public_fields": [
@@ -9588,6 +9653,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-190",
+   "deal_room": "deal-room/kem-190.json",
    "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £95k / £96k / £98k, being the medians of the 6 nearest sales, the 15 nearest and all 46 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 27% below the mid value",
    "headline": "Three-bed terraced house in Middlesbrough — guide £70,000",
    "area": "Middlesbrough",
@@ -9611,7 +9677,7 @@ window.KEMEK_PIPELINE = {
    "value_kind": "Resale value · screening estimate",
    "confidence": "Low",
    "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
+   "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
    "published": true,
    "public_fields": [
@@ -9747,6 +9813,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-193",
+   "deal_room": "deal-room/kem-193.json",
    "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £150k / £165k / £172k, being the medians of the 6 nearest sales, the 15 nearest and all 97 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it has potential to modernise, with scope for improvement throughout; the director's view, 25 Nov 2026, is that it is turnkey and needs no work · the guide is about 48% below the mid value",
    "headline": "Three-bed semi-detached house in Middlesbrough — guide £85,000",
    "area": "Middlesbrough",
@@ -9770,7 +9837,7 @@ window.KEMEK_PIPELINE = {
    "value_kind": "Resale value · screening estimate",
    "confidence": "Low",
    "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
+   "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
    "published": true,
    "public_fields": [
@@ -9906,6 +9973,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-196",
+   "deal_room": "deal-room/kem-196.json",
    "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £82k / £85k / £90k, being the medians of the 6 nearest sales, the 15 nearest and all 34 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 47% below the mid value",
    "headline": "Three-bed terraced house in Middlesbrough — guide £45,000",
    "area": "Middlesbrough",
@@ -9929,7 +9997,7 @@ window.KEMEK_PIPELINE = {
    "value_kind": "Resale value · screening estimate",
    "confidence": "Low",
    "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
+   "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
    "published": true,
    "public_fields": [
@@ -9959,6 +10027,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-197",
+   "deal_room": "deal-room/kem-197.json",
    "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £104k / £110k / £115k, being the medians of the 6 nearest sales, the 15 nearest and all 35 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs modernisation throughout; the director's view, 25 Nov 2026, is that it is turnkey, with modernisation if needed · the guide is about 45% below the mid value",
    "headline": "Three-bed terraced house in Middlesbrough — guide £60,000",
    "area": "Middlesbrough",
@@ -9982,7 +10051,7 @@ window.KEMEK_PIPELINE = {
    "value_kind": "Resale value · screening estimate",
    "confidence": "Low",
    "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
+   "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
    "published": true,
    "public_fields": [
@@ -10012,6 +10081,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-198",
+   "deal_room": "deal-room/kem-198.json",
    "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £80k / £82k / £88k, being the medians of the 6 nearest sales, the 15 nearest and all 42 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · condition: turnkey in the director's view, 25 Nov 2026; not stated in the marketing · the guide is about 39% below the mid value",
    "headline": "Three-bed terraced house in Middlesbrough — guide £50,000",
    "area": "Middlesbrough",
@@ -10035,7 +10105,7 @@ window.KEMEK_PIPELINE = {
    "value_kind": "Resale value · screening estimate",
    "confidence": "Low",
    "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
+   "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
    "published": true,
    "public_fields": [
@@ -10171,6 +10241,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-201",
+   "deal_room": "deal-room/kem-201.json",
    "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £82k / £85k / £90k, being the medians of the 6 nearest sales, the 15 nearest and all 34 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · sold with a tenant in place at £495 a month as advertised; tenancy terms to confirm · the guide is about 29% below the mid value",
    "headline": "Tenanted three-bed terraced house in Middlesbrough — guide £60,000",
    "area": "Middlesbrough",
@@ -10194,7 +10265,7 @@ window.KEMEK_PIPELINE = {
    "value_kind": "Resale value · screening estimate",
    "confidence": "Low",
    "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
+   "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
    "published": true,
    "public_fields": [
@@ -10330,6 +10401,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-206",
+   "deal_room": "deal-room/kem-206.json",
    "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £190k / £191k / £200k, being the medians of the 6 nearest sales, the 15 nearest and all 57 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · condition: turnkey in the director's view, 25 Nov 2026; not stated in the marketing · the guide is about 29% below the mid value",
    "headline": "Three-bed semi-detached house in Northallerton — guide £135,000",
    "area": "Northallerton, North Yorkshire",
@@ -10353,7 +10425,7 @@ window.KEMEK_PIPELINE = {
    "value_kind": "Resale value · screening estimate",
    "confidence": "Low",
    "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
+   "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
    "published": true,
    "public_fields": [
