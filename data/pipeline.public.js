@@ -309,27 +309,12 @@ window.KEMEK_PIPELINE = {
   },
   {
    "date": "2026-11-25",
-   "deal": "KEM-209",
-   "pr": "#104"
-  },
-  {
-   "date": "2026-11-25",
    "deal": "KEM-208",
    "pr": "#104"
   },
   {
    "date": "2026-11-25",
-   "deal": "KEM-207",
-   "pr": "#104"
-  },
-  {
-   "date": "2026-11-25",
    "deal": "KEM-206",
-   "pr": "#104"
-  },
-  {
-   "date": "2026-11-25",
-   "deal": "KEM-204",
    "pr": "#104"
   },
   {
@@ -404,11 +389,6 @@ window.KEMEK_PIPELINE = {
   },
   {
    "date": "2026-11-25",
-   "deal": "KEM-189",
-   "pr": "#104"
-  },
-  {
-   "date": "2026-11-25",
    "deal": "KEM-188",
    "pr": "#104"
   },
@@ -434,11 +414,6 @@ window.KEMEK_PIPELINE = {
   },
   {
    "date": "2026-11-25",
-   "deal": "KEM-183",
-   "pr": "#104"
-  },
-  {
-   "date": "2026-11-25",
    "deal": "KEM-182",
    "pr": "#104"
   },
@@ -449,22 +424,12 @@ window.KEMEK_PIPELINE = {
   },
   {
    "date": "2026-11-25",
-   "deal": "KEM-180",
-   "pr": "#104"
-  },
-  {
-   "date": "2026-11-25",
    "deal": "KEM-179",
    "pr": "#104"
   },
   {
    "date": "2026-11-25",
    "deal": "KEM-178",
-   "pr": "#104"
-  },
-  {
-   "date": "2026-11-25",
-   "deal": "KEM-177",
    "pr": "#104"
   },
   {
@@ -9200,59 +9165,6 @@ window.KEMEK_PIPELINE = {
    "research_date": "2026-11-25"
   },
   {
-   "id": "KEM-177",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £82k / £85k / £88k, being the medians of the 6 nearest sales, the 15 nearest and all 89 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · sold with a tenant in place; tenancy terms to confirm · flagged for checking: no. 34 on the same street sold for £58,000 (Apr 2026), below the asking price · the asking price is about 29% below the mid value",
-   "headline": "Tenanted three-bed terraced house in Bishop Auckland — asking price £60,000",
-   "area": "Bishop Auckland, County Durham",
-   "outcode": "DL14",
-   "region": "North East",
-   "nation": "England",
-   "type": "Terraced house",
-   "category": "Residential",
-   "config": "3 bed · terraced · tenanted · condition to confirm · tenure to confirm",
-   "guide": [
-    60000,
-    60000
-   ],
-   "guide_label": "£60,000 asking price",
-   "value": [
-    82000,
-    85000,
-    88000
-   ],
-   "value_label": "£82k–£88k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
-   "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
-   "date_checked": "2026-11-25",
-   "published": true,
-   "public_fields": [
-    "pinned",
-    "value_source",
-    "deal_room",
-    "headline",
-    "area",
-    "outcode",
-    "region",
-    "nation",
-    "type",
-    "category",
-    "config",
-    "guide",
-    "guide_label",
-    "value",
-    "value_label",
-    "value_kind",
-    "confidence",
-    "date_checked",
-    "stage",
-    "tax",
-    "auction_date"
-   ],
-   "research_date": "2026-11-25"
-  },
-  {
    "id": "KEM-178",
    "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £115k / £117k / £117k, being the medians of the 6 nearest sales, the 15 nearest and all 34 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 44% below the mid value",
    "headline": "Three-bed terraced house in Spennymoor — guide £65,000",
@@ -9359,59 +9271,6 @@ window.KEMEK_PIPELINE = {
    "research_date": "2026-11-25"
   },
   {
-   "id": "KEM-180",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £100k / £101k / £105k, being the medians of the 6 nearest sales, the 15 nearest and all 54 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · flagged for checking: no. 5 on the same street sold for £75,000 (Sep 2025), the same as the asking price · the asking price is about 26% below the mid value",
-   "headline": "Three-bed terraced house in Spennymoor — asking price £75,000",
-   "area": "Spennymoor, County Durham",
-   "outcode": "DL16",
-   "region": "North East",
-   "nation": "England",
-   "type": "Terraced house",
-   "category": "Residential",
-   "config": "3 bed · terraced · needs work (reported) · tenure to confirm",
-   "guide": [
-    75000,
-    75000
-   ],
-   "guide_label": "£75,000 asking price",
-   "value": [
-    100000,
-    101000,
-    105000
-   ],
-   "value_label": "£100k–£105k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
-   "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
-   "date_checked": "2026-11-25",
-   "published": true,
-   "public_fields": [
-    "pinned",
-    "value_source",
-    "deal_room",
-    "headline",
-    "area",
-    "outcode",
-    "region",
-    "nation",
-    "type",
-    "category",
-    "config",
-    "guide",
-    "guide_label",
-    "value",
-    "value_label",
-    "value_kind",
-    "confidence",
-    "date_checked",
-    "stage",
-    "tax",
-    "auction_date"
-   ],
-   "research_date": "2026-11-25"
-  },
-  {
    "id": "KEM-181",
    "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £178k / £185k / £225k, being the medians of the 6 nearest sales, the 15 nearest and all 56 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 46% below the mid value",
    "headline": "Three-bed semi-detached house in Stockton-on-Tees — asking price £100,000",
@@ -9486,59 +9345,6 @@ window.KEMEK_PIPELINE = {
     115000
    ],
    "value_label": "£92k–£115k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
-   "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
-   "date_checked": "2026-11-25",
-   "published": true,
-   "public_fields": [
-    "pinned",
-    "value_source",
-    "deal_room",
-    "headline",
-    "area",
-    "outcode",
-    "region",
-    "nation",
-    "type",
-    "category",
-    "config",
-    "guide",
-    "guide_label",
-    "value",
-    "value_label",
-    "value_kind",
-    "confidence",
-    "date_checked",
-    "stage",
-    "tax",
-    "auction_date"
-   ],
-   "research_date": "2026-11-25"
-  },
-  {
-   "id": "KEM-183",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of detached houses over the last 24 months: £228k / £230k / £235k, being the medians of the 6 nearest sales, the 15 nearest and all 25 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · flagged for checking: a neighbour on the same street sold for £157,500 (Jun 2026), so the asking price is at market value · the asking price is about 30% below the mid value",
-   "headline": "Three-bed detached house in Stockton-on-Tees — asking price £160,000",
-   "area": "Stockton-on-Tees",
-   "outcode": "TS19",
-   "region": "North East",
-   "nation": "England",
-   "type": "Detached house",
-   "category": "Residential",
-   "config": "3 bed · detached · well presented (reported) · tenure to confirm",
-   "guide": [
-    160000,
-    160000
-   ],
-   "guide_label": "£160,000 asking price",
-   "value": [
-    228000,
-    230000,
-    235000
-   ],
-   "value_label": "£228k–£235k",
    "value_kind": "Resale value · screening estimate",
    "confidence": "Low",
    "tax": "SDLT_RES_HIGHER",
@@ -9801,59 +9607,6 @@ window.KEMEK_PIPELINE = {
    "value": [
     112000,
     116000,
-    130000
-   ],
-   "value_label": "£112k–£130k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
-   "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
-   "date_checked": "2026-11-25",
-   "published": true,
-   "public_fields": [
-    "pinned",
-    "value_source",
-    "deal_room",
-    "headline",
-    "area",
-    "outcode",
-    "region",
-    "nation",
-    "type",
-    "category",
-    "config",
-    "guide",
-    "guide_label",
-    "value",
-    "value_label",
-    "value_kind",
-    "confidence",
-    "date_checked",
-    "stage",
-    "tax",
-    "auction_date"
-   ],
-   "research_date": "2026-11-25"
-  },
-  {
-   "id": "KEM-189",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £112k / £115k / £130k, being the medians of the 6 nearest sales, the 15 nearest and all 39 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · sold with a tenant in place; tenancy terms to confirm · flagged for checking: a house on the same street sold for £92,879 (Apr 2026), only 14% above the guide · the guide is about 30% below the mid value",
-   "headline": "Tenanted three-bed semi-detached house in Middlesbrough — guide £80,000",
-   "area": "Middlesbrough",
-   "outcode": "TS3",
-   "region": "North East",
-   "nation": "England",
-   "type": "Semi-detached house",
-   "category": "Residential",
-   "config": "3 bed · semi-detached · tenanted · condition to confirm · tenure to confirm",
-   "guide": [
-    80000,
-    80000
-   ],
-   "guide_label": "£80,000 auction guide (a starting figure)",
-   "value": [
-    112000,
-    115000,
     130000
    ],
    "value_label": "£112k–£130k",
@@ -10631,59 +10384,6 @@ window.KEMEK_PIPELINE = {
    "research_date": "2026-11-25"
   },
   {
-   "id": "KEM-204",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £285k / £285k / £388k, being the medians of the 6 nearest sales, the 15 nearest and all 12 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · flagged for checking: only 12 nearby sales and they range from £120,000 to £685,000, so the value figure is unreliable · the asking price is about 42% below the mid value",
-   "headline": "Three-bed end-of-terrace house in Richmond — asking price £165,000",
-   "area": "Richmond, North Yorkshire",
-   "outcode": "DL10",
-   "region": "Yorkshire and the Humber",
-   "nation": "England",
-   "type": "End-of-terrace house",
-   "category": "Residential",
-   "config": "3 bed · end-of-terrace · condition to confirm · tenure to confirm",
-   "guide": [
-    165000,
-    165000
-   ],
-   "guide_label": "£165,000 asking price",
-   "value": [
-    285000,
-    285000,
-    388000
-   ],
-   "value_label": "£285k–£388k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
-   "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
-   "date_checked": "2026-11-25",
-   "published": true,
-   "public_fields": [
-    "pinned",
-    "value_source",
-    "deal_room",
-    "headline",
-    "area",
-    "outcode",
-    "region",
-    "nation",
-    "type",
-    "category",
-    "config",
-    "guide",
-    "guide_label",
-    "value",
-    "value_label",
-    "value_kind",
-    "confidence",
-    "date_checked",
-    "stage",
-    "tax",
-    "auction_date"
-   ],
-   "research_date": "2026-11-25"
-  },
-  {
    "id": "KEM-206",
    "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £190k / £191k / £200k, being the medians of the 6 nearest sales, the 15 nearest and all 57 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 29% below the mid value",
    "headline": "Three-bed semi-detached house in Northallerton — guide £135,000",
@@ -10737,59 +10437,6 @@ window.KEMEK_PIPELINE = {
    "research_date": "2026-11-25"
   },
   {
-   "id": "KEM-207",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £368k / £438k / £438k, being the medians of the 6 nearest sales, the 15 nearest and all 8 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · flagged for checking: only 8 nearby sales, mixed city-centre houses (£190,000 to £520,000), so the value figure is unreliable · the guide is about 47% below the mid value",
-   "headline": "Three-bed terraced house in Durham — guide £230,000",
-   "area": "Durham",
-   "outcode": "DH1",
-   "region": "North East",
-   "nation": "England",
-   "type": "Terraced house",
-   "category": "Residential",
-   "config": "3 bed · terraced · condition to confirm · tenure to confirm",
-   "guide": [
-    230000,
-    230000
-   ],
-   "guide_label": "£230,000 auction guide (a starting figure)",
-   "value": [
-    368000,
-    438000,
-    438000
-   ],
-   "value_label": "£368k–£438k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
-   "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
-   "date_checked": "2026-11-25",
-   "published": true,
-   "public_fields": [
-    "pinned",
-    "value_source",
-    "deal_room",
-    "headline",
-    "area",
-    "outcode",
-    "region",
-    "nation",
-    "type",
-    "category",
-    "config",
-    "guide",
-    "guide_label",
-    "value",
-    "value_label",
-    "value_kind",
-    "confidence",
-    "date_checked",
-    "stage",
-    "tax",
-    "auction_date"
-   ],
-   "research_date": "2026-11-25"
-  },
-  {
    "id": "KEM-208",
    "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of detached houses over the last 24 months: £255k / £308k / £308k, being the medians of the 6 nearest sales, the 15 nearest and all 12 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the asking price is about 41% below the mid value",
    "headline": "Three-bed detached house in Durham — asking price £182,950",
@@ -10811,59 +10458,6 @@ window.KEMEK_PIPELINE = {
     308000
    ],
    "value_label": "£255k–£308k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
-   "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
-   "date_checked": "2026-11-25",
-   "published": true,
-   "public_fields": [
-    "pinned",
-    "value_source",
-    "deal_room",
-    "headline",
-    "area",
-    "outcode",
-    "region",
-    "nation",
-    "type",
-    "category",
-    "config",
-    "guide",
-    "guide_label",
-    "value",
-    "value_label",
-    "value_kind",
-    "confidence",
-    "date_checked",
-    "stage",
-    "tax",
-    "auction_date"
-   ],
-   "research_date": "2026-11-25"
-  },
-  {
-   "id": "KEM-209",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £212k / £220k / £238k, being the medians of the 6 nearest sales, the 15 nearest and all 77 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · flagged for checking: the listing wording raised a risk flag in the screen; read the full listing before showing it · the asking price is about 34% below the mid value",
-   "headline": "Three-bed semi-detached house in Durham — asking price £145,000",
-   "area": "Durham",
-   "outcode": "DH1",
-   "region": "North East",
-   "nation": "England",
-   "type": "Semi-detached house",
-   "category": "Residential",
-   "config": "3 bed · semi-detached · condition to confirm · tenure to confirm",
-   "guide": [
-    145000,
-    145000
-   ],
-   "guide_label": "£145,000 asking price",
-   "value": [
-    212000,
-    220000,
-    238000
-   ],
-   "value_label": "£212k–£238k",
    "value_kind": "Resale value · screening estimate",
    "confidence": "Low",
    "tax": "SDLT_RES_HIGHER",
