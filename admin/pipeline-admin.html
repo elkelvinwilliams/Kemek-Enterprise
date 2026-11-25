@@ -61,8 +61,8 @@
     ['guide_low', 'Guide low £', 'number'], ['guide_high', 'Guide high £', 'number'], ['guide_label', 'Guide (as stated)'],
     ['value_low', 'End value LOW £', 'number'], ['value_base', 'End value BASE £', 'number'], ['value_high', 'End value HIGH £', 'number'], ['value_label', 'End value (as stated)'],
     ['value_kind', 'Value basis', 'select', ['GDV', 'Income value (rent ÷ yield) — NOT GDV', 'Residential value (development upside separate)']],
-    ['tax', 'Tax table', 'select', ['SDLT_RES_HIGHER', 'SDLT_NONRES', 'LTT_RES_HIGHER', 'LBTT_RES_ADS']], ['confidence', 'Confidence', 'select', ['High', 'Medium', 'Low–Medium', 'Low']], ['date_checked', 'Date checked', 'date'], ['auction_date', 'Auction date', 'date'],
-    ['auctioneer', 'Auctioneer', 'text', null, true],
+    ['tax', 'Tax table', 'select', ['SDLT_RES_HIGHER', 'SDLT_NONRES', 'LTT_RES_HIGHER', 'LBTT_RES_ADS']], ['confidence', 'Confidence', 'select', ['High', 'Medium', 'Low–Medium', 'Low']], ['date_checked', 'Date checked', 'date'], ['auction_date', 'Key date', 'date'],
+    ['auctioneer', 'Seller / agent', 'text', null, true],
     ['address', 'Full address', 'text', null, true], ['source_name', 'Source name', 'text', null, true], ['source', 'Source URL', 'text', null, true],
     ['size_sqft', 'Size sq ft', 'number', null, true], ['income_pcm', 'Income £ pcm', 'number', null, true], ['original_claim', 'Original claim (retired)', 'text', null, true],
     ['research', 'Research basis', 'textarea', null, true, 'full'], ['correction', 'Correction / important note', 'textarea', null, true, 'full'],
@@ -115,7 +115,7 @@
       </div>
       ${/GO/.test(d.stage) ? `<div class="adm-card" style="border-left:4px solid #2E7D52"><h2>Deal room — ${esc(d.headline)}</h2>
         <p class="text-sm" style="color:var(--muted)">GO given ${esc(d.go_date || '')}${d.go_by ? ' by ' + esc(d.go_by) : ''}. This is the explicit GO — the full deal pack (appraisal, GDV evidence report, refurb schedule, legal-pack review, finance DIP) is produced from the Kemek templates now.</p>
-        <div class="go-check mt-3">${['Legal pack reviewed by Setfords', 'Survey booked', 'Refurb schedule costed', 'Finance DIP in hand', 'Comparables verified by valuer', 'Bid limit set & signed off', 'Deposit route confirmed', 'Exit strategy agreed'].map((t, i) => `<label><input type="checkbox" data-check="${i}" ${(d.checklist || [])[i] ? 'checked' : ''}> ${t}</label>`).join('')}</div></div>` : ''}
+        <div class="go-check mt-3">${['Legal pack reviewed by Setfords', 'Survey booked', 'Refurb schedule costed', 'Finance DIP in hand', 'Comparables verified by valuer', 'Price limit set & signed off', 'Deposit route confirmed', 'Exit strategy agreed'].map((t, i) => `<label><input type="checkbox" data-check="${i}" ${(d.checklist || [])[i] ? 'checked' : ''}> ${t}</label>`).join('')}</div></div>` : ''}
       <div class="adm-card"><h2>Record</h2><div class="adm-grid">
         ${FIELDS.map(([k, label, type, opts, priv, span]) => {
           const v = val(d, k);
@@ -135,7 +135,7 @@
       <div class="adm-card"><h2>Conservative · Base · Upside</h2>
         <div class="calc-tbd" ${s.Base.tbd.length ? '' : 'hidden'}><b>${s.Base.tbd.length} cost items TBD</b> — ${s.Base.tbd.join(', ')} — counted as £0.</div>
         <table class="calc-table"><thead><tr><th></th>${E.CASES.map(c => `<th>${c}</th>`).join('')}</tr></thead><tbody>
-        ${[['acquisition', 'Acquisition'], ['auction_fee', 'Auction / buyer fee'], ['tax', 'Transaction tax'], ['legal', 'Legal'], ['survey', 'Survey'], ['refurb', 'Refurb'], ['professional', 'Professional / planning'], ['contingency', 'Contingency'], ['loan', 'Bridging loan'], ['interest', 'Interest'], ['arrangement', 'Arrangement fee'], ['finance', 'Finance total'], ['total_cost', 'TOTAL PROJECT COST', 1], ['equity', 'Required equity'], ['end_value', 'End value', 1], ['gross_uplift', 'Gross value uplift'], ['gross_uplift_pct', 'Uplift %', 0, 1], ['gross_profit', 'Gross project profit'], ['exit_costs', 'Exit costs'], ['net_profit', 'NET PROFIT', 1], ['roi', 'ROI (on equity)', 0, 1], ['roc', 'Return on cost', 0, 1], ['margin', 'Gross margin', 0, 1]]
+        ${[['acquisition', 'Acquisition'], ['auction_fee', 'Buyer / admin fee'], ['tax', 'Transaction tax'], ['legal', 'Legal'], ['survey', 'Survey'], ['refurb', 'Refurb'], ['professional', 'Professional / planning'], ['contingency', 'Contingency'], ['loan', 'Bridging loan'], ['interest', 'Interest'], ['arrangement', 'Arrangement fee'], ['finance', 'Finance total'], ['total_cost', 'TOTAL PROJECT COST', 1], ['equity', 'Required equity'], ['end_value', 'End value', 1], ['gross_uplift', 'Gross value uplift'], ['gross_uplift_pct', 'Uplift %', 0, 1], ['gross_profit', 'Gross project profit'], ['exit_costs', 'Exit costs'], ['net_profit', 'NET PROFIT', 1], ['roi', 'ROI (on equity)', 0, 1], ['roc', 'Return on cost', 0, 1], ['margin', 'Gross margin', 0, 1]]
           .map(([k, l, strong, isPct]) => `<tr class="${strong ? 'strong' : ''}"><th>${l}</th>${E.CASES.map(c => `<td class="num ${s[c][k] < 0 ? 'neg' : ''}">${isPct ? pct(s[c][k], 1) : gbp(s[c][k])}</td>`).join('')}</tr>`).join('')}
         </tbody></table></div>`;
     // wire

@@ -74,3 +74,31 @@ test('every published photo is a local file under assets/deals and exists', () =
     }
   }
 });
+
+test('the website uses purchase-price wording: no auction, bid or guide wording in public deal text or on any page', () => {
+  const banned = /\bauctions?\b|\bbid(s|ding|der)?\b|\bguide\b|starting figure/i;
+  for (const d of data.deals) {
+    for (const f of ['headline', 'guide_label', 'value_source', 'config', 'stage', 'value_kind', 'area']) {
+      assert.ok(!banned.test(String(d[f] || '')), `${d.id}.${f}: "${(String(d[f]).match(banned) || [])[0]}"`);
+    }
+  }
+  assert.ok(!data.stages.some(s => banned.test(s)), 'a stage name uses auction or bid wording');
+  for (const a of data.assumptions) assert.ok(!banned.test(`${a.label} ${a.note || ''}`), `assumption ${a.key} label or note`);
+  assert.ok(!banned.test(data.disclaimer), 'disclaimer');
+  const root = path.join(__dirname, '..');
+  const pages = fs.readdirSync(root).filter(f => f.endsWith('.html')).concat(fs.readdirSync(path.join(root, 'admin')).filter(f => f.endsWith('.html')).map(f => 'admin/' + f));
+  for (const page of pages) {
+    const text = fs.readFileSync(path.join(root, page), 'utf8').replace(/<script[\s\S]*?<\/script>/g, ' ');
+    assert.ok(!/\bauctions?\b|\bbid(s|ding|der)?\b/i.test(text), `${page}: "${(text.match(/\bauctions?\b|\bbid(s|ding|der)?\b/i) || [])[0]}"`);
+  }
+});
+
+test('the pipeline opens in KEM order and says up front that the purchase price could be up to £20,000 more', () => {
+  const root = path.join(__dirname, '..');
+  const html = fs.readFileSync(path.join(root, 'pipeline.html'), 'utf8'), ui = fs.readFileSync(path.join(root, 'js', 'pipeline-ui.js'), 'utf8');
+  assert.match(html, /<option value="id" selected>KEM number/);
+  assert.match(ui, /sort: 'id'/);
+  assert.match(html, /could be up to £20,000 more/);
+  assert.match(html, /KEM code/);
+  assert.match(ui, /could be up to £20,000 more/);
+});
