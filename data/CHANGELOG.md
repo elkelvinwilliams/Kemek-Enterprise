@@ -4,6 +4,19 @@ One line per correction or stage decision. The full entry (with private evidence
 
 | Date | Deal | PR | Entry |
 |---|---|---|---|
+| 2026-11-25 | All | #103 | Removed two records after checking the live listings: KEM-064 (marked sold subject to contract by the selling agent at a £170,000 guide) and KEM-055 (last offered on 29 Oct 2026; no longer in the auction results or on the available list). |
+| 2026-11-25 | KEM-082 | #103 | Corrected from the live listing: guide now £70,000 (was £80,000), closing 15 Dec 2026; described as ready to move into. Value range unchanged. |
+| 2026-11-25 | KEM-058 | #103 | Closing date confirmed from the live listing: 10 Dec 2026; guide unchanged at £425,000. Sold for a housing association and will not be sold before the auction. |
+| 2026-11-25 | KEM-057 | #103 | Closing date confirmed from the live listing: 10 Dec 2026; guide unchanged at £350,000–£360,000. A different house nearby, already sold, had been mistaken for this lot; the private record carries the correction. |
+| 2026-11-25 | KEM-056 | #103 | Guide found on a portal listing: £2,500,000. The house is not in the 10 Dec 2026 catalogue and no auction date is shown. Value still not assessed. |
+| 2026-11-25 | KEM-054 | #103 | Listing checked: unsold at the 29 Oct 2026 auction and still on the auctioneer's available list at £275,000+. Value range unchanged. |
+| 2026-11-25 | KEM-050 | #103 | Found on the live listing: one-bed third-floor flat, 105-year lease, guide £90,000; bidding opens 11 Jan 2027, closing date not yet shown. |
+| 2026-11-25 | KEM-049 | #103 | Found on the live listing: one-bed fourth-floor flat, tenant in place at £900 a month, guide £90,000; bidding opens 11 Jan 2027, closing date not yet shown. |
+| 2026-11-25 | KEM-043 | #103 | Found on the live listing: closing 9 Dec 2026, guide £140,000. Freehold, vacant, needing modernisation throughout. Value range unchanged. |
+| 2026-11-25 | KEM-042 | #103 | Found on the live listing, re-entered after the online sale that ended 17 Nov: closing 9 Dec 2026, guide £65,000. First-floor flat with a garage, vacant, needing refurbishment, about 947 years left on the lease. Value range unchanged. |
+| 2026-11-25 | KEM-034 | #103 | Closing date confirmed from the live listing: 9 Dec 2026, guide unchanged at £250,000. |
+| 2026-11-25 | KEM-028 | #103 | Listing checked: sold after the 13 Oct 2026 auction (price not disclosed). Stage set to Passed; the investor room is kept until the director decides. |
+| 2026-11-25 | KEM-014 | #103 | Listing checked: sold before the 11 Nov 2026 auction (price not disclosed), after being re-entered following 7 Oct. Stage set to Passed; the investor room is kept until the director decides. |
 | 2026-11-25 | KEM-082 | #102 | Corrected from the live listing: a two-bed semi-detached bungalow, not a house. Value range unchanged. |
 | 2026-11-25 | KEM-062 | #102 | Closing date confirmed from the live listing: 10 Dec 2026. |
 | 2026-11-25 | KEM-061 | #102 | Closing date confirmed from the live listing: 10 Dec 2026. |
