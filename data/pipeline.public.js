@@ -303,6 +303,16 @@ window.KEMEK_PIPELINE = {
  ],
  "changelog": [
   {
+   "date": "2026-11-25",
+   "deal": "KEM-089",
+   "pr": "#99"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-088",
+   "pr": "#99"
+  },
+  {
    "date": "2026-11-24",
    "deal": "KEM-087",
    "pr": "#98"
@@ -4259,6 +4269,114 @@ window.KEMEK_PIPELINE = {
     "auction_date"
    ],
    "research_date": "2026-11-24"
+  },
+  {
+   "id": "KEM-088",
+   "value_source": "Kemek's analytical range, 25 Nov 2026, with vacant possession: £68k / £78k / £90k · evidence: terraced houses on the same street sold for £70,000 (Apr 2025), £68,000 (a three-bed, 2025), £87,000 (Oct 2022) and £97,000 (Jul 2022); the 2025 sales were lower, so condition matters, and the guide is only about 12–14% below them · rent evidence: three-bed terraced houses in the same postcode district are advertised at about £575–£750 a month (most £625–£700), about 13% of the guide a year before costs · condition, tenure and occupancy to confirm in the legal pack · the guide is about 23% below the mid value",
+   "headline": "Three-bed terraced house in Hartlepool — closing 15 Dec, guide £60,000",
+   "area": "Hartlepool",
+   "outcode": "TS25",
+   "region": "North East",
+   "nation": "England",
+   "type": "Terraced house",
+   "category": "Residential",
+   "config": "3 bed · terraced · condition, tenure and occupancy to confirm",
+   "guide": [
+    60000,
+    60000
+   ],
+   "guide_label": "£60,000 guide · closing 15 Dec 2026",
+   "value": [
+    68000,
+    78000,
+    90000
+   ],
+   "value_label": "£68k–£90k",
+   "value_kind": "Resale value · analytical",
+   "confidence": "Low",
+   "auction_date": "2026-12-15",
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-25",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-25"
+  },
+  {
+   "id": "KEM-089",
+   "value_source": "Kemek's analytical range, 25 Nov 2026, with vacant possession: £180k / £200k / £220k · evidence: semi-detached houses on the same street sold for £223,000 (Dec 2024), £165,000 (Jul 2024), £195,250 (Dec 2023) and £210,000 (a three-bed, Aug 2022), and another three-bed semi on the street sold for £199,000; semi-detached sales on the street average about £189,600, and a three-bed semi on the street went under offer at an asking price of £190,000 · rent evidence: three-bed semi-detached houses in Acklam are advertised at about £995–£1,250 a month (an extended 1940s semi at £995; newer houses £1,050–£1,250), about 7.5% of the guide a year before costs · on a corner plot; condition, tenure and occupancy to confirm in the legal pack · the guide is about 20% below the mid value",
+   "headline": "Three-bed semi-detached house on a corner plot in Acklam, Middlesbrough — closing 15 Dec, guide £160,000",
+   "area": "Acklam, Middlesbrough",
+   "outcode": "TS5",
+   "region": "North East",
+   "nation": "England",
+   "type": "Semi-detached house",
+   "category": "Residential",
+   "config": "3 bed · semi-detached · corner plot · condition, tenure and occupancy to confirm",
+   "guide": [
+    160000,
+    160000
+   ],
+   "guide_label": "£160,000 guide · closing 15 Dec 2026",
+   "value": [
+    180000,
+    200000,
+    220000
+   ],
+   "value_label": "£180k–£220k",
+   "value_kind": "Resale value · analytical",
+   "confidence": "Low–Medium",
+   "auction_date": "2026-12-15",
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-25",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-11-25"
   }
  ]
 };
