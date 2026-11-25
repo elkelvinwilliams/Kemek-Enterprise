@@ -304,6 +304,11 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-25",
+   "deal": "All",
+   "pr": "#108"
+  },
+  {
+   "date": "2026-11-25",
    "deal": "KEM-193",
    "pr": "#107"
   },
