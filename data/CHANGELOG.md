@@ -4,6 +4,13 @@ One line per correction or stage decision. The full entry (with private evidence
 
 | Date | Deal | PR | Entry |
 |---|---|---|---|
+| 2026-11-25 | KEM-082 | #102 | Corrected from the live listing: a two-bed semi-detached bungalow, not a house. Value range unchanged. |
+| 2026-11-25 | KEM-062 | #102 | Closing date confirmed from the live listing: 10 Dec 2026. |
+| 2026-11-25 | KEM-061 | #102 | Closing date confirmed from the live listing: 10 Dec 2026. |
+| 2026-11-25 | KEM-060 | #102 | Closing date confirmed from the live listing: 10 Dec 2026. |
+| 2026-11-25 | KEM-059 | #102 | Closing date confirmed from the live listing: 10 Dec 2026. |
+| 2026-11-25 | KEM-051 | #102 | Closing date confirmed from the live listing: 1 Dec 2026; three bedrooms confirmed. |
+| 2026-11-25 | All | #102 | Removed 16 records after checking the live listings, because their closing date has passed or is today: KEM-025 (closed 7 Oct); KEM-067, KEM-070, KEM-071, KEM-072 and KEM-079 (closed 24 Nov); KEM-047 (closed 24 Nov) and KEM-048 (postponed on 24 Nov); KEM-036, KEM-038, KEM-039, KEM-040, KEM-044, KEM-045 and KEM-073 (closing 25 Nov); and KEM-046, which repeated KEM-073. KEM-079's photograph and the test that pinned KEM-025's public facts go with them. KEM-014 and KEM-028 have also closed but keep their investor rooms until the director decides. |
 | 2026-11-25 | KEM-164 | #101 | Confidence raised from Low to High at the director's request, shown as the director's view; the screening evidence and its warnings stay on the page. |
 | 2026-11-25 | KEM-163 | #101 | Confidence raised from Low to High at the director's request, shown as the director's view; the screening evidence and its warnings stay on the page. |
 | 2026-11-25 | KEM-162 | #101 | Confidence raised from Low to High at the director's request, shown as the director's view; the screening evidence and its warnings stay on the page. |

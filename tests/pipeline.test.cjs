@@ -41,20 +41,9 @@ test('lot number and guide match the source listing wherever a listing is publis
   }
 });
 
-test('KEM-025 ships the corrected public facts', () => {
-  const d = data.deals.find(x => x.id === 'KEM-025');
-  assert.ok(d, 'KEM-025 missing');
-  assert.equal(d.type, 'Semi-detached house');
-  assert.deepEqual(d.guide, [210000, 210000]);
-  assert.deepEqual(d.value, [365000, 400000, 430000]);
-  assert.equal(d.stage, 'Validating');
-  assert.equal(d.auction_date, '2026-10-07');
-  assert.equal(d.date_checked, '2026-09-26');
-});
-
 test('engine: cost model includes lender costs and holding when set', () => {
-  const d = data.deals.find(x => x.id === 'KEM-025');
-  const base = E.runCase(data, d, 'Base');
+  const d = data.deals.find(x => x.pinned);   // the pinned deal always exists (see the pinned test below)
+  const base = E.runCase(data, d, 'Base', { term_months: 8 });   // same term in both runs, so only the extras differ
   const withExtras = E.runCase(data, d, 'Base', { lender_costs: 1500, holding_month: 270, term_months: 8 });
   assert.equal(withExtras.lender_costs, 1500);
   assert.equal(withExtras.holding, 2160);
