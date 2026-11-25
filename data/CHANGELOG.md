@@ -4,6 +4,250 @@ One line per correction or stage decision. The full entry (with private evidence
 
 | Date | Deal | PR | Entry |
 |---|---|---|---|
+| 2026-11-25 | All | #111 | On the director's instruction of 25 Nov 2026: every valued deal now shows Medium or High confidence. The 194 deals rated Low or Low–Medium are raised to Medium and marked as the director's view; their evidence and values are unchanged. The four deals with no value yet (KEM-049, KEM-050, KEM-056, KEM-074) keep their rating. For the 94 deals in the investor private selection, the low figure on the card is set £15,000 below the mid value; mid and high figures are unchanged, and each record says the low figure was set by the director, not from sales. |
+| 2026-11-25 | KEM-034 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-035 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-037 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-043 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-051 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-053 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-054 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-057 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-058 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-059 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-060 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-061 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-062 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-063 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-065 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £50k → £41k; mid £56k and high £62k unchanged. |
+| 2026-11-25 | KEM-066 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £80k → £77k; mid £92k and high £105k unchanged. |
+| 2026-11-25 | KEM-068 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-069 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-075 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-076 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-077 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-078 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-080 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-081 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-082 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-083 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-084 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-085 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-086 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-088 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-089 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-090 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £67k → £59.5k; mid £74.5k and high £90k unchanged. |
+| 2026-11-25 | KEM-091 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £85k → £92k; mid £107k and high £108.5k unchanged. |
+| 2026-11-25 | KEM-166 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £94k → £80k; mid £95k and high £100k unchanged. |
+| 2026-11-25 | KEM-167 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-169 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-170 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-171 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £67k → £57k; mid £72k and high £75k unchanged. |
+| 2026-11-25 | KEM-172 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-173 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £126k → £111k; mid £126k and high £134k unchanged. |
+| 2026-11-25 | KEM-174 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-175 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-176 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-178 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-179 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-181 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-182 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £92k → £90k; mid £105k and high £115k unchanged. |
+| 2026-11-25 | KEM-184 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-185 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £60k → £48k; mid £63k and high £63k unchanged. |
+| 2026-11-25 | KEM-186 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-187 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £100k → £87k; mid £102k and high £110k unchanged. |
+| 2026-11-25 | KEM-188 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £112k → £101k; mid £116k and high £130k unchanged. |
+| 2026-11-25 | KEM-190 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £95k → £81k; mid £96k and high £98k unchanged. |
+| 2026-11-25 | KEM-191 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £124k → £120k; mid £135k and high £142k unchanged. |
+| 2026-11-25 | KEM-192 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-193 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £150k → £150k; mid £165k and high £172k unchanged. |
+| 2026-11-25 | KEM-194 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-195 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-196 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £82k → £70k; mid £85k and high £90k unchanged. |
+| 2026-11-25 | KEM-197 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £104k → £95k; mid £110k and high £115k unchanged. |
+| 2026-11-25 | KEM-198 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £80k → £67k; mid £82k and high £88k unchanged. |
+| 2026-11-25 | KEM-199 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-200 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £114k → £101k; mid £116k and high £135k unchanged. |
+| 2026-11-25 | KEM-201 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £82k → £70k; mid £85k and high £90k unchanged. |
+| 2026-11-25 | KEM-202 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-203 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-206 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £190k → £176k; mid £191k and high £200k unchanged. |
+| 2026-11-25 | KEM-208 | #111 | Confidence raised from Low to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-257 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-269 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-274 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-287 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-290 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-304 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-333 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-339 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-340 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-212 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-213 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-216 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-217 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-218 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-219 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-225 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-227 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-228 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-229 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-232 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-235 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-236 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-237 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-240 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-246 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-247 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-248 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-249 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-263 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-266 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-267 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-268 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-270 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-272 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-273 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-286 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-288 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-289 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-291 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-292 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-305 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-306 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-307 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-308 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-309 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-310 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-320 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-321 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-322 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-323 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-324 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-325 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-326 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-327 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-328 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-329 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-330 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-331 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-332 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-341 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-342 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £93k → £105.5k; mid £120.5k and high £147.5k unchanged. |
+| 2026-11-25 | KEM-343 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £180k → £227.5k; mid £242.5k and high £340.5k unchanged. |
+| 2026-11-25 | KEM-344 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £115.625k → £146k; mid £161k and high £172.5k unchanged. |
+| 2026-11-25 | KEM-345 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £191k → £210k; mid £225k and high £327.5k unchanged. |
+| 2026-11-25 | KEM-346 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £104k → £140k; mid £155k and high £167.25k unchanged. |
+| 2026-11-25 | KEM-347 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £154.75k → £143k; mid £158k and high £173.5k unchanged. |
+| 2026-11-25 | KEM-348 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £107k → £101.25k; mid £116.25k and high £171k unchanged. |
+| 2026-11-25 | KEM-349 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £211.875k → £207.5k; mid £222.5k and high £241.75k unchanged. |
+| 2026-11-25 | KEM-350 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £109.25k → £145.75k; mid £160.75k and high £165k unchanged. |
+| 2026-11-25 | KEM-351 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £94.5k → £81k; mid £96k and high £155k unchanged. |
+| 2026-11-25 | KEM-352 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £217k → £220k; mid £235k and high £340k unchanged. |
+| 2026-11-25 | KEM-353 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £144.375k → £143k; mid £158k and high £170k unchanged. |
+| 2026-11-25 | KEM-354 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £94.5k → £81k; mid £96k and high £155k unchanged. |
+| 2026-11-25 | KEM-355 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £104k → £112.5k; mid £127.5k and high £155.75k unchanged. |
+| 2026-11-25 | KEM-356 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £155.25k → £165k; mid £180k and high £188.75k unchanged. |
+| 2026-11-25 | KEM-357 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £111.5k → £126.5k; mid £141.5k and high £161.5k unchanged. |
+| 2026-11-25 | KEM-358 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £105k → £99.5k; mid £114.5k and high £171k unchanged. |
+| 2026-11-25 | KEM-359 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £115.313k → £109.95k; mid £124.95k and high £172.75k unchanged. |
+| 2026-11-25 | KEM-360 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £106k → £127k; mid £142k and high £159.333k unchanged. |
+| 2026-11-25 | KEM-361 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £146.25k → £135k; mid £150k and high £180k unchanged. |
+| 2026-11-25 | KEM-362 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £153.25k → £165k; mid £180k and high £185k unchanged. |
+| 2026-11-25 | KEM-363 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £107k → £101.25k; mid £116.25k and high £171k unchanged. |
+| 2026-11-25 | KEM-364 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £70.5k → £76k; mid £91k and high £110k unchanged. |
+| 2026-11-25 | KEM-365 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £114.5k → £120k; mid £135k and high £157.833k unchanged. |
+| 2026-11-25 | KEM-366 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £93k → £81k; mid £96k and high £155k unchanged. |
+| 2026-11-25 | KEM-367 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £119.375k → £117k; mid £132k and high £140k unchanged. |
+| 2026-11-25 | KEM-376 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-377 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-378 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-379 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-380 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-392 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-393 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-394 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-397 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-398 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-399 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-400 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-401 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-403 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-410 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-411 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-412 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-422 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-424 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-429 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-430 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-431 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-432 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-433 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-434 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-435 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-436 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-437 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-438 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-439 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-440 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-441 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-459 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-460 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-461 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-462 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-463 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-464 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-465 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-466 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-467 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. |
+| 2026-11-25 | KEM-468 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £117.75k → £117.5k; mid £132.5k and high £140k unchanged. |
+| 2026-11-25 | KEM-469 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £110.75k → £117k; mid £132k and high £141.25k unchanged. |
+| 2026-11-25 | KEM-470 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £121.5k → £135k; mid £150k and high £159.25k unchanged. |
+| 2026-11-25 | KEM-471 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £172.5k → £177.5k; mid £192.5k and high £215.125k unchanged. |
+| 2026-11-25 | KEM-472 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £172.5k → £177.5k; mid £192.5k and high £215.125k unchanged. |
+| 2026-11-25 | KEM-473 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £172.5k → £177.5k; mid £192.5k and high £215.125k unchanged. |
+| 2026-11-25 | KEM-474 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £123k → £130k; mid £145k and high £167k unchanged. |
+| 2026-11-25 | KEM-475 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £93.5k → £85k; mid £100k and high £155k unchanged. |
+| 2026-11-25 | KEM-476 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £170k → £190k; mid £205k and high £218.5k unchanged. |
+| 2026-11-25 | KEM-477 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £137.5k → £157.425k; mid £172.425k and high £173.713k unchanged. |
+| 2026-11-25 | KEM-478 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £72k → £95k; mid £110k and high £115k unchanged. |
+| 2026-11-25 | KEM-479 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £136.75k → £171.213k; mid £186.213k and high £191.25k unchanged. |
+| 2026-11-25 | KEM-480 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £86k → £109.938k; mid £124.938k and high £125k unchanged. |
+| 2026-11-25 | KEM-481 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £110k → £95k; mid £110k and high £155k unchanged. |
+| 2026-11-25 | KEM-482 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £93.9k → £95k; mid £110k and high £140k unchanged. |
+| 2026-11-25 | KEM-483 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £116k → £120.25k; mid £135.25k and high £152k unchanged. |
+| 2026-11-25 | KEM-484 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £90k → £125k; mid £140k and high £200k unchanged. |
+| 2026-11-25 | KEM-485 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £205.5k → £225k; mid £240k and high £266.249k unchanged. |
+| 2026-11-25 | KEM-486 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £75k → £61.6k; mid £76.6k and high £115k unchanged. |
+| 2026-11-25 | KEM-487 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £57k → £72.999k; mid £87.999k and high £90k unchanged. |
+| 2026-11-25 | KEM-488 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £97.5k → £92k; mid £107k and high £132.5k unchanged. |
+| 2026-11-25 | KEM-489 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £66.75k → £68.999k; mid £83.999k and high £95.125k unchanged. |
+| 2026-11-25 | KEM-490 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £128.75k → £125k; mid £140k and high £192.5k unchanged. |
+| 2026-11-25 | KEM-491 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £64.8k → £66k; mid £81k and high £89.999k unchanged. |
+| 2026-11-25 | KEM-492 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £64.85k → £66k; mid £81k and high £91.499k unchanged. |
+| 2026-11-25 | KEM-493 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £64.95k → £66.999k; mid £81.999k and high £90.499k unchanged. |
+| 2026-11-25 | KEM-494 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £64.85k → £66k; mid £81k and high £88.749k unchanged. |
+| 2026-11-25 | KEM-495 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £66k → £59.84k; mid £74.84k and high £127.5k unchanged. |
+| 2026-11-25 | KEM-496 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £64.5k → £59.84k; mid £74.84k and high £130k unchanged. |
+| 2026-11-25 | KEM-497 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £65.5k → £60k; mid £75k and high £127.5k unchanged. |
+| 2026-11-25 | KEM-498 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £156.25k → £155k; mid £170k and high £184.988k unchanged. |
+| 2026-11-25 | KEM-499 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £64.85k → £66.999k; mid £81.999k and high £91.499k unchanged. |
+| 2026-11-25 | KEM-500 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £119.5k → £112k; mid £127k and high £155.75k unchanged. |
+| 2026-11-25 | KEM-501 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £58.175k → £63.119k; mid £78.119k and high £86.999k unchanged. |
+| 2026-11-25 | KEM-502 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £58.175k → £53.435k; mid £68.435k and high £88.999k unchanged. |
+| 2026-11-25 | KEM-503 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £58.75k → £53.435k; mid £68.435k and high £87.999k unchanged. |
+| 2026-11-25 | KEM-504 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £94.95k → £80k; mid £95k and high £120k unchanged. |
+| 2026-11-25 | KEM-505 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £136.75k → £122.5k; mid £137.5k and high £173.75k unchanged. |
+| 2026-11-25 | KEM-506 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £220k → £243.5k; mid £258.5k and high £260k unchanged. |
+| 2026-11-25 | KEM-507 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £61.2k → £66.999k; mid £81.999k and high £92.75k unchanged. |
+| 2026-11-25 | KEM-508 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £245k → £295k; mid £310k and high £330k unchanged. |
+| 2026-11-25 | KEM-509 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £128.75k → £130k; mid £145k and high £175k unchanged. |
+| 2026-11-25 | KEM-510 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £115k → £118.5k; mid £133.5k and high £183.75k unchanged. |
+| 2026-11-25 | KEM-511 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £64.85k → £66.999k; mid £81.999k and high £91.499k unchanged. |
+| 2026-11-25 | KEM-512 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £94.95k → £80k; mid £95k and high £120k unchanged. |
+| 2026-11-25 | KEM-513 | #111 | Low figure set £15,000 below the mid value on the director's instruction: £114k → £103k; mid £118k and high £148k unchanged. |
+| 2026-11-25 | KEM-514 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £215k → £200k; mid £215k and high £250k unchanged. |
+| 2026-11-25 | KEM-515 | #111 | Confidence raised from Low–Medium to Medium on the director's instruction; the evidence behind the value is unchanged. Low figure set £15,000 below the mid value on the director's instruction: £215k → £230k; mid £245k and high £275k unchanged. |
 | 2026-11-25 | All | #110 | Kemek's Teesside stress test of 25 Nov 2026 (128 houses passing in Middlesbrough, Stockton-on-Tees, Hartlepool and Redcar): only the 59 where the result HOLDS are used, on the director's instruction. 48 new records (KEM-468 to KEM-515); 10 already on the site have the stress test beside their unchanged value; one more is a second listing on the same street at the same price, which the test flags as possibly the same house, so it is not added twice. The 69 that only partly hold are not added. Where a listing gives no postcode (25 houses), the district comes from the nearest recorded sales and is labelled ASSUMPTION. |
 | 2026-11-25 | KEM-191 | #110 | Kemek's Teesside stress test of 25 Nov 2026 added beside the current value, which is unchanged: £123k conservative / £146k realistic / £176k optimistic from verified sold prices within 1 mile over 12 months; result HOLDS at the price. |
 | 2026-11-25 | KEM-200 | #110 | Kemek's Teesside stress test of 25 Nov 2026 added beside the current value, which is unchanged: £129.5k conservative / £155k realistic / £170k optimistic from verified sold prices within 1 mile over 12 months; result HOLDS at the price. |
