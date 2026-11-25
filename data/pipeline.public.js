@@ -304,6 +304,46 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-25",
+   "deal": "All",
+   "pr": "#105"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-197",
+   "pr": "#105"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-187",
+   "pr": "#105"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-185",
+   "pr": "#105"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-193",
+   "pr": "#105"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-198",
+   "pr": "#105"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-182",
+   "pr": "#105"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-206",
+   "pr": "#105"
+  },
+  {
+   "date": "2026-11-25",
    "deal": "KEM-165",
    "pr": "#104"
   },
@@ -8646,59 +8686,6 @@ window.KEMEK_PIPELINE = {
    "research_date": "2026-11-25"
   },
   {
-   "id": "KEM-168",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £69k / £80k / £90k, being the medians of the 6 nearest sales, the 15 nearest and all 39 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs work · the guide is about 56% below the mid value",
-   "headline": "Three-bed end-of-terrace house in Newton Aycliffe — guide £35,000",
-   "area": "Newton Aycliffe, County Durham",
-   "outcode": "DL5",
-   "region": "North East",
-   "nation": "England",
-   "type": "End-of-terrace house",
-   "category": "Residential",
-   "config": "3 bed · end-of-terrace · needs work (reported) · tenure to confirm",
-   "guide": [
-    35000,
-    35000
-   ],
-   "guide_label": "£35,000 auction guide (a starting figure)",
-   "value": [
-    69000,
-    80000,
-    90000
-   ],
-   "value_label": "£69k–£90k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
-   "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
-   "date_checked": "2026-11-25",
-   "published": true,
-   "public_fields": [
-    "pinned",
-    "value_source",
-    "deal_room",
-    "headline",
-    "area",
-    "outcode",
-    "region",
-    "nation",
-    "type",
-    "category",
-    "config",
-    "guide",
-    "guide_label",
-    "value",
-    "value_label",
-    "value_kind",
-    "confidence",
-    "date_checked",
-    "stage",
-    "tax",
-    "auction_date"
-   ],
-   "research_date": "2026-11-25"
-  },
-  {
    "id": "KEM-169",
    "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £132k / £134k / £145k, being the medians of the 6 nearest sales, the 15 nearest and all 32 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 44% below the mid value",
    "headline": "Three-bed semi-detached house in Newton Aycliffe — asking price £75,000",
@@ -9283,7 +9270,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-182",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £92k / £105k / £115k, being the medians of the 6 nearest sales, the 15 nearest and all 42 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 34% below the mid value",
+   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £92k / £105k / £115k, being the medians of the 6 nearest sales, the 15 nearest and all 42 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · condition: turnkey in the director's view, 25 Nov 2026; not stated in the marketing · the guide is about 34% below the mid value",
    "headline": "Three-bed end-of-terrace house in Stockton-on-Tees — guide £69,000",
    "area": "Stockton-on-Tees",
    "outcode": "TS19",
@@ -9291,7 +9278,7 @@ window.KEMEK_PIPELINE = {
    "nation": "England",
    "type": "End-of-terrace house",
    "category": "Residential",
-   "config": "3 bed · end-of-terrace · condition to confirm · tenure to confirm",
+   "config": "3 bed · end-of-terrace · turnkey (director's view) · tenure to confirm",
    "guide": [
     69000,
     69000
@@ -9389,7 +9376,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-185",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £60k / £63k / £63k, being the medians of the 6 nearest sales, the 15 nearest and all 73 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs work · the guide is about 37% below the mid value",
+   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £60k / £63k / £63k, being the medians of the 6 nearest sales, the 15 nearest and all 73 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs work; the director's view, 25 Nov 2026, is modernisation by light refurbishment · the guide is about 37% below the mid value",
    "headline": "Three-bed terraced house in Middlesbrough — guide £40,000",
    "area": "Middlesbrough",
    "outcode": "TS3",
@@ -9397,7 +9384,7 @@ window.KEMEK_PIPELINE = {
    "nation": "England",
    "type": "Terraced house",
    "category": "Residential",
-   "config": "3 bed · terraced · needs work (reported) · tenure to confirm",
+   "config": "3 bed · terraced · light refurbishment (director's view) · tenure to confirm",
    "guide": [
     40000,
     40000
@@ -9495,7 +9482,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-187",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £100k / £102k / £110k, being the medians of the 6 nearest sales, the 15 nearest and all 36 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs work · the guide is about 31% below the mid value",
+   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £100k / £102k / £110k, being the medians of the 6 nearest sales, the 15 nearest and all 36 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs work; the director's view, 25 Nov 2026, is light refurbishment and modernisation · the guide is about 31% below the mid value",
    "headline": "Three-bed semi-detached house in Middlesbrough — guide £70,000",
    "area": "Middlesbrough",
    "outcode": "TS3",
@@ -9503,7 +9490,7 @@ window.KEMEK_PIPELINE = {
    "nation": "England",
    "type": "Semi-detached house",
    "category": "Residential",
-   "config": "3 bed · semi-detached · needs work (reported) · tenure to confirm",
+   "config": "3 bed · semi-detached · light refurbishment (director's view) · tenure to confirm",
    "guide": [
     70000,
     70000
@@ -9760,7 +9747,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-193",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £150k / £165k / £172k, being the medians of the 6 nearest sales, the 15 nearest and all 97 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs work · the guide is about 48% below the mid value",
+   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £150k / £165k / £172k, being the medians of the 6 nearest sales, the 15 nearest and all 97 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it has potential to modernise, with scope for improvement throughout; the director's view, 25 Nov 2026, is that it is turnkey and needs no work · the guide is about 48% below the mid value",
    "headline": "Three-bed semi-detached house in Middlesbrough — guide £85,000",
    "area": "Middlesbrough",
    "outcode": "TS5",
@@ -9768,7 +9755,7 @@ window.KEMEK_PIPELINE = {
    "nation": "England",
    "type": "Semi-detached house",
    "category": "Residential",
-   "config": "3 bed · semi-detached · needs work (reported) · tenure to confirm",
+   "config": "3 bed · semi-detached · turnkey (director's view) · tenure to confirm",
    "guide": [
     85000,
     85000
@@ -9972,7 +9959,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-197",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £104k / £110k / £115k, being the medians of the 6 nearest sales, the 15 nearest and all 35 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs work · the guide is about 45% below the mid value",
+   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £104k / £110k / £115k, being the medians of the 6 nearest sales, the 15 nearest and all 35 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs modernisation throughout; the director's view, 25 Nov 2026, is that it is turnkey, with modernisation if needed · the guide is about 45% below the mid value",
    "headline": "Three-bed terraced house in Middlesbrough — guide £60,000",
    "area": "Middlesbrough",
    "outcode": "TS6",
@@ -9980,7 +9967,7 @@ window.KEMEK_PIPELINE = {
    "nation": "England",
    "type": "Terraced house",
    "category": "Residential",
-   "config": "3 bed · terraced · needs work (reported) · tenure to confirm",
+   "config": "3 bed · terraced · turnkey, modernise if needed (director's view) · tenure to confirm",
    "guide": [
     60000,
     60000
@@ -10025,7 +10012,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-198",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £80k / £82k / £88k, being the medians of the 6 nearest sales, the 15 nearest and all 42 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 39% below the mid value",
+   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £80k / £82k / £88k, being the medians of the 6 nearest sales, the 15 nearest and all 42 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · condition: turnkey in the director's view, 25 Nov 2026; not stated in the marketing · the guide is about 39% below the mid value",
    "headline": "Three-bed terraced house in Middlesbrough — guide £50,000",
    "area": "Middlesbrough",
    "outcode": "TS6",
@@ -10033,7 +10020,7 @@ window.KEMEK_PIPELINE = {
    "nation": "England",
    "type": "Terraced house",
    "category": "Residential",
-   "config": "3 bed · terraced · condition to confirm · tenure to confirm",
+   "config": "3 bed · terraced · turnkey (director's view) · tenure to confirm",
    "guide": [
     50000,
     50000
@@ -10343,7 +10330,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-206",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £190k / £191k / £200k, being the medians of the 6 nearest sales, the 15 nearest and all 57 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 29% below the mid value",
+   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £190k / £191k / £200k, being the medians of the 6 nearest sales, the 15 nearest and all 57 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · condition: turnkey in the director's view, 25 Nov 2026; not stated in the marketing · the guide is about 29% below the mid value",
    "headline": "Three-bed semi-detached house in Northallerton — guide £135,000",
    "area": "Northallerton, North Yorkshire",
    "outcode": "DL6",
@@ -10351,7 +10338,7 @@ window.KEMEK_PIPELINE = {
    "nation": "England",
    "type": "Semi-detached house",
    "category": "Residential",
-   "config": "3 bed · semi-detached · condition to confirm · tenure to confirm",
+   "config": "3 bed · semi-detached · turnkey (director's view) · tenure to confirm",
    "guide": [
     135000,
     135000

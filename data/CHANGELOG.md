@@ -4,6 +4,14 @@ One line per correction or stage decision. The full entry (with private evidence
 
 | Date | Deal | PR | Entry |
 |---|---|---|---|
+| 2026-11-25 | All | #105 | Removed one record at the director's request: KEM-168 (three-bed end-of-terrace house in Newton Aycliffe, £35,000 auction guide). |
+| 2026-11-25 | KEM-197 | #105 | Condition recorded as the director's view: turnkey, with modernisation if needed. The marketing's own wording (modernisation needed throughout) stays on the page beside it. |
+| 2026-11-25 | KEM-187 | #105 | Condition recorded as the director's view: light refurbishment and modernisation. |
+| 2026-11-25 | KEM-185 | #105 | Condition recorded as the director's view: modernisation by light refurbishment. |
+| 2026-11-25 | KEM-193 | #105 | Condition recorded as the director's view: turnkey, no work needed. The marketing's own wording (potential to modernise, scope for improvement throughout) stays on the page beside it. |
+| 2026-11-25 | KEM-198 | #105 | Condition recorded as the director's view: turnkey. Not stated in the marketing. |
+| 2026-11-25 | KEM-182 | #105 | Condition recorded as the director's view: turnkey. Not stated in the marketing. |
+| 2026-11-25 | KEM-206 | #105 | Condition recorded as the director's view: turnkey, good condition. Not stated in the marketing. |
 | 2026-11-25 | KEM-165 | #104 | Relisted after going unsold: guide lowered from £67,000 to £64,000, now about 25% below the mid value. Still a tenanted two-bed. |
 | 2026-11-25 | KEM-208 | #104 | New record at Screening from the 25 Nov search for a North East investor's brief: three-bed detached house in Durham in Durham (DH1), £182,950 asking price. Kemek's screening range £255k / £308k / £308k from Land Registry sales within half a mile; the asking price is about 41% below the mid value. Confidence Low. |
 | 2026-11-25 | KEM-206 | #104 | New record at Screening from the 25 Nov search for a North East investor's brief: three-bed semi-detached house in Northallerton in Northallerton (DL6), £135,000 guide. Kemek's screening range £190k / £191k / £200k from Land Registry sales within half a mile; the guide is about 29% below the mid value. Confidence Low. |
