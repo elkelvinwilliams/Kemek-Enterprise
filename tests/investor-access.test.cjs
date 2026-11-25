@@ -55,3 +55,19 @@ test('investor-room/ holds an index of room ids and, for each, two well-formed l
   }
   for (const f of fs.readdirSync(dir)) assert.ok(expected.has(f), `${f}: not listed in investor-room/index.json`);
 });
+
+test('a code or password copied with a lookalike dash, an invisible character or stray punctuation still opens', async () => {
+  assert.equal(normCode('kx–7q2m‑9wtp.'), 'KX7Q2M9WTP');           // en dash, non-breaking hyphen, full stop
+  assert.equal(normCode('​KX‐ 7Q2M -9WTP﻿'), 'KX7Q2M9WTP'); // zero-width space, hyphen, no-break space, BOM
+  const room = await lock('<p>test room</p>', 'Test-Bird-Code-9AB');
+  assert.equal(await open(room, 'Test‑Bird–Code‐9AB'), '<p>test room</p>');
+  assert.equal(await open(room, ' Test-Bird-Code-9AB​ '), '<p>test room</p>');
+  await assert.rejects(open(room, 'Test-Bird-Code-9AC'));
+});
+
+test('the Pages workflow publishes every page on the site and both locked-room folders', () => {
+  const wf = fs.readFileSync(path.join(root, '.github', 'workflows', 'deploy.yml'), 'utf8');
+  const copied = new Set((wf.match(/^\s*cp ([^\n]*\.html[^\n]*) _site\/\s*$/m) || ['', ''])[1].split(/\s+/));
+  for (const page of fs.readdirSync(root).filter(f => f.endsWith('.html'))) assert.ok(copied.has(page), `${page} is not published by deploy.yml`);
+  for (const dir of ['deal-room', 'investor-room']) assert.ok(wf.includes(`cp -r ${dir} _site/`), `${dir}/ is not published by deploy.yml`);
+});

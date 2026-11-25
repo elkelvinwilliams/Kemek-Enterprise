@@ -219,7 +219,12 @@
         e.preventDefault();
         const input = document.getElementById('private-code'); codeMsg.textContent = 'Checking…';
         try { const ids = await window.KemekInvestor.openFilter(input.value); input.value = ''; setOnly(ids.filter(id => D.deals.some(d => d.id === id))); render(); document.getElementById('deal-grid').scrollIntoView({ behavior: 'smooth', block: 'start' }); }
-        catch (x) { codeMsg.textContent = 'That code was not recognised.'; }
+        catch (x) {
+          const why = x && x.offline ? 'The selection could not be reached just now: please check your connection and try again.'
+            : 'That code was not recognised: please check it and try again.';
+          if (state.only) { setOnly([...state.only]); codeMsg.insertAdjacentText('afterbegin', why + ' '); }   // the earlier selection stays on, with "show everything"
+          else codeMsg.textContent = why;
+        }
       });
     }
 
@@ -289,8 +294,10 @@
     const roomBtn = () => document.getElementById('btn-investor');
     const openRoom = async (pass) => {
       const err = document.getElementById('investor-err'); err.textContent = 'Checking…';
+      let payload;
+      try { const res = await fetch(d.deal_room, { cache: 'no-store' }); if (!res.ok) throw new Error(res.status); payload = await res.json(); }
+      catch (x) { err.textContent = 'The room could not be reached just now: please check your connection and try again.'; return; }
       try {
-        const payload = await (await fetch(d.deal_room, { cache: 'no-store' })).json();
         const box = document.getElementById('investor-content');
         box.innerHTML = await window.KemekRoom.open(payload, pass);   // js/deal-room.js · one or more passwords per room
         box.querySelectorAll('a[download][href^="data:"]').forEach(a => {   // a file inside the room (e.g. the deal-pack ZIP): a blob link downloads reliably on phones

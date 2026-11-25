@@ -141,8 +141,8 @@
 
   <script src="js/main.js" defer></script>
   <script src="js/site.js" defer></script>
-  <script src="js/deal-room.js?v=20261024" defer></script>
-  <script src="js/investor-access.js?v=20261125" defer></script>
+  <script src="js/deal-room.js?v=20261125b" defer></script>
+  <script src="js/investor-access.js?v=20261125b" defer></script>
   <script>
     // The room is an HTML fragment Kemek wrote and locked; it is shown only after the password opens it.
     document.addEventListener('DOMContentLoaded', () => {
@@ -153,7 +153,10 @@
           box.innerHTML = await window.KemekInvestor.openRoom(document.getElementById('investor-pass').value);
           document.getElementById('investor-pass').value = ''; err.textContent = '';
           document.getElementById('investor-gate').hidden = true; box.hidden = false; box.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        } catch (x) { err.textContent = 'That password did not open a room.'; }
+        } catch (x) {
+          err.textContent = x && x.offline ? 'The room could not be reached just now: please check your connection and try again.'
+            : 'That password did not open a room.';
+        }
       });
     });
   </script>
