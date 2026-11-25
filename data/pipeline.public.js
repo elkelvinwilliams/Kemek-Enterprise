@@ -304,11 +304,6 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-25",
-   "deal": "KEM-205",
-   "pr": "#104"
-  },
-  {
-   "date": "2026-11-25",
    "deal": "KEM-165",
    "pr": "#104"
   },
@@ -330,11 +325,6 @@ window.KEMEK_PIPELINE = {
   {
    "date": "2026-11-25",
    "deal": "KEM-206",
-   "pr": "#104"
-  },
-  {
-   "date": "2026-11-25",
-   "deal": "KEM-205",
    "pr": "#104"
   },
   {
@@ -10662,59 +10652,6 @@ window.KEMEK_PIPELINE = {
     388000
    ],
    "value_label": "£285k–£388k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
-   "tax": "SDLT_RES_HIGHER",
-   "stage": "Screening",
-   "date_checked": "2026-11-25",
-   "published": true,
-   "public_fields": [
-    "pinned",
-    "value_source",
-    "deal_room",
-    "headline",
-    "area",
-    "outcode",
-    "region",
-    "nation",
-    "type",
-    "category",
-    "config",
-    "guide",
-    "guide_label",
-    "value",
-    "value_label",
-    "value_kind",
-    "confidence",
-    "date_checked",
-    "stage",
-    "tax",
-    "auction_date"
-   ],
-   "research_date": "2026-11-25"
-  },
-  {
-   "id": "KEM-205",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £200k / £220k / £235k, being the medians of the 6 nearest sales, the 15 nearest and all 41 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · flagged for checking: this is a mixed-use building (a ground-floor shop let at £400 a month until Apr 2027, with three-bed accommodation), compared here with terraced houses on a town-centre street with very mixed sales (£184,500 to £580,000), so the value figure is unreliable · the guide is about 41% below the mid value",
-   "headline": "Mixed-use building in Richmond: let ground-floor shop with three-bed accommodation — guide £130,000",
-   "area": "Richmond, North Yorkshire",
-   "outcode": "DL10",
-   "region": "Yorkshire and the Humber",
-   "nation": "England",
-   "type": "Mixed-use building (shop with three-bed accommodation)",
-   "category": "Residential",
-   "config": "ground-floor shop let at £400 a month until Apr 2027 · three-bed accommodation · condition to confirm · tenure to confirm",
-   "guide": [
-    130000,
-    130000
-   ],
-   "guide_label": "£130,000 auction guide (a starting figure)",
-   "value": [
-    200000,
-    220000,
-    235000
-   ],
-   "value_label": "£200k–£235k",
    "value_kind": "Resale value · screening estimate",
    "confidence": "Low",
    "tax": "SDLT_RES_HIGHER",
