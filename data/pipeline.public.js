@@ -304,6 +304,11 @@ window.KEMEK_PIPELINE = {
  "changelog": [
   {
    "date": "2026-11-25",
+   "deal": "KEM-205",
+   "pr": "#104"
+  },
+  {
+   "date": "2026-11-25",
    "deal": "KEM-165",
    "pr": "#104"
   },
@@ -10690,15 +10695,15 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-205",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £200k / £220k / £235k, being the medians of the 6 nearest sales, the 15 nearest and all 41 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · sold with a tenant in place at £400 a month as advertised; tenancy terms to confirm · flagged for checking: town-centre street with very mixed sales (£184,500 to £580,000), so the value figure is unreliable · the guide is about 41% below the mid value",
-   "headline": "Tenanted three-bed terraced house in Richmond — guide £130,000",
+   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £200k / £220k / £235k, being the medians of the 6 nearest sales, the 15 nearest and all 41 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · flagged for checking: this is a mixed-use building (a ground-floor shop let at £400 a month until Apr 2027, with three-bed accommodation), compared here with terraced houses on a town-centre street with very mixed sales (£184,500 to £580,000), so the value figure is unreliable · the guide is about 41% below the mid value",
+   "headline": "Mixed-use building in Richmond: let ground-floor shop with three-bed accommodation — guide £130,000",
    "area": "Richmond, North Yorkshire",
    "outcode": "DL10",
    "region": "Yorkshire and the Humber",
    "nation": "England",
-   "type": "Terraced house",
+   "type": "Mixed-use building (shop with three-bed accommodation)",
    "category": "Residential",
-   "config": "3 bed · terraced · let at £400 a month · condition to confirm · tenure to confirm",
+   "config": "ground-floor shop let at £400 a month until Apr 2027 · three-bed accommodation · condition to confirm · tenure to confirm",
    "guide": [
     130000,
     130000

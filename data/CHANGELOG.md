@@ -4,6 +4,7 @@ One line per correction or stage decision. The full entry (with private evidence
 
 | Date | Deal | PR | Entry |
 |---|---|---|---|
+| 2026-11-25 | KEM-205 | #104 | Corrected from the listing: a mixed-use building (ground-floor shop let at £400 a month until Apr 2027, with three-bed accommodation), not a tenanted house. Value figure stays flagged as unreliable. |
 | 2026-11-25 | KEM-165 | #104 | Relisted after going unsold: guide lowered from £67,000 to £64,000, now about 25% below the mid value. Still a tenanted two-bed. |
 | 2026-11-25 | KEM-209 | #104 | New record at Screening from the 25 Nov search for a North East investor's brief: three-bed semi-detached house in Durham in Durham (DH1), £145,000 asking price. Kemek's screening range £212k / £220k / £238k from Land Registry sales within half a mile; the asking price is about 34% below the mid value. Confidence Low. Flagged for checking before use. |
 | 2026-11-25 | KEM-208 | #104 | New record at Screening from the 25 Nov search for a North East investor's brief: three-bed detached house in Durham in Durham (DH1), £182,950 asking price. Kemek's screening range £255k / £308k / £308k from Land Registry sales within half a mile; the asking price is about 41% below the mid value. Confidence Low. |
