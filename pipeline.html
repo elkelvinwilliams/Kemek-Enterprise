@@ -73,11 +73,12 @@
           <span class="font-sans text-[11px] text-[#e9c349] uppercase tracking-[0.16em] font-semibold block mb-3 sm:mb-4">Sourcing · What We’re Screening</span>
           <h1 class="font-serif text-white font-light leading-[1.15] text-4xl sm:text-5xl md:text-6xl lg:text-7xl">Deal Pipeline</h1>
           <p class="font-sans text-base sm:text-lg text-[#c4c7c5] leading-relaxed font-light max-w-3xl mt-3 sm:mt-4">Opportunities under review — every figure corrected against current evidence, dated, and given a confidence grade, with Conservative, Base and Upside cases you can run yourself.</p>
+          <div class="mt-5 sm:mt-6 max-w-3xl" style="border:1px solid #e9c349;background:rgba(233,195,73,.08);padding:.95rem 1.15rem"><p class="font-sans text-sm sm:text-base text-white leading-relaxed"><b style="color:#e9c349">Purchase price.</b> The purchase price shown for each property could be up to £20,000 more. <b>Interested in a property?</b> Tell us its KEM code (for example KEM-342) on <a href="https://wa.me/447476656712" target="_blank" rel="noopener" style="color:#e9c349;text-decoration:underline">WhatsApp</a>, by <a href="mailto:contact@kemekenterprise.com" style="color:#e9c349;text-decoration:underline">email</a> or on <a href="tel:+447476656712" style="color:#e9c349;text-decoration:underline">+44 7476 656712</a>.</p></div>
         </div>
         <ul class="space-y-2 text-xs sm:text-sm text-[#c4c7c5]">
           <li class="flex items-start gap-2"><span class="text-[#e9c349] mt-1">•</span><span><b class="text-white font-semibold">Indicative ranges, not valuations.</b> End values are analytical estimates built from local evidence and are never a formal RICS valuation.</span></li>
           <li class="flex items-start gap-2"><span class="text-[#e9c349] mt-1">•</span><span><b class="text-white font-semibold">Nothing invented.</b> Costs without a quote are marked TBD and count as £0 — so you see exactly what still needs pricing.</span></li>
-          <li class="flex items-start gap-2"><span class="text-[#e9c349] mt-1">•</span><span><b class="text-white font-semibold">Research cut-off</b> <span id="research-date">19 September 2026</span>. Legal packs, title, planning and surveys must be checked before any bid.</span></li>
+          <li class="flex items-start gap-2"><span class="text-[#e9c349] mt-1">•</span><span><b class="text-white font-semibold">Research cut-off</b> <span id="research-date">19 September 2026</span>. Legal packs, title, planning and surveys must be checked before any purchase.</span></li>
         </ul>
       </div>
     </section>
@@ -91,7 +92,7 @@
               <button class="filter-btn active" data-value="all">All</button><button class="filter-btn" data-value="London">London</button><button class="filter-btn" data-value="England">England</button><button class="filter-btn" data-value="Wales">Wales</button><button class="filter-btn" data-value="Scotland">Scotland</button></div></div>
             <div><span class="form-label">Type</span><div class="filter-row" data-filter-group="category">
               <button class="filter-btn active" data-value="all">All</button><button class="filter-btn" data-value="Residential">Residential</button><button class="filter-btn" data-value="Listed">Listed</button><button class="filter-btn" data-value="Flats">Flats</button><button class="filter-btn" data-value="Care Home">Care Homes</button><button class="filter-btn" data-value="Rural">Rural</button><button class="filter-btn" data-value="Commercial">Commercial</button><button class="filter-btn" data-value="Land">Land</button><button class="filter-btn" data-value="Mixed">Mixed</button></div></div>
-            <div><span class="form-label">Guide price</span><div class="filter-row" data-filter-group="band">
+            <div><span class="form-label">Purchase price</span><div class="filter-row" data-filter-group="band">
               <button class="filter-btn active" data-value="all">All</button><button class="filter-btn" data-value="lt250">&lt; £250k</button><button class="filter-btn" data-value="250-400">£250–400k</button><button class="filter-btn" data-value="gt400">£400k +</button></div></div>
             <div><span class="form-label">Confidence</span><div class="filter-row" data-filter-group="confidence">
               <button class="filter-btn active" data-value="all">All</button><button class="filter-btn" data-value="High">High</button><button class="filter-btn" data-value="Medium">Medium</button><button class="filter-btn" data-value="Low">Low</button></div></div>
@@ -99,7 +100,7 @@
           <div class="flex gap-4 items-end">
             <label class="block"><span class="form-label">Search</span><input id="deal-search" class="form-field" type="search" placeholder="Area, postcode, type…" style="min-width:200px"></label>
             <label class="block"><span class="form-label">Sort</span><select id="deal-sort" class="form-field">
-              <option value="uplift">Base uplift % (high → low)</option><option value="guide">Guide price (low → high)</option><option value="value">End value (high → low)</option><option value="id">Deal ID</option></select></label>
+              <option value="id" selected>KEM number (low → high)</option><option value="uplift">Base uplift % (high → low)</option><option value="guide">Purchase price (low → high)</option><option value="value">End value (high → low)</option></select></label>
           </div>
         </div>
         <p class="mt-5 text-sm" style="color:var(--muted)">Showing <b id="deal-count" class="text-ink">25 of 25</b> opportunities. Addresses, legal packs and full evidence are released under NDA to registered clients.</p>
@@ -124,7 +125,7 @@
           <span class="section-label">Side by side</span>
           <span class="accent-line"></span>
           <h2 class="font-serif text-3xl sm:text-4xl text-ink">Comparison table</h2>
-          <p class="mt-4 max-w-3xl" style="color:var(--muted)">Base case for every opportunity on the same footing: buy at the guide mid-point, sell at the base figure. Click a column to sort. "Net after known costs" excludes anything still TBD — the count tells you how many items still need a quote.</p>
+          <p class="mt-4 max-w-3xl" style="color:var(--muted)">Base case for every opportunity on the same footing: buy at the mid-point of the purchase price, sell at the base figure. Click a column to sort. "Net after known costs" excludes anything still TBD — the count tells you how many items still need a quote.</p>
         </div>
         <div class="compare-wrap mt-10 reveal reveal-delay-1"><table id="compare-table" class="compare-table"></table></div>
       </div>
@@ -207,6 +208,6 @@
   <script src="js/site.js" defer></script>
   <script src="js/deal-room.js?v=20261125b" defer></script>
   <script src="js/investor-access.js?v=20261125b" defer></script>
-  <script src="js/pipeline-ui.js?v=20261125b" defer></script>
+  <script src="js/pipeline-ui.js?v=20261125c" defer></script>
 </body>
 </html>

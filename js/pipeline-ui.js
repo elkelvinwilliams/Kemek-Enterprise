@@ -48,7 +48,7 @@
         <h3 class="font-serif text-2xl text-ink leading-tight">${esc(d.headline)}</h3>
         <p class="deal-card__area">${esc(d.area)}${d.outcode ? ' · ' + esc(d.outcode) : ''} — ${esc(d.type)}${d.config ? ' · ' + esc(d.config) : ''}</p>
         <dl class="deal-kv">
-          <div><dt>Guide</dt><dd>${d.guide[1] ? esc(d.guide_label || range(d.guide[0], d.guide[1])) : '<span class="na">' + esc(d.guide_label || 'Not published') + '</span>'}</dd></div>
+          <div><dt>Purchase price</dt><dd>${d.guide[1] ? esc(d.guide_label || range(d.guide[0], d.guide[1])) : '<span class="na">' + esc(d.guide_label || 'Not published') + '</span>'}</dd></div>
           <div><dt>${cash ? 'Income value' : 'Indicative end value'}</dt><dd>${na ? '<span class="na">Not assessed</span>' : range(d.value[0], d.value[2]) + `<small>base ${gbpK(d.value[1])}</small>`}</dd></div>
           <div><dt>Base uplift</dt><dd class="${!na && b.gross_uplift < 0 ? 'neg' : ''}">${na ? '<span class="na">—</span>' : gbpK(b.gross_uplift) + `<small>${pct(b.gross_uplift_pct)} of price</small>`}</dd></div>
           <div><dt>Confidence</dt><dd><span class="conf ${confClass(d.confidence)}">${esc(d.confidence)}</span></dd></div>
@@ -105,7 +105,7 @@
       ${commercial ? `<tr><th>Gross yield at purchase</th>${E.CASES.map(c => `<td class="num">${pct(s[c].gross_yield_at_purchase, 1)}</td>`).join('')}</tr>
       <tr><th>Reversionary yield (ERV ÷ price)</th>${E.CASES.map(c => `<td class="num">${pct(s[c].reversionary_yield, 1)}</td>`).join('')}</tr>` : ''}
       </tbody></table>
-      <p class="calc-defs"><b>Conservative</b> buys at the top of the guide and sells at the low end of the evidenced range · <b>Base</b> buys at the guide mid-point and sells at the base figure · <b>Upside</b> buys at the bottom of the guide and sells at the high end. Development / planning upside is never included.</p>`;
+      <p class="calc-defs"><b>Conservative</b> buys at the top of the purchase price range and sells at the low end of the evidenced range · <b>Base</b> buys at its mid-point and sells at the base figure · <b>Upside</b> buys at the bottom of the purchase price range and sells at the high end. The purchase price could be up to £20,000 more than shown: raise “Price above the purchase price shown” to test it. Development / planning upside is never included.</p>`;
   };
   const calcMarkup = (d) => `
     <div class="calc" data-calc-for="${esc(d.id)}">
@@ -161,7 +161,7 @@
   overlay?.addEventListener('click', closeAll);
   document.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', closeAll));
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAll(); });
-  const openCalc = d => { if (!modal) return; open(modal, d.headline, calcMarkup(d), `${d.id} · Conservative / Base / Upside — illustrative, built on the public guide and indicative range`); wireCalc(modal.querySelector('[data-body]'), d); };
+  const openCalc = d => { if (!modal) return; open(modal, d.headline, calcMarkup(d), `${d.id} · Conservative / Base / Upside — illustrative, built on the purchase price and indicative range`); wireCalc(modal.querySelector('[data-body]'), d); };
   const openEvidence = d => { if (!drawer) return; open(drawer, 'Evidence & sources', evidenceMarkup(d), `${d.id} · ${d.headline}`); };
   document.addEventListener('click', e => {
     const c = e.target.closest('[data-calc]'); if (c) { const d = D.deals.find(x => x.id === c.dataset.calc); if (d) openCalc(d); }
@@ -171,7 +171,7 @@
   /* ─── Pipeline page: filters + grid + comparison table ────────────────── */
   const grid = document.getElementById('deal-grid');
   if (grid) {
-    const state = { nation: 'all', category: 'all', confidence: 'all', band: 'all', sort: 'uplift', q: '', only: null };   // only: a private selection (Set of deal ids) opened with an investor's code
+    const state = { nation: 'all', category: 'all', confidence: 'all', band: 'all', sort: 'id', q: '', only: null };   // default order: KEM-001 first   // only: a private selection (Set of deal ids) opened with an investor's code
     const bandOf = d => d.guide[1] < 250000 ? 'lt250' : d.guide[1] <= 400000 ? '250-400' : 'gt400';
     const sorters = {
       uplift: (a, b) => base(b).gross_uplift_pct - base(a).gross_uplift_pct,
@@ -186,7 +186,7 @@
       (state.band === 'all' || bandOf(d) === state.band) &&
       (!state.q || `${d.id} ${d.headline} ${d.area} ${d.type} ${d.outcode}`.toLowerCase().includes(state.q)) &&
       (!state.only || state.only.has(d.id))
-    ).sort((a, b) => ((b.pinned ? 1 : 0) - (a.pinned ? 1 : 0)) || sorters[state.sort](a, b));   // pinned deal always first
+    ).sort((a, b) => (state.sort === 'id' ? 0 : (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0)) || sorters[state.sort](a, b));   // KEM order is strict; other sorts put the pinned deal first
 
     const render = () => {
       const list = visible();
@@ -230,10 +230,10 @@
 
     /* Comparison table (sortable by column) */
     const tbl = document.getElementById('compare-table');
-    let tSort = { key: 'uplift_pct', dir: -1 };
+    let tSort = { key: 'id', dir: 1 };   // KEM-001 first, like the cards
     const cols = [
       ['id', 'Deal', d => d.id], ['headline', 'Opportunity', d => `${esc(d.headline)}<br><small>${esc(d.area)}</small>`],
-      ['guide', 'Guide', d => d.guide[1] ? esc(d.guide_label || range(d.guide[0], d.guide[1])) : `<span class="na">${esc(d.guide_label || 'Not published')}</span>`, d => d.guide[0]],
+      ['guide', 'Purchase price', d => d.guide[1] ? esc(d.guide_label || range(d.guide[0], d.guide[1])) : `<span class="na">${esc(d.guide_label || 'Not published')}</span>`, d => d.guide[0]],
       ['value', 'Indicative end value', d => d.value[1] ? `${range(d.value[0], d.value[2])}<br><small>base ${gbpK(d.value[1])}</small>` : '<span class="na">Not assessed</span>', d => d.value[1]],
       ['uplift', 'Base uplift', d => d.value[1] ? gbpK(base(d).gross_uplift) : '—', d => d.value[1] ? base(d).gross_uplift : -1e12],
       ['uplift_pct', 'Uplift %', d => d.value[1] ? pct(base(d).gross_uplift_pct) : '—', d => d.value[1] ? base(d).gross_uplift_pct : -1e12],
@@ -266,7 +266,7 @@
         <span class="mini-deal__id">${esc(d.id)} · ${esc(d.nation)}</span>
         <b class="font-serif">${esc(d.headline)}</b>
         <span class="mini-deal__meta">${esc(d.type)}${d.config ? ' · ' + esc(d.config) : ''}</span>
-        <dl><div><dt>Guide</dt><dd>${d.guide[1] ? esc(d.guide_label || range(d.guide[0], d.guide[1])) : '<span class="na">' + esc(d.guide_label || 'Not published') + '</span>'}</dd></div>
+        <dl><div><dt>Purchase price</dt><dd>${d.guide[1] ? esc(d.guide_label || range(d.guide[0], d.guide[1])) : '<span class="na">' + esc(d.guide_label || 'Not published') + '</span>'}</dd></div>
             <div><dt>Indicative value</dt><dd>${range(d.value[0], d.value[2])}</dd></div>
             <div><dt>Base uplift</dt><dd class="${b.gross_uplift < 0 ? 'neg' : ''}">${gbpK(b.gross_uplift)} <small>(${pct(b.gross_uplift_pct)})</small></dd></div></dl>
         <span class="mini-deal__foot"><span class="conf ${confClass(d.confidence)}">${esc(d.confidence)}</span> <small>${/valuation by|RICS/i.test(d.value_source || '') ? 'valuation on file' : 'not a valuation'} · checked ${fmtDate(d.date_checked)}</small></span>
@@ -319,9 +319,11 @@
       <span class="section-label fade-up fade-up-1" style="color:var(--gold)">${esc(d.id)} · ${esc(d.category)} · ${esc(d.nation)} · <span class="deal-badge ${stageClass(d.stage)}">${esc(d.stage)}</span></span>
       <h1 class="font-serif text-white text-4xl sm:text-5xl lg:text-6xl font-semibold fade-up fade-up-2">${esc(d.headline)}</h1>
       <p class="text-white/55 mt-4 max-w-2xl mx-auto fade-up fade-up-3">${esc(d.area)}${d.outcode ? ' · ' + esc(d.outcode) : ''} — ${esc(d.type)}${d.config ? ' · ' + esc(d.config) : ''}</p>`;
+    const ask = `Hello Kemek, I'm interested in ${d.id}`;
     detail.innerHTML = `
+      <div class="deal-notice" style="border-left:3px solid var(--gold);background:#FBF3DF;color:#1B2430;padding:.85rem 1.1rem;margin-bottom:1.4rem;font-size:.95rem"><b>Purchase price:</b> the price shown could be up to £20,000 more. <b>Interested?</b> Tell us the code <b>${esc(d.id)}</b>: <a href="https://wa.me/447476656712?text=${encodeURIComponent(ask)}" target="_blank" rel="noopener">WhatsApp</a> · <a href="mailto:contact@kemekenterprise.com?subject=${encodeURIComponent(d.id)}">email</a> · <a href="tel:+447476656712">call +44 7476 656712</a></div>
       <div class="deal-stats">
-        <div><span>Guide</span><b>${esc(d.guide_label || range(d.guide[0], d.guide[1]))}</b></div>
+        <div><span>Purchase price</span><b>${esc(d.guide_label || range(d.guide[0], d.guide[1]))}</b></div>
         <div><span>${commercial ? 'Income value (rent ÷ yield)' : 'Indicative end value'}</span><b>${d.value[1] ? range(d.value[0], d.value[2]) : '<span class="na">Not assessed</span>'}</b><small>${d.value[1] ? `base ${gbpK(d.value[1])} · ${d.value_source ? esc(d.value_source) : 'not a valuation'}` : 'no end value evidence yet'}</small></div>
         <div><span>Base gross uplift</span><b class="${d.value[1] && b.gross_uplift < 0 ? 'neg' : ''}">${d.value[1] ? gbpK(b.gross_uplift) : '—'}</b><small>${d.value[1] ? pct(b.gross_uplift_pct) + ' of purchase price' : 'pending an end-value assessment'}</small></div>
         <div><span>Confidence</span><b><span class="conf ${confClass(d.confidence)}">${esc(d.confidence)}</span></b><small>checked ${fmtDate(d.date_checked)}${d.auction_date ? ' · key date ' + fmtDate(d.auction_date) : ''}</small></div>
@@ -330,7 +332,7 @@
       <div class="deal-actions"><button class="btn-outline-dark" data-evidence="${esc(d.id)}">Evidence &amp; sources</button><a class="btn-primary" href="contact.html#book">Register interest</a>${d.deal_room ? `<button class="btn-outline-dark" id="btn-investor">Investor access · password</button>` : ''}<a class="deal-link" href="pipeline.html">← All opportunities</a></div>${photoGallery(d)}
       <section class="mt-10" id="investor-room" hidden><span class="section-label" style="color:var(--gold)">Investor access · private</span><span class="accent-line"></span>
         <div id="investor-gate" style="max-width:520px;border:1px solid var(--border);padding:1.4rem 1.6rem;background:#fff">
-          <p class="text-sm" style="color:var(--muted)">This deal's investor room holds the photographs, Kemek's bid figures and the full numbers. Enter the password Kemek gave you; nothing is stored and nothing leaves your browser.</p>
+          <p class="text-sm" style="color:var(--muted)">This deal's investor room holds the photographs, Kemek's purchase figures and the full numbers. Enter the password Kemek gave you; nothing is stored and nothing leaves your browser.</p>
           <form id="investor-form" class="mt-3" style="display:flex;gap:.6rem;flex-wrap:wrap"><input id="investor-pass" type="password" placeholder="Password" autocomplete="off" style="flex:1;min-width:200px;padding:.7rem .9rem;border:1.5px solid var(--border);font-family:Jost"><button class="btn-primary" type="submit">Open</button></form>
           <p id="investor-err" class="text-sm mt-2" style="color:#8E2E22;min-height:1.2em"></p></div>
         <div id="investor-content"></div></section>
