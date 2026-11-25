@@ -305,6 +305,1226 @@ window.KEMEK_PIPELINE = {
   {
    "date": "2026-11-25",
    "deal": "All",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-034",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-035",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-037",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-043",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-051",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-053",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-054",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-057",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-058",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-059",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-060",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-061",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-062",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-063",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-065",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-066",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-068",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-069",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-075",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-076",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-077",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-078",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-080",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-081",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-082",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-083",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-084",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-085",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-086",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-088",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-089",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-090",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-091",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-166",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-167",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-169",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-170",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-171",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-172",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-173",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-174",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-175",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-176",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-178",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-179",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-181",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-182",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-184",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-185",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-186",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-187",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-188",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-190",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-191",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-192",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-193",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-194",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-195",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-196",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-197",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-198",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-199",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-200",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-201",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-202",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-203",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-206",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-208",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-257",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-269",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-274",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-287",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-290",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-304",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-333",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-339",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-340",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-212",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-213",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-216",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-217",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-218",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-219",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-225",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-227",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-228",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-229",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-232",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-235",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-236",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-237",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-240",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-246",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-247",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-248",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-249",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-263",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-266",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-267",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-268",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-270",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-272",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-273",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-286",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-288",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-289",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-291",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-292",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-305",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-306",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-307",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-308",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-309",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-310",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-320",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-321",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-322",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-323",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-324",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-325",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-326",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-327",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-328",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-329",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-330",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-331",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-332",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-341",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-342",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-343",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-344",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-345",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-346",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-347",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-348",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-349",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-350",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-351",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-352",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-353",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-354",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-355",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-356",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-357",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-358",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-359",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-360",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-361",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-362",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-363",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-364",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-365",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-366",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-367",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-376",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-377",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-378",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-379",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-380",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-392",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-393",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-394",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-397",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-398",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-399",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-400",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-401",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-403",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-410",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-411",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-412",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-422",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-424",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-429",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-430",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-431",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-432",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-433",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-434",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-435",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-436",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-437",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-438",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-439",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-440",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-441",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-459",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-460",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-461",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-462",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-463",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-464",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-465",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-466",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-467",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-468",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-469",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-470",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-471",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-472",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-473",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-474",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-475",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-476",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-477",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-478",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-479",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-480",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-481",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-482",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-483",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-484",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-485",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-486",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-487",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-488",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-489",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-490",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-491",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-492",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-493",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-494",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-495",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-496",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-497",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-498",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-499",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-500",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-501",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-502",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-503",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-504",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-505",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-506",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-507",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-508",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-509",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-510",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-511",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-512",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-513",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-514",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "KEM-515",
+   "pr": "#111"
+  },
+  {
+   "date": "2026-11-25",
+   "deal": "All",
    "pr": "#110"
   },
   {
@@ -4100,7 +5320,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-034",
    "deal_room": "deal-room/tharp.json",
-   "value_source": "Director's view, 4 Nov 2026: £370k / £535k / £700k from Rightmove's estimate (£535,000) and range (£370k–£700k) for similar houses in CB7 · evidence beside it: marketed at a £410,000 guide and then offers over £375,000 without selling; the building's last three-bed sale £380,000 (Jul 2015) and last recorded sale in the postcode £650,000 (Feb 2017); three-bed houses nearby asking £221–£246 a sq ft; Kemek's reading of the local evidence £375k–£445k",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Director's view, 4 Nov 2026: £370k / £535k / £700k from Rightmove's estimate (£535,000) and range (£370k–£700k) for similar houses in CB7 · evidence beside it: marketed at a £410,000 guide and then offers over £375,000 without selling; the building's last three-bed sale £380,000 (Jul 2015) and last recorded sale in the postcode £650,000 (Feb 2017); three-bed houses nearby asking £221–£246 a sq ft; Kemek's reading of the local evidence £375k–£445k",
    "headline": "Three-bed house, 1,801 sq ft, in a Grade II* listed former stable block on a parkland estate near Newmarket — guide £250,000",
    "area": "Chippenham, near Newmarket, Cambridgeshire",
    "outcode": "CB7",
@@ -4120,9 +5340,9 @@ window.KEMEK_PIPELINE = {
     700000
    ],
    "value_label": "£370k–£700k",
-   "value_kind": "Resale value · director's view",
+   "value_kind": "Resale value · director's view · confidence set by the director",
    "tax": "SDLT_RES_HIGHER",
-   "confidence": "Low",
+   "confidence": "Medium",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
    "published": true,
@@ -4155,7 +5375,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-035",
    "deal_room": "deal-room/mersea.json",
-   "value_source": "Kemek's analytical range, 4 Nov 2026: £255k / £275k / £300k after a light refresh · evidence beside it: the house sold for £315,000 in February 2022; a three-bed period terrace on the same road is guided at £270,000–£280,000; terraced houses nearby (CO2) sold for £207,500–£290,000 in 2026, sizes unknown; the low case allows for a loft room without building regulations sign-off",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 4 Nov 2026: £255k / £275k / £300k after a light refresh · evidence beside it: the house sold for £315,000 in February 2022; a three-bed period terrace on the same road is guided at £270,000–£280,000; terraced houses nearby (CO2) sold for £207,500–£290,000 in 2026, sizes unknown; the low case allows for a loft room without building regulations sign-off",
    "headline": "Victorian bay-fronted terrace on three floors, a short walk from Colchester city centre, sold empty by a lender — guide £180,000",
    "area": "Colchester, Essex",
    "outcode": "CO2",
@@ -4175,9 +5395,9 @@ window.KEMEK_PIPELINE = {
     300000
    ],
    "value_label": "£255k–£300k",
-   "value_kind": "Resale value · analytical",
+   "value_kind": "Resale value · analytical · confidence set by the director",
    "tax": "SDLT_RES_HIGHER",
-   "confidence": "Low–Medium",
+   "confidence": "Medium",
    "stage": "Bid / Offer",
    "date_checked": "2026-11-04",
    "auction_date": "2026-11-24",
@@ -4209,7 +5429,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-037",
-   "value_source": "Kemek's analytical range, 23 Nov 2026, after refurbishment as a family house: £280k / £320k / £360k · evidence: PO5 terraced sales averaged £371,978 over the last year (all sizes); nearby houses sold for £260,000–£262,420 in May–June 2026, sizes unknown; the same house was offered at a £250,000+ guide earlier in 2026 and is back on the market; use as an HMO would need planning permission in Portsmouth (to confirm)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 23 Nov 2026, after refurbishment as a family house: £280k / £320k / £360k · evidence: PO5 terraced sales averaged £371,978 over the last year (all sizes); nearby houses sold for £260,000–£262,420 in May–June 2026, sizes unknown; the same house was offered at a £250,000+ guide earlier in 2026 and is back on the market; use as an HMO would need planning permission in Portsmouth (to confirm)",
    "headline": "Vacant five-bed mid-terrace house in Southsea — closing 1 Dec, guide £210,000+",
    "area": "Southsea, Portsmouth, Hampshire",
    "outcode": "PO5",
@@ -4229,9 +5449,9 @@ window.KEMEK_PIPELINE = {
     360000
    ],
    "value_label": "£280k–£360k",
-   "value_kind": "Resale value · analytical",
+   "value_kind": "Resale value · analytical · confidence set by the director",
    "tax": "SDLT_RES_HIGHER",
-   "confidence": "Low",
+   "confidence": "Medium",
    "auction_date": "2026-12-01",
    "stage": "Screening",
    "date_checked": "2026-11-23",
@@ -4371,7 +5591,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-043",
-   "value_source": "Kemek's analytical range, 23 Nov 2026: £180k / £200k / £220k · evidence: a two-bed semi-detached bungalow in CO15 sold for £190,500 in Dec 2024; another two-bed semi-detached bungalow in CO15 went under offer at a £170,000 guide",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 23 Nov 2026: £180k / £200k / £220k · evidence: a two-bed semi-detached bungalow in CO15 sold for £190,500 in Dec 2024; another two-bed semi-detached bungalow in CO15 went under offer at a £170,000 guide",
    "headline": "Vacant two-bed semi-detached bungalow in Clacton-on-Sea — closing 9 Dec, guide £140,000",
    "area": "Clacton-on-Sea, Essex",
    "outcode": "CO15",
@@ -4391,8 +5611,8 @@ window.KEMEK_PIPELINE = {
     220000
    ],
    "value_label": "£180k–£220k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -4533,7 +5753,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-051",
-   "value_source": "Kemek's analytical range, 23 Nov 2026: £420k / £470k / £520k · evidence: detached houses on the same road sold for £519,000 (Jul 2025), £527,500 (Mar 2025) and £625,000 (Jul 2025), but they may be larger; bedrooms not stated for this house · a £330,000 guide is well below them, so check size, condition and title first",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 23 Nov 2026: £420k / £470k / £520k · evidence: detached houses on the same road sold for £519,000 (Jul 2025), £527,500 (Mar 2025) and £625,000 (Jul 2025), but they may be larger; bedrooms not stated for this house · a £330,000 guide is well below them, so check size, condition and title first",
    "headline": "Three-bed detached house in Broughton, Milton Keynes — closing 1 Dec, guide £330,000",
    "area": "Broughton, Milton Keynes",
    "outcode": "MK10",
@@ -4553,8 +5773,8 @@ window.KEMEK_PIPELINE = {
     520000
    ],
    "value_label": "£420k–£520k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-01",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -4642,7 +5862,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-053",
-   "value_source": "Director's view, 23 Nov 2026: £355k conservative / £365k base / £375k high (base is the midpoint) · portal estimates beside it: Zoopla £342,000 (range £308k–£376k; medium confidence) and Rightmove £355,000 (range £300k–£410k; 21 Nov 2026), both automated and assuming vacant possession · evidence beside it: three-bed terraced houses in the same postcode sold for £305,000 (Apr 2026) and £365,000 (Jan 2025); a two-bed in the same postcode sold for £329,000 (Aug 2018); Kemek's reading of the local evidence £280k–£320k · about 65 sq m · let at £1,450 a month (£17,400 a year), so vacant possession is not immediate and a buyer taking on the tenancy may pay less · Kemek's stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £318,000 (lower quartile of 6 two-bed terraced sales), realistic £331,000 (median of the 4 closest two-bed terraced sales, within ¼ mile), optimistic £375,000 (upper quartile) · local averages: all homes £414,644 (112 sales), terraced £406,232 (41), two-bed £331,517 (30) · result HOLDS at the stress test's price of £200,000: the price is 37.1% below the conservative value and 39.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Director's view, 23 Nov 2026: £355k conservative / £365k base / £375k high (base is the midpoint) · portal estimates beside it: Zoopla £342,000 (range £308k–£376k; medium confidence) and Rightmove £355,000 (range £300k–£410k; 21 Nov 2026), both automated and assuming vacant possession · evidence beside it: three-bed terraced houses in the same postcode sold for £305,000 (Apr 2026) and £365,000 (Jan 2025); a two-bed in the same postcode sold for £329,000 (Aug 2018); Kemek's reading of the local evidence £280k–£320k · about 65 sq m · let at £1,450 a month (£17,400 a year), so vacant possession is not immediate and a buyer taking on the tenancy may pay less · Kemek's stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £318,000 (lower quartile of 6 two-bed terraced sales), realistic £331,000 (median of the 4 closest two-bed terraced sales, within ¼ mile), optimistic £375,000 (upper quartile) · local averages: all homes £414,644 (112 sales), terraced £406,232 (41), two-bed £331,517 (30) · result HOLDS at the stress test's price of £200,000: the price is 37.1% below the conservative value and 39.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
    "headline": "Freehold two-bed house in Rainham, let at £1,450 a month — guide £200,000+",
    "area": "Rainham, London",
    "outcode": "RM13",
@@ -4662,8 +5882,8 @@ window.KEMEK_PIPELINE = {
     375000
    ],
    "value_label": "£355k–£375k",
-   "value_kind": "Resale value · director's view",
-   "confidence": "Low",
+   "value_kind": "Resale value · director's view · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-17",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -4696,7 +5916,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-054",
-   "value_source": "Kemek's analytical range, 23 Nov 2026: £350k / £385k / £420k · evidence: flats in the same postcode sold for £456,000 (Nov 2025) and £475,000 (May 2026), bedroom counts not stated · lease length not yet seen; unsold at the 29 Oct 2026 auction and still listed as available on 25 Nov",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 23 Nov 2026: £350k / £385k / £420k · evidence: flats in the same postcode sold for £456,000 (Nov 2025) and £475,000 (May 2026), bedroom counts not stated · lease length not yet seen; unsold at the 29 Oct 2026 auction and still listed as available on 25 Nov",
    "headline": "Vacant one-bed second-floor flat in Kilburn — unsold on 29 Oct, guide £275,000+",
    "area": "Kilburn, London",
    "outcode": "NW6",
@@ -4716,8 +5936,8 @@ window.KEMEK_PIPELINE = {
     420000
    ],
    "value_label": "£350k–£420k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": null,
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -4804,7 +6024,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-057",
-   "value_source": "Kemek's analytical range, 23 Nov 2026: £400k / £440k / £480k · evidence: a three-bed terraced house in Dartington sold for £525,000 (Mar 2025) and a three-bed detached barn conversion for £685,000 (Sep 2025); Dartington prices about 9% lower than a year earlier · condition not yet seen",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 23 Nov 2026: £400k / £440k / £480k · evidence: a three-bed terraced house in Dartington sold for £525,000 (Mar 2025) and a three-bed detached barn conversion for £685,000 (Sep 2025); Dartington prices about 9% lower than a year earlier · condition not yet seen",
    "headline": "Three-bed house with garage near Dartington, Totnes — closing 10 Dec, guide £350,000–£360,000",
    "area": "Dartington, Totnes, Devon",
    "outcode": "TQ9",
@@ -4824,8 +6044,8 @@ window.KEMEK_PIPELINE = {
     480000
    ],
    "value_label": "£400k–£480k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-10",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -4858,7 +6078,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-058",
-   "value_source": "Kemek's analytical range, 23 Nov 2026: £520k / £560k / £600k · evidence: a six-bed terraced house on the same road sold for £790,000 (Sep 2025); a flat on the same road sold for £290,000 (May 2024) · two self-contained two-bed flats, vacant; check the titles and leases if they are to be sold separately · sold for a housing association; the listing says it will not be sold before the auction",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 23 Nov 2026: £520k / £560k / £600k · evidence: a six-bed terraced house on the same road sold for £790,000 (Sep 2025); a flat on the same road sold for £290,000 (May 2024) · two self-contained two-bed flats, vacant; check the titles and leases if they are to be sold separately · sold for a housing association; the listing says it will not be sold before the auction",
    "headline": "Freehold house arranged as two vacant two-bed flats in Ilford — closing 10 Dec, guide £425,000",
    "area": "Ilford, London",
    "outcode": "IG1",
@@ -4878,8 +6098,8 @@ window.KEMEK_PIPELINE = {
     600000
    ],
    "value_label": "£520k–£600k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-10",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -4912,7 +6132,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-059",
-   "value_source": "Kemek's analytical range, 23 Nov 2026: £850k / £950k / £1.05m · evidence: this house was marketed at £1,295,000 and then £1,050,000 (asking prices) without completing · Grade II listed; refurbishment needs listed building consent",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 23 Nov 2026: £850k / £950k / £1.05m · evidence: this house was marketed at £1,295,000 and then £1,050,000 (asking prices) without completing · Grade II listed; refurbishment needs listed building consent",
    "headline": "Grade II listed six-bed former rectory with mature gardens in Brighstone, Isle of Wight — closing 10 Dec, guide £775,000",
    "area": "Brighstone, Isle of Wight",
    "outcode": "PO30",
@@ -4932,8 +6152,8 @@ window.KEMEK_PIPELINE = {
     1050000
    ],
    "value_label": "£850k–£1.05m",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-10",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -4966,7 +6186,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-060",
-   "value_source": "Kemek's analytical range, 23 Nov 2026: £540k / £590k / £640k · evidence: this cottage sold for £480,800 in May 2013; a ground-floor two-bed on the same road is under offer at £550,000 asking; a two-bed maisonette on the road is asking £800,000 · tenure not yet confirmed",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 23 Nov 2026: £540k / £590k / £640k · evidence: this cottage sold for £480,800 in May 2013; a ground-floor two-bed on the same road is under offer at £550,000 asking; a two-bed maisonette on the road is asking £800,000 · tenure not yet confirmed",
    "headline": "Vacant two-bed cottage with private garden in Acton's Poets' Corner — closing 10 Dec, guide £550,000",
    "area": "Acton, London",
    "outcode": "W3",
@@ -4986,8 +6206,8 @@ window.KEMEK_PIPELINE = {
     640000
    ],
    "value_label": "£540k–£640k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-10",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5020,7 +6240,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-061",
-   "value_source": "Kemek's analytical range, 23 Nov 2026: £520k / £575k / £630k · evidence: this house is recorded as selling for £635,000 in Mar 2022; Appleshaw sales averaged £642,167 over the last year · the guide is well below its last sale, so check the condition and the thatched roof first",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 23 Nov 2026: £520k / £575k / £630k · evidence: this house is recorded as selling for £635,000 in Mar 2022; Appleshaw sales averaged £642,167 over the last year · the guide is well below its last sale, so check the condition and the thatched roof first",
    "headline": "Freehold three-bed house with a large garden in Appleshaw, Andover — closing 10 Dec, guide £390,000–£410,000",
    "area": "Appleshaw, Andover, Hampshire",
    "outcode": "SP11",
@@ -5040,8 +6260,8 @@ window.KEMEK_PIPELINE = {
     630000
    ],
    "value_label": "£520k–£630k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-10",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5074,7 +6294,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-062",
-   "value_source": "Kemek's analytical range, 23 Nov 2026: £480k / £530k / £580k · evidence: in the same postcode a terraced cottage sold for £375,000 (Jan 2025) and detached houses for £522,500 (Mar 2022) and £850,000 (Oct 2022) · development potential is subject to planning",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 23 Nov 2026: £480k / £530k / £580k · evidence: in the same postcode a terraced cottage sold for £375,000 (Jan 2025) and detached houses for £522,500 (Mar 2022) and £850,000 (Oct 2022) · development potential is subject to planning",
    "headline": "Freehold detached house on just over half an acre near Much Wenlock — closing 10 Dec, guide £420,000",
    "area": "Easthope, Much Wenlock, Shropshire",
    "outcode": "TF13",
@@ -5094,8 +6314,8 @@ window.KEMEK_PIPELINE = {
     580000
    ],
    "value_label": "£480k–£580k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-10",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5128,7 +6348,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-063",
-   "value_source": "Director's view, 23 Nov 2026: end value £361k for the building after a light refurbishment of about £8,000 · three bedrooms in all, arranged as a one-bed ground-floor flat and a two-bed flat on the floors above, about 1,955 sq ft; freehold, vacant · evidence beside it: semi-detached houses in the same postcode sold for £255,000 (May 2019) and £356,250 (Aug 2017); no recent sales on the road; sales on the road average about £2,668 per sq m; Kemek's reading as two flats £240k–£290k",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Director's view, 23 Nov 2026: end value £361k for the building after a light refurbishment of about £8,000 · three bedrooms in all, arranged as a one-bed ground-floor flat and a two-bed flat on the floors above, about 1,955 sq ft; freehold, vacant · evidence beside it: semi-detached houses in the same postcode sold for £255,000 (May 2019) and £356,250 (Aug 2017); no recent sales on the road; sales on the road average about £2,668 per sq m; Kemek's reading as two flats £240k–£290k",
    "headline": "Semi-detached building arranged as two vacant flats, with parking and garden, in Erdington, Birmingham — closing 10 Dec, guide £175,000–£200,000",
    "area": "Erdington, Birmingham",
    "outcode": "B24",
@@ -5148,8 +6368,8 @@ window.KEMEK_PIPELINE = {
     361000
    ],
    "value_label": "£361k",
-   "value_kind": "End value after light refurbishment · director's view",
-   "confidence": "Low",
+   "value_kind": "End value after light refurbishment · director's view · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-10",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5189,7 +6409,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-065",
    "deal_room": "deal-room/kem-065.json",
-   "value_source": "Kemek's analytical range, 23 Nov 2026, with vacant possession: £50k / £56k / £62k · evidence: terraced houses in the same postcode sold for £60,000 (Jul 2024, a larger house) and £70,000 (Sep 2022); sales on the street averaged about £60,000 over the last year, and recent sales average about £895 per sq m (this house is about 57 sq m) · a two-bed terrace on the same street was advertised to let at £625 a month (Nov 2025) · the second bedroom is a box room; occupancy to confirm · Kemek's second stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (≤ ¼ mile), median £65,250 · conservative £73,375 (lower quartile of 68 two-bed terraced sales within 1 mile), realistic £65,250 (median of the 8 closest, within ¼ mile), optimistic £110,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £147,595 (260 sales), terraced £109,917 (123), two-bed £107,741 (106) · result HOLDS at the guide of £39,500: the price is 46.2% below the conservative value and 39.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 23 Nov 2026, with vacant possession: £50k / £56k / £62k · evidence: terraced houses in the same postcode sold for £60,000 (Jul 2024, a larger house) and £70,000 (Sep 2022); sales on the street averaged about £60,000 over the last year, and recent sales average about £895 per sq m (this house is about 57 sq m) · a two-bed terrace on the same street was advertised to let at £625 a month (Nov 2025) · the second bedroom is a box room; occupancy to confirm · Kemek's second stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (≤ ¼ mile), median £65,250 · conservative £73,375 (lower quartile of 68 two-bed terraced sales within 1 mile), realistic £65,250 (median of the 8 closest, within ¼ mile), optimistic £110,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £147,595 (260 sales), terraced £109,917 (123), two-bed £107,741 (106) · result HOLDS at the guide of £39,500: the price is 46.2% below the conservative value and 39.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £50,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed mid-terrace house in Darlington — closing 15 Dec, guide £39,500",
    "area": "Darlington, County Durham",
    "outcode": "DL3",
@@ -5204,13 +6424,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£39,500 guide · closing 15 Dec 2026",
    "value": [
-    50000,
+    41000,
     56000,
     62000
    ],
-   "value_label": "£50k–£62k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low–Medium",
+   "value_label": "£41k–£62k",
+   "value_kind": "Resale value · analytical · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -5244,7 +6464,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-066",
    "deal_room": "deal-room/kem-066.json",
-   "value_source": "Kemek's analytical range, 23 Nov 2026, with vacant possession: £80k / £92k / £105k · evidence: two-bed terraced houses in the same postcode sold for £75,100 (Oct 2025), £85,000 (May 2023) and £99,000 (May 2023); four-bed terraced houses in the same postcode sold for £135,000 (Dec 2022) and £155,000 (Jun 2025) · about 79 sq m with two receptions; the bathroom is on the ground floor and the third bedroom is small · occupancy to confirm · Kemek's second stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £120,500 · conservative £101,500 (lower quartile of 18 three-bed terraced sales within 1 mile), realistic £120,500 (median of the 3 closest, within ¼ mile), optimistic £165,000 (upper quartile) · local averages within 1 mile: all homes £159,965 (165 sales), terraced £102,759 (59), three-bed £173,001 (69) · result PARTLY HOLDS at the guide of £75,000: 30% or more below the realistic value only (the price is 26.1% below the conservative value and 37.8% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
+   "value_source": "Kemek's analytical range, 23 Nov 2026, with vacant possession: £80k / £92k / £105k · evidence: two-bed terraced houses in the same postcode sold for £75,100 (Oct 2025), £85,000 (May 2023) and £99,000 (May 2023); four-bed terraced houses in the same postcode sold for £135,000 (Dec 2022) and £155,000 (Jun 2025) · about 79 sq m with two receptions; the bathroom is on the ground floor and the third bedroom is small · occupancy to confirm · Kemek's second stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £120,500 · conservative £101,500 (lower quartile of 18 three-bed terraced sales within 1 mile), realistic £120,500 (median of the 3 closest, within ¼ mile), optimistic £165,000 (upper quartile) · local averages within 1 mile: all homes £159,965 (165 sales), terraced £102,759 (59), three-bed £173,001 (69) · result PARTLY HOLDS at the guide of £75,000: 30% or more below the realistic value only (the price is 26.1% below the conservative value and 37.8% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £80,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed mid-terrace house with two receptions and a rear garden in Darlington — closing 15 Dec, guide £75,000",
    "area": "Darlington, County Durham",
    "outcode": "DL3",
@@ -5259,12 +6479,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£75,000 guide · closing 15 Dec 2026",
    "value": [
-    80000,
+    77000,
     92000,
     105000
    ],
-   "value_label": "£80k–£105k",
-   "value_kind": "Resale value · analytical",
+   "value_label": "£77k–£105k",
+   "value_kind": "Resale value · analytical · low figure set by the director",
    "confidence": "Medium",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
@@ -5298,7 +6518,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-068",
-   "value_source": "Kemek's analytical range, 23 Nov 2026, with vacant possession: £140k / £160k / £180k (low as it stands, high after modernisation) · evidence: houses on the same lane sold for £120,000 (May 2021), £135,000 (Jan 2020) and £100,000 (Nov 2018), and a detached house on the lane sold for £275,000 (Dec 2022); no sales on the lane since 2022 · three double bedrooms, open-plan lounge, kitchen/diner, garage with an office room, driveway, front and rear gardens · needs modernisation; occupancy to confirm",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 23 Nov 2026, with vacant possession: £140k / £160k / £180k (low as it stands, high after modernisation) · evidence: houses on the same lane sold for £120,000 (May 2021), £135,000 (Jan 2020) and £100,000 (Nov 2018), and a detached house on the lane sold for £275,000 (Dec 2022); no sales on the lane since 2022 · three double bedrooms, open-plan lounge, kitchen/diner, garage with an office room, driveway, front and rear gardens · needs modernisation; occupancy to confirm",
    "headline": "Three-bed end-of-terrace cottage with garage, driveway and gardens near Biddulph, Staffordshire — closing 12 Jan, guide £120,000–£150,000",
    "area": "Biddulph, Staffordshire",
    "outcode": "ST8",
@@ -5318,8 +6538,8 @@ window.KEMEK_PIPELINE = {
     180000
    ],
    "value_label": "£140k–£180k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2027-01-12",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5352,7 +6572,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-069",
-   "value_source": "Kemek's analytical range, 23 Nov 2026, as a let investment: £280k / £310k / £340k · evidence: listed rents are £34,860 a year for the five rooms plus £715 a month for the studio, up to £43,440 a year in all (to check against the tenancy agreements), about 12–17% of the guide before bills, management and empty periods; houses on the same road sold for £150,000 and £320,000 (both 2021), and sales on the road average about £2,214 per sq m · the HMO licence runs to May 2027 and is not transferable, so a buyer must apply for a new one; the planning status of the HMO use needs checking (Coventry brought in an Article 4 direction for small HMOs in Sep 2023)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 23 Nov 2026, as a let investment: £280k / £310k / £340k · evidence: listed rents are £34,860 a year for the five rooms plus £715 a month for the studio, up to £43,440 a year in all (to check against the tenancy agreements), about 12–17% of the guide before bills, management and empty periods; houses on the same road sold for £150,000 and £320,000 (both 2021), and sales on the road average about £2,214 per sq m · the HMO licence runs to May 2027 and is not transferable, so a buyer must apply for a new one; the planning status of the HMO use needs checking (Coventry brought in an Article 4 direction for small HMOs in Sep 2023)",
    "headline": "Two adjoining terraced houses in Coventry let as five en-suite rooms and a studio — closing 15 Dec, guide £260,000–£280,000",
    "area": "Lower Stoke, Coventry",
    "outcode": "CV2",
@@ -5372,8 +6592,8 @@ window.KEMEK_PIPELINE = {
     340000
    ],
    "value_label": "£280k–£340k",
-   "value_kind": "Resale value · analytical · let investment",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · analytical · let investment · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5465,7 +6685,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-075",
-   "value_source": "Director's view, 23 Nov 2026: £573k from Zoopla's estimate for the flat (another flat in the same building carries the same estimate) · evidence beside it: two-bed flats in the same development sold for £575,000 (Dec 2025) and £450,000 (Feb 2025); a two-bed in the same building is offered at over £525,000, and another sold for £580,000 in Feb 2017; flats across the postcode district averaged about £440,700 over the last year; Kemek's reading of the local evidence £500k–£575k · occupancy, factor's charges and the Home Report to check in the legal pack · a company buyer pays the 8% Additional Dwelling Supplement on top of LBTT",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Director's view, 23 Nov 2026: £573k from Zoopla's estimate for the flat (another flat in the same building carries the same estimate) · evidence beside it: two-bed flats in the same development sold for £575,000 (Dec 2025) and £450,000 (Feb 2025); a two-bed in the same building is offered at over £525,000, and another sold for £580,000 in Feb 2017; flats across the postcode district averaged about £440,700 over the last year; Kemek's reading of the local evidence £500k–£575k · occupancy, factor's charges and the Home Report to check in the legal pack · a company buyer pays the 8% Additional Dwelling Supplement on top of LBTT",
    "headline": "Two-bed flat in a prime development by the Meadows, Edinburgh — closing 26 Nov, guide £475,000",
    "area": "Lauriston, Edinburgh",
    "outcode": "EH3",
@@ -5485,8 +6705,8 @@ window.KEMEK_PIPELINE = {
     573000
    ],
    "value_label": "£573k",
-   "value_kind": "Resale value · director's view",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · director's view · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-11-26",
    "tax": "LBTT_RES_ADS",
    "stage": "Screening",
@@ -5582,7 +6802,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-076",
-   "value_source": "Kemek's analytical range, 23 Nov 2026, with vacant possession: £270k / £320k / £370k (low as it stands, high after modernisation) · evidence: houses on the same street sold for £225,000 (a semi, Sep 2025), £317,500 (Sep 2019) and £283,000 (Jun 2018), and a larger listed house for £460,000 (Dec 2022); sales in the postcode averaged about £390,700 across 16 sales, from flats to large riverside houses; across the town, prices averaged about £332,000–£337,000 over the last year, and semis sold for £300,000 (Jan 2026) and £400,000 (Feb 2026) · reported as vacant; needs full modernisation (dated kitchen and bathroom, textured ceilings, worn floors) · period timber-clad house in a conservation area, close to the river, so the condition of the timber and the flood risk need a survey and searches · the guide is a little over half of this range, so the legal pack must explain why before this range is relied on · director's desktop valuation to follow · Kemek's stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £279,600 (lower quartile of 16 three-bed semi-detached sales), realistic £307,500 (median of the 16 closest three-bed semi-detached sales, ½–1 mile away), optimistic £336,750 (upper quartile) · local averages: all homes £350,431 (104 sales), semi-detached £330,471 (35), three-bed £352,263 (38) · result HOLDS at the stress test's price of £180,000: the price is 35.6% below the conservative value and 41.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 23 Nov 2026, with vacant possession: £270k / £320k / £370k (low as it stands, high after modernisation) · evidence: houses on the same street sold for £225,000 (a semi, Sep 2025), £317,500 (Sep 2019) and £283,000 (Jun 2018), and a larger listed house for £460,000 (Dec 2022); sales in the postcode averaged about £390,700 across 16 sales, from flats to large riverside houses; across the town, prices averaged about £332,000–£337,000 over the last year, and semis sold for £300,000 (Jan 2026) and £400,000 (Feb 2026) · reported as vacant; needs full modernisation (dated kitchen and bathroom, textured ceilings, worn floors) · period timber-clad house in a conservation area, close to the river, so the condition of the timber and the flood risk need a survey and searches · the guide is a little over half of this range, so the legal pack must explain why before this range is relied on · director's desktop valuation to follow · Kemek's stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £279,600 (lower quartile of 16 three-bed semi-detached sales), realistic £307,500 (median of the 16 closest three-bed semi-detached sales, ½–1 mile away), optimistic £336,750 (upper quartile) · local averages: all homes £350,431 (104 sales), semi-detached £330,471 (35), three-bed £352,263 (38) · result HOLDS at the stress test's price of £180,000: the price is 35.6% below the conservative value and 41.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
    "headline": "Three-bed period weatherboarded cottage in Wivenhoe old town, Essex — closing 9 Dec, guide £180,000",
    "area": "Wivenhoe, Essex",
    "outcode": "CO7",
@@ -5602,8 +6822,8 @@ window.KEMEK_PIPELINE = {
     370000
    ],
    "value_label": "£270k–£370k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5636,7 +6856,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-077",
-   "value_source": "Kemek's analytical range, 23 Nov 2026, with vacant possession: £420k / £470k / £520k · evidence: the seller's Home Report valuation is reported at about £575,000 (to confirm from the Home Report); the house has been on the market since at least September 2026, first at offers over £575,000 and then twice at a £475,000 guide, without selling; it last sold for £328,800 (Jan 2023) before a renovation; a smaller semi on the same street sold for £279,000 (Sep 2024); semi-detached houses in the area averaged about £297,000 over the last year · seven bedrooms and four or five bathrooms (listings differ) · used as a guest house before 2023, so confirm its lawful use as a single house; letting it as a shared house would need an HMO licence · a company buyer pays the 8% Additional Dwelling Supplement on top of LBTT",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 23 Nov 2026, with vacant possession: £420k / £470k / £520k · evidence: the seller's Home Report valuation is reported at about £575,000 (to confirm from the Home Report); the house has been on the market since at least September 2026, first at offers over £575,000 and then twice at a £475,000 guide, without selling; it last sold for £328,800 (Jan 2023) before a renovation; a smaller semi on the same street sold for £279,000 (Sep 2024); semi-detached houses in the area averaged about £297,000 over the last year · seven bedrooms and four or five bathrooms (listings differ) · used as a guest house before 2023, so confirm its lawful use as a single house; letting it as a shared house would need an HMO licence · a company buyer pays the 8% Additional Dwelling Supplement on top of LBTT",
    "headline": "Seven-bed renovated granite Victorian semi with parking, Aberdeen — closing 17 Dec, guide £450,000",
    "area": "Aberdeen",
    "outcode": "AB11",
@@ -5656,8 +6876,8 @@ window.KEMEK_PIPELINE = {
     520000
    ],
    "value_label": "£420k–£520k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-17",
    "tax": "LBTT_RES_ADS",
    "stage": "Screening",
@@ -5729,7 +6949,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-078",
-   "value_source": "Kemek's analytical range, 23 Nov 2026, with vacant possession: £170k / £190k / £210k · evidence: this flat sold for £210,000 (Aug 2023), £165,000 (2021) and about £114,600 (2018); flats in the same development sold for £202,500 (Aug 2024), £185,000 (Sep 2023) and £215,000 (Aug 2022), and a two-bed for £170,000; another two-bed in the development was offered at a £145,000 guide against a reported Home Report valuation of £180,000 · two-bed flats nearby are advertised to let at about £1,075–£1,395 a month · the guide is about £61,000 below this flat's 2023 price, so check the Home Report, the factor's charges, the building's external-wall (cladding) paperwork and occupancy in the legal pack · a company buyer pays the 8% Additional Dwelling Supplement on top of LBTT",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 23 Nov 2026, with vacant possession: £170k / £190k / £210k · evidence: this flat sold for £210,000 (Aug 2023), £165,000 (2021) and about £114,600 (2018); flats in the same development sold for £202,500 (Aug 2024), £185,000 (Sep 2023) and £215,000 (Aug 2022), and a two-bed for £170,000; another two-bed in the development was offered at a £145,000 guide against a reported Home Report valuation of £180,000 · two-bed flats nearby are advertised to let at about £1,075–£1,395 a month · the guide is about £61,000 below this flat's 2023 price, so check the Home Report, the factor's charges, the building's external-wall (cladding) paperwork and occupancy in the legal pack · a company buyer pays the 8% Additional Dwelling Supplement on top of LBTT",
    "headline": "Two-bed riverside flat with balcony and river views near Glasgow city centre — closing 26 Nov, guide £149,000",
    "area": "Glasgow (south bank of the Clyde)",
    "outcode": "G5",
@@ -5749,8 +6969,8 @@ window.KEMEK_PIPELINE = {
     210000
    ],
    "value_label": "£170k–£210k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-11-26",
    "tax": "LBTT_RES_ADS",
    "stage": "Screening",
@@ -5790,7 +7010,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-080",
-   "value_source": "Kemek's analytical range, 24 Nov 2026, after the new roof and renovation, with vacant possession: £300k / £335k / £370k · evidence: houses on the same street sold for £308,000 (Jun 2025), £270,000 (Jun 2024) and £265,000 (Dec 2023), and recent sales on the street average about £2,753 per sq m · a five-bedroom end-of-terrace house in a Grade II listed terrace of about 1820; the roof has to be replaced in slate under the listing, and works need listed building consent · floor area, condition and occupancy to confirm in the legal pack · the guide is about 40% below the mid value, before the roof and renovation costs",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 24 Nov 2026, after the new roof and renovation, with vacant possession: £300k / £335k / £370k · evidence: houses on the same street sold for £308,000 (Jun 2025), £270,000 (Jun 2024) and £265,000 (Dec 2023), and recent sales on the street average about £2,753 per sq m · a five-bedroom end-of-terrace house in a Grade II listed terrace of about 1820; the roof has to be replaced in slate under the listing, and works need listed building consent · floor area, condition and occupancy to confirm in the legal pack · the guide is about 40% below the mid value, before the roof and renovation costs",
    "headline": "Five-bed Grade II listed period house needing a new roof in Huntingdon, Cambridgeshire — closing 9 Dec, guide £200,000",
    "area": "Huntingdon, Cambridgeshire",
    "outcode": "PE29",
@@ -5810,8 +7030,8 @@ window.KEMEK_PIPELINE = {
     370000
    ],
    "value_label": "£300k–£370k",
-   "value_kind": "Resale value · analytical · after roof and renovation",
-   "confidence": "Low",
+   "value_kind": "Resale value · analytical · after roof and renovation · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5849,7 +7069,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-081",
-   "value_source": "Kemek's analytical range, 24 Nov 2026, with vacant possession: £215k / £240k / £260k · evidence: terraced houses in the same postcode sold for £218,000 (two-bed, Feb 2025), £238,500 (Apr 2024), £255,000 (May 2023), £260,000 (Dec 2022) and £253,000 (Aug 2022), and a house next door sold for £295,000 (Nov 2024) · bedrooms, condition, tenure and occupancy to confirm in the legal pack · the guide is about 33% below the mid value · Kemek's stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £215,750 (lower quartile of 54 three-bed terraced sales), realistic £281,500 (median of the 10 closest three-bed terraced sales, within ¼ mile), optimistic £295,750 (upper quartile) · local averages: all homes £299,780 (279 sales), terraced £272,001 (129), three-bed £285,853 (115) · result PARTLY HOLDS at the stress test's price of £160,000: 30% or more below the realistic value only (the price is 25.8% below the conservative value and 43.2% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 24 Nov 2026, with vacant possession: £215k / £240k / £260k · evidence: terraced houses in the same postcode sold for £218,000 (two-bed, Feb 2025), £238,500 (Apr 2024), £255,000 (May 2023), £260,000 (Dec 2022) and £253,000 (Aug 2022), and a house next door sold for £295,000 (Nov 2024) · bedrooms, condition, tenure and occupancy to confirm in the legal pack · the guide is about 33% below the mid value · Kemek's stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £215,750 (lower quartile of 54 three-bed terraced sales), realistic £281,500 (median of the 10 closest three-bed terraced sales, within ¼ mile), optimistic £295,750 (upper quartile) · local averages: all homes £299,780 (279 sales), terraced £272,001 (129), three-bed £285,853 (115) · result PARTLY HOLDS at the stress test's price of £160,000: 30% or more below the realistic value only (the price is 25.8% below the conservative value and 43.2% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
    "headline": "Terraced house in Kings Norton, Birmingham — closing 1 Dec, guide £160,000",
    "area": "Kings Norton, Birmingham",
    "outcode": "B30",
@@ -5869,8 +7089,8 @@ window.KEMEK_PIPELINE = {
     260000
    ],
    "value_label": "£215k–£260k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-01",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5903,7 +7123,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-082",
-   "value_source": "Kemek's analytical range, 24 Nov 2026, with vacant possession: £95k / £105k / £115k · evidence: semi-detached houses on the same street sold for £100,000 (Dec 2021) and £100,000 (Sep 2019); this house last sold for £79,000 (Jan 2018), and prices in the area have risen since · listed as a two-bed semi-detached bungalow; condition and occupancy to confirm in the legal pack; closing date to confirm · the guide is about 24% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 24 Nov 2026, with vacant possession: £95k / £105k / £115k · evidence: semi-detached houses on the same street sold for £100,000 (Dec 2021) and £100,000 (Sep 2019); this house last sold for £79,000 (Jan 2018), and prices in the area have risen since · listed as a two-bed semi-detached bungalow; condition and occupancy to confirm in the legal pack; closing date to confirm · the guide is about 24% below the mid value",
    "headline": "Two-bed semi-detached bungalow in Billingham, Stockton-on-Tees — closing 15 Dec, guide £70,000",
    "area": "Billingham, Stockton-on-Tees",
    "outcode": "TS23",
@@ -5923,8 +7143,8 @@ window.KEMEK_PIPELINE = {
     115000
    ],
    "value_label": "£95k–£115k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -5957,7 +7177,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-083",
-   "value_source": "Kemek's analytical range, 24 Nov 2026, with vacant possession: £50k / £58k / £70k · evidence: terraced houses on the same street sold for £53,000 (May 2025), £55,000 (Mar 2024) and £53,000 (Feb 2024), and a renovated one for £85,999 (Jun 2024); terraced houses across the town averaged about £72,000 over the last year · the guide range suggests work is needed; condition and occupancy to confirm in the legal pack · the top of the guide is about 22% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 24 Nov 2026, with vacant possession: £50k / £58k / £70k · evidence: terraced houses on the same street sold for £53,000 (May 2025), £55,000 (Mar 2024) and £53,000 (Feb 2024), and a renovated one for £85,999 (Jun 2024); terraced houses across the town averaged about £72,000 over the last year · the guide range suggests work is needed; condition and occupancy to confirm in the legal pack · the top of the guide is about 22% below the mid value",
    "headline": "Terraced house in Shildon, County Durham — closing 1 Dec, guide £25,000–£45,000",
    "area": "Shildon, County Durham",
    "outcode": "DL4",
@@ -5977,8 +7197,8 @@ window.KEMEK_PIPELINE = {
     70000
    ],
    "value_label": "£50k–£70k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-01",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6011,7 +7231,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-084",
-   "value_source": "Kemek's analytical range, 24 Nov 2026, with vacant possession: £70k / £80k / £92k · evidence: this house (about 62 sq m) last sold for £58,500 (Oct 2021); terraced houses on the same street sold for £105,000 (Apr 2024), £65,000 (May 2022) and £90,000 (Feb 2021), and an automated estimate puts this house at about £93,000 · condition and occupancy to confirm in the legal pack · the top of the guide is about 25% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 24 Nov 2026, with vacant possession: £70k / £80k / £92k · evidence: this house (about 62 sq m) last sold for £58,500 (Oct 2021); terraced houses on the same street sold for £105,000 (Apr 2024), £65,000 (May 2022) and £90,000 (Feb 2021), and an automated estimate puts this house at about £93,000 · condition and occupancy to confirm in the legal pack · the top of the guide is about 25% below the mid value",
    "headline": "Terraced house in Millfield, Sunderland — closing 1 Dec, guide £40,000–£60,000",
    "area": "Millfield, Sunderland",
    "outcode": "SR4",
@@ -6031,8 +7251,8 @@ window.KEMEK_PIPELINE = {
     92000
    ],
    "value_label": "£70k–£92k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-01",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6065,7 +7285,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-085",
-   "value_source": "Kemek's analytical range, 24 Nov 2026, with vacant possession: £340k / £375k / £410k · evidence: flats in the same block sold for £340,000 (two sales, Mar 2022), £350,000 (Jul 2021) and £320,000 (Jun 2015) · a four-bedroom flat, the largest type in the block · leasehold with about 86 years left on a 125-year lease, so budget for a lease extension · service charge, ground rent and occupancy to confirm in the legal pack · the guide is about 23% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 24 Nov 2026, with vacant possession: £340k / £375k / £410k · evidence: flats in the same block sold for £340,000 (two sales, Mar 2022), £350,000 (Jul 2021) and £320,000 (Jun 2015) · a four-bedroom flat, the largest type in the block · leasehold with about 86 years left on a 125-year lease, so budget for a lease extension · service charge, ground rent and occupancy to confirm in the legal pack · the guide is about 23% below the mid value",
    "headline": "Four-bed flat in Roehampton, south-west London — closing 9 Dec, guide £290,000+",
    "area": "Roehampton, London",
    "outcode": "SW15",
@@ -6085,8 +7305,8 @@ window.KEMEK_PIPELINE = {
     410000
    ],
    "value_label": "£340k–£410k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6119,7 +7339,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-086",
-   "value_source": "Kemek's analytical range, 24 Nov 2026, with vacant possession: £680k / £750k / £820k · evidence: a terraced house on the same road sold for £660,000 (Jul 2024), and a four-bedroom house on the road is on the market at £750,000 (asking price) · a three-storey four-bedroom house forming part of a Grade II listed manor house dating from the 15th century, freehold · the evidence is thin, so confidence is low; condition, listed-building constraints and occupancy to confirm in the legal pack · the guide is 20% (top) to 27% (bottom) below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 24 Nov 2026, with vacant possession: £680k / £750k / £820k · evidence: a terraced house on the same road sold for £660,000 (Jul 2024), and a four-bedroom house on the road is on the market at £750,000 (asking price) · a three-storey four-bedroom house forming part of a Grade II listed manor house dating from the 15th century, freehold · the evidence is thin, so confidence is low; condition, listed-building constraints and occupancy to confirm in the legal pack · the guide is 20% (top) to 27% (bottom) below the mid value",
    "headline": "Four-bed period house in part of a Grade II listed manor near Sevenoaks, Kent — closing 2 Dec, guide £550,000–£600,000",
    "area": "Dunton Green, Sevenoaks, Kent",
    "outcode": "TN14",
@@ -6139,8 +7359,8 @@ window.KEMEK_PIPELINE = {
     820000
    ],
    "value_label": "£680k–£820k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-02",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6227,7 +7447,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-088",
-   "value_source": "Kemek's analytical range, 25 Nov 2026, with vacant possession: £68k / £78k / £90k · evidence: terraced houses on the same street sold for £70,000 (Apr 2025), £68,000 (a three-bed, 2025), £87,000 (Oct 2022) and £97,000 (Jul 2022); the 2025 sales were lower, so condition matters, and the guide is only about 12–14% below them · rent evidence: three-bed terraced houses in the same postcode district are advertised at about £575–£750 a month (most £625–£700), about 13% of the guide a year before costs · condition, tenure and occupancy to confirm in the legal pack · the guide is about 23% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 25 Nov 2026, with vacant possession: £68k / £78k / £90k · evidence: terraced houses on the same street sold for £70,000 (Apr 2025), £68,000 (a three-bed, 2025), £87,000 (Oct 2022) and £97,000 (Jul 2022); the 2025 sales were lower, so condition matters, and the guide is only about 12–14% below them · rent evidence: three-bed terraced houses in the same postcode district are advertised at about £575–£750 a month (most £625–£700), about 13% of the guide a year before costs · condition, tenure and occupancy to confirm in the legal pack · the guide is about 23% below the mid value",
    "headline": "Three-bed terraced house in Hartlepool — closing 15 Dec, guide £60,000",
    "area": "Hartlepool",
    "outcode": "TS25",
@@ -6247,8 +7467,8 @@ window.KEMEK_PIPELINE = {
     90000
    ],
    "value_label": "£68k–£90k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6281,7 +7501,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-089",
-   "value_source": "Kemek's analytical range, 25 Nov 2026, with vacant possession: £180k / £200k / £220k · evidence: semi-detached houses on the same street sold for £223,000 (Dec 2024), £165,000 (Jul 2024), £195,250 (Dec 2023) and £210,000 (a three-bed, Aug 2022), and another three-bed semi on the street sold for £199,000; semi-detached sales on the street average about £189,600, and a three-bed semi on the street went under offer at an asking price of £190,000 · rent evidence: three-bed semi-detached houses in Acklam are advertised at about £995–£1,250 a month (an extended 1940s semi at £995; newer houses £1,050–£1,250), about 7.5% of the guide a year before costs · on a corner plot; condition, tenure and occupancy to confirm in the legal pack · the guide is about 20% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's analytical range, 25 Nov 2026, with vacant possession: £180k / £200k / £220k · evidence: semi-detached houses on the same street sold for £223,000 (Dec 2024), £165,000 (Jul 2024), £195,250 (Dec 2023) and £210,000 (a three-bed, Aug 2022), and another three-bed semi on the street sold for £199,000; semi-detached sales on the street average about £189,600, and a three-bed semi on the street went under offer at an asking price of £190,000 · rent evidence: three-bed semi-detached houses in Acklam are advertised at about £995–£1,250 a month (an extended 1940s semi at £995; newer houses £1,050–£1,250), about 7.5% of the guide a year before costs · on a corner plot; condition, tenure and occupancy to confirm in the legal pack · the guide is about 20% below the mid value",
    "headline": "Three-bed semi-detached house on a corner plot in Acklam, Middlesbrough — closing 15 Dec, guide £160,000",
    "area": "Acklam, Middlesbrough",
    "outcode": "TS5",
@@ -6301,8 +7521,8 @@ window.KEMEK_PIPELINE = {
     220000
    ],
    "value_label": "£180k–£220k",
-   "value_kind": "Resale value · analytical",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · analytical · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -6335,7 +7555,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-090",
-   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (627 sales compared): lower quartile £67,250, median £90,000, and £74,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £54,000 in 2005 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 54% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (≤ ¼ mile), median £64,800 · conservative £64,800 (lower quartile of 37 two-bed terraced sales within 1 mile), realistic £73,400 (median of the 6 closest, within ¼ mile), optimistic £91,999 (upper quartile) · local averages within 1 mile: all homes £133,150 (236 sales), terraced £87,265 (128), two-bed £87,299 (57) · result HOLDS at £34,000: the price is 47.5% below the conservative value and 53.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (627 sales compared): lower quartile £67,250, median £90,000, and £74,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value; this house last sold for £54,000 in 2005 · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 54% below the mid value · a guide this far below local sales is usually a starting figure: expect a much higher price, and check the legal pack for the reason before relying on this range · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (≤ ¼ mile), median £64,800 · conservative £64,800 (lower quartile of 37 two-bed terraced sales within 1 mile), realistic £73,400 (median of the 6 closest, within ¼ mile), optimistic £91,999 (upper quartile) · local averages within 1 mile: all homes £133,150 (236 sales), terraced £87,265 (128), two-bed £87,299 (57) · result HOLDS at £34,000: the price is 47.5% below the conservative value and 53.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £67,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed terraced house in Hartlepool — closing 15 Dec, guide £34,000",
    "area": "Hartlepool",
    "outcode": "TS26",
@@ -6350,12 +7570,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£34,000 guide (a starting figure) · closing 15 Dec 2026",
    "value": [
-    67000,
+    59500,
     74500,
     90000
    ],
-   "value_label": "£67k–£90k",
-   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "value_label": "£59.5k–£90k",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
    "confidence": "High",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
@@ -6389,7 +7609,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-091",
-   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (77 sales compared): lower quartile £85,000, median £107,000, and £108,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 49% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (½–1 mile), median £110,000 · conservative £108,000 (lower quartile of 5 two-bed terraced sales within 1 mile), realistic £110,000 (median of the 5 closest, ½–1 mile away), optimistic £115,000 (upper quartile) · local averages within 1 mile: all homes £127,250 (14 sales), terraced £122,909 (11), two-bed £106,417 (6) · result HOLDS at £55,000: the price is 49.1% below the conservative value and 50.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
+   "value_source": "Confidence High: the director's view, 25 Nov 2026 · Kemek's screening range, 24 Nov 2026, from Land Registry sold prices of terraced houses within about 2 miles over the last 24 months (77 sales compared): lower quartile £85,000, median £107,000, and £108,500 as the median of the 10 nearest sales; the range runs from the lowest to the highest of those three, with the middle one as the mid value · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the guide is about 49% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (½–1 mile), median £110,000 · conservative £108,000 (lower quartile of 5 two-bed terraced sales within 1 mile), realistic £110,000 (median of the 5 closest, ½–1 mile away), optimistic £115,000 (upper quartile) · local averages within 1 mile: all homes £127,250 (14 sales), terraced £122,909 (11), two-bed £106,417 (6) · result HOLDS at £55,000: the price is 49.1% below the conservative value and 50.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £85,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed terraced house in Boosbeck, Saltburn-by-the-Sea — closing 15 Dec, guide £55,000",
    "area": "Boosbeck, Saltburn-by-the-Sea",
    "outcode": "TS12",
@@ -6404,12 +7624,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£55,000 guide · closing 15 Dec 2026",
    "value": [
-    85000,
+    92000,
     107000,
     108500
    ],
-   "value_label": "£85k–£108k",
-   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "value_label": "£92k–£108.5k",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
    "confidence": "High",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
@@ -10439,7 +11659,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-166",
    "deal_room": "deal-room/kem-166.json",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £94k / £95k / £100k, being the medians of the 6 nearest sales, the 15 nearest and all 193 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 42% below the mid value · Kemek's second stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (≤ ¼ mile), median £124,950 · conservative £115,625 (lower quartile of 39 three-bed terraced sales within 1 mile), realistic £124,950 (median of the 7 closest, within ¼ mile), optimistic £173,000 (upper quartile) · local averages within 1 mile: all homes £153,242 (286 sales), terraced £124,849 (141), three-bed £165,364 (95) · result HOLDS at the guide of £55,000: the price is 52.4% below the conservative value and 56.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £94k / £95k / £100k, being the medians of the 6 nearest sales, the 15 nearest and all 193 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 42% below the mid value · Kemek's second stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (≤ ¼ mile), median £124,950 · conservative £115,625 (lower quartile of 39 three-bed terraced sales within 1 mile), realistic £124,950 (median of the 7 closest, within ¼ mile), optimistic £173,000 (upper quartile) · local averages within 1 mile: all homes £153,242 (286 sales), terraced £124,849 (141), three-bed £165,364 (95) · result HOLDS at the guide of £55,000: the price is 52.4% below the conservative value and 56.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £94,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Darlington — guide £55,000",
    "area": "Darlington, County Durham",
    "outcode": "DL3",
@@ -10454,13 +11674,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£55,000 auction guide (a starting figure)",
    "value": [
-    94000,
+    80000,
     95000,
     100000
    ],
-   "value_label": "£94k–£100k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_label": "£80k–£100k",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -10492,7 +11712,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-167",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of detached houses over the last 24 months: £359k / £374k / £375k, being the medians of the 6 nearest sales, the 15 nearest and all 28 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 41% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of detached houses over the last 24 months: £359k / £374k / £375k, being the medians of the 6 nearest sales, the 15 nearest and all 28 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 41% below the mid value",
    "headline": "Three-bed detached house in Darlington — asking price £220,000",
    "area": "Darlington, County Durham",
    "outcode": "DL3",
@@ -10512,8 +11732,8 @@ window.KEMEK_PIPELINE = {
     375000
    ],
    "value_label": "£359k–£375k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -10545,7 +11765,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-169",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £132k / £134k / £145k, being the medians of the 6 nearest sales, the 15 nearest and all 32 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 44% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £132k / £134k / £145k, being the medians of the 6 nearest sales, the 15 nearest and all 32 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 44% below the mid value",
    "headline": "Three-bed semi-detached house in Newton Aycliffe — asking price £75,000",
    "area": "Newton Aycliffe, County Durham",
    "outcode": "DL5",
@@ -10565,8 +11785,8 @@ window.KEMEK_PIPELINE = {
     145000
    ],
    "value_label": "£132k–£145k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -10598,7 +11818,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-170",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £88k / £90k / £90k, being the medians of the 6 nearest sales, the 15 nearest and all 36 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 28% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £88k / £90k / £90k, being the medians of the 6 nearest sales, the 15 nearest and all 36 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 28% below the mid value",
    "headline": "Three-bed terraced house in Newton Aycliffe — asking price £65,000",
    "area": "Newton Aycliffe, County Durham",
    "outcode": "DL5",
@@ -10618,8 +11838,8 @@ window.KEMEK_PIPELINE = {
     90000
    ],
    "value_label": "£88k–£90k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -10652,7 +11872,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-171",
    "deal_room": "deal-room/kem-171.json",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £67k / £72k / £75k, being the medians of the 6 nearest sales, the 15 nearest and all 33 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · sold with a tenant in place; tenancy terms to confirm · the guide is about 51% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £67k / £72k / £75k, being the medians of the 6 nearest sales, the 15 nearest and all 33 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · sold with a tenant in place; tenancy terms to confirm · the guide is about 51% below the mid value · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £67,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Tenanted three-bed terraced house in Bishop Auckland — guide £35,000",
    "area": "Bishop Auckland, County Durham",
    "outcode": "DL14",
@@ -10667,13 +11887,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£35,000 auction guide (a starting figure)",
    "value": [
-    67000,
+    57000,
     72000,
     75000
    ],
-   "value_label": "£67k–£75k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_label": "£57k–£75k",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -10705,7 +11925,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-172",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £115k / £115k / £118k, being the medians of the 6 nearest sales, the 15 nearest and all 11 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 48% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £115k / £115k / £118k, being the medians of the 6 nearest sales, the 15 nearest and all 11 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 48% below the mid value",
    "headline": "Three-bed semi-detached house in Bishop Auckland — asking price £60,000",
    "area": "Bishop Auckland, County Durham",
    "outcode": "DL14",
@@ -10725,8 +11945,8 @@ window.KEMEK_PIPELINE = {
     118000
    ],
    "value_label": "£115k–£118k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -10759,7 +11979,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-173",
    "deal_room": "deal-room/kem-173.json",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £126k / £126k / £134k, being the medians of the 6 nearest sales, the 15 nearest and all 8 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 48% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £126k / £126k / £134k, being the medians of the 6 nearest sales, the 15 nearest and all 8 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 48% below the mid value · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £126,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Bishop Auckland — guide £65,000",
    "area": "Bishop Auckland, County Durham",
    "outcode": "DL14",
@@ -10774,13 +11994,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£65,000 auction guide (a starting figure)",
    "value": [
-    126000,
+    111000,
     126000,
     134000
    ],
-   "value_label": "£126k–£134k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_label": "£111k–£134k",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -10812,7 +12032,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-174",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £88k / £90k / £105k, being the medians of the 6 nearest sales, the 15 nearest and all 44 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · sold with a tenant in place; tenancy terms to confirm · the asking price is about 44% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £88k / £90k / £105k, being the medians of the 6 nearest sales, the 15 nearest and all 44 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · sold with a tenant in place; tenancy terms to confirm · the asking price is about 44% below the mid value",
    "headline": "Tenanted three-bed terraced house in Bishop Auckland — asking price £50,000",
    "area": "Bishop Auckland, County Durham",
    "outcode": "DL14",
@@ -10832,8 +12052,8 @@ window.KEMEK_PIPELINE = {
     105000
    ],
    "value_label": "£88k–£105k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -10865,7 +12085,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-175",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £144k / £145k / £145k, being the medians of the 6 nearest sales, the 15 nearest and all 13 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 31% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £144k / £145k / £145k, being the medians of the 6 nearest sales, the 15 nearest and all 13 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 31% below the mid value",
    "headline": "Three-bed semi-detached house in Bishop Auckland — guide £100,000",
    "area": "Bishop Auckland, County Durham",
    "outcode": "DL14",
@@ -10885,8 +12105,8 @@ window.KEMEK_PIPELINE = {
     145000
    ],
    "value_label": "£144k–£145k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -10918,7 +12138,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-176",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £84k / £85k / £85k, being the medians of the 6 nearest sales, the 15 nearest and all 17 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the asking price is about 29% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £84k / £85k / £85k, being the medians of the 6 nearest sales, the 15 nearest and all 17 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the asking price is about 29% below the mid value",
    "headline": "Three-bed terraced house in Bishop Auckland — asking price £60,000",
    "area": "Bishop Auckland, County Durham",
    "outcode": "DL14",
@@ -10938,8 +12158,8 @@ window.KEMEK_PIPELINE = {
     85000
    ],
    "value_label": "£84k–£85k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -10971,7 +12191,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-178",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £115k / £117k / £117k, being the medians of the 6 nearest sales, the 15 nearest and all 34 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 44% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £115k / £117k / £117k, being the medians of the 6 nearest sales, the 15 nearest and all 34 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 44% below the mid value",
    "headline": "Three-bed terraced house in Spennymoor — guide £65,000",
    "area": "Spennymoor, County Durham",
    "outcode": "DL16",
@@ -10991,8 +12211,8 @@ window.KEMEK_PIPELINE = {
     117000
    ],
    "value_label": "£115k–£117k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -11024,7 +12244,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-179",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £120k / £120k / £125k, being the medians of the 6 nearest sales, the 15 nearest and all 45 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 33% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £120k / £120k / £125k, being the medians of the 6 nearest sales, the 15 nearest and all 45 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 33% below the mid value",
    "headline": "Three-bed terraced house in Spennymoor — asking price £80,000",
    "area": "Spennymoor, County Durham",
    "outcode": "DL16",
@@ -11044,8 +12264,8 @@ window.KEMEK_PIPELINE = {
     125000
    ],
    "value_label": "£120k–£125k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -11077,7 +12297,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-181",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £178k / £185k / £225k, being the medians of the 6 nearest sales, the 15 nearest and all 56 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 46% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £178k / £185k / £225k, being the medians of the 6 nearest sales, the 15 nearest and all 56 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 46% below the mid value",
    "headline": "Three-bed semi-detached house in Stockton-on-Tees — asking price £100,000",
    "area": "Stockton-on-Tees",
    "outcode": "TS19",
@@ -11097,8 +12317,8 @@ window.KEMEK_PIPELINE = {
     225000
    ],
    "value_label": "£178k–£225k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -11131,7 +12351,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-182",
    "deal_room": "deal-room/kem-182.json",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £92k / £105k / £115k, being the medians of the 6 nearest sales, the 15 nearest and all 42 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · condition: turnkey in the director's view, 25 Nov 2026; not stated in the marketing · the guide is about 34% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £92k / £105k / £115k, being the medians of the 6 nearest sales, the 15 nearest and all 42 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · condition: turnkey in the director's view, 25 Nov 2026; not stated in the marketing · the guide is about 34% below the mid value · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £92,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed end-of-terrace house in Stockton-on-Tees — guide £69,000",
    "area": "Stockton-on-Tees",
    "outcode": "TS19",
@@ -11146,13 +12366,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£69,000 auction guide (a starting figure)",
    "value": [
-    92000,
+    90000,
     105000,
     115000
    ],
-   "value_label": "£92k–£115k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_label": "£90k–£115k",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -11184,7 +12404,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-184",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £92k / £95k / £110k, being the medians of the 6 nearest sales, the 15 nearest and all 45 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · sold with a tenant in place; tenancy terms to confirm · the marketing says it needs work · the guide is about 37% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £92k / £95k / £110k, being the medians of the 6 nearest sales, the 15 nearest and all 45 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · sold with a tenant in place; tenancy terms to confirm · the marketing says it needs work · the guide is about 37% below the mid value",
    "headline": "Tenanted three-bed semi-detached house in Middlesbrough — guide £60,000",
    "area": "Middlesbrough",
    "outcode": "TS3",
@@ -11204,8 +12424,8 @@ window.KEMEK_PIPELINE = {
     110000
    ],
    "value_label": "£92k–£110k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -11238,7 +12458,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-185",
    "deal_room": "deal-room/kem-185.json",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £60k / £63k / £63k, being the medians of the 6 nearest sales, the 15 nearest and all 73 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs work; the director's view, 25 Nov 2026, is modernisation by light refurbishment · the guide is about 37% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £110,000 · conservative £75,000 (lower quartile of 28 three-bed terraced sales within 1 mile), realistic £110,000 (median of the 5 closest, within ¼ mile), optimistic £116,250 (upper quartile) · local averages within 1 mile: all homes £96,397 (110 sales), terraced £80,690 (62), three-bed £108,479 (53) · result HOLDS at £40,000: the price is 46.7% below the conservative value and 63.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £60k / £63k / £63k, being the medians of the 6 nearest sales, the 15 nearest and all 73 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs work; the director's view, 25 Nov 2026, is modernisation by light refurbishment · the guide is about 37% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £110,000 · conservative £75,000 (lower quartile of 28 three-bed terraced sales within 1 mile), realistic £110,000 (median of the 5 closest, within ¼ mile), optimistic £116,250 (upper quartile) · local averages within 1 mile: all homes £96,397 (110 sales), terraced £80,690 (62), three-bed £108,479 (53) · result HOLDS at £40,000: the price is 46.7% below the conservative value and 63.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £60,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Middlesbrough — guide £40,000",
    "area": "Middlesbrough",
    "outcode": "TS3",
@@ -11253,13 +12473,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£40,000 auction guide (a starting figure)",
    "value": [
-    60000,
+    48000,
     63000,
     63000
    ],
-   "value_label": "£60k–£63k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_label": "£48k–£63k",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -11291,7 +12511,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-186",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £94k / £99k / £100k, being the medians of the 6 nearest sales, the 15 nearest and all 55 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs work · the guide is about 34% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £94k / £99k / £100k, being the medians of the 6 nearest sales, the 15 nearest and all 55 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs work · the guide is about 34% below the mid value",
    "headline": "Three-bed terraced house in Middlesbrough — guide £65,000",
    "area": "Middlesbrough",
    "outcode": "TS3",
@@ -11311,8 +12531,8 @@ window.KEMEK_PIPELINE = {
     100000
    ],
    "value_label": "£94k–£100k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -11345,7 +12565,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-187",
    "deal_room": "deal-room/kem-187.json",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £100k / £102k / £110k, being the medians of the 6 nearest sales, the 15 nearest and all 36 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs work; the director's view, 25 Nov 2026, is light refurbishment and modernisation · the guide is about 31% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (¼–½ mile), median £102,500 · conservative £110,000 (lower quartile of 29 three-bed semi-detached sales within 1 mile), realistic £102,500 (median of the 6 closest, ¼–½ mile away), optimistic £195,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £170,343 (130 sales), semi-detached £154,704 (49), three-bed £142,335 (67) · result HOLDS at £70,000: the price is 36.4% below the conservative value and 31.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £100k / £102k / £110k, being the medians of the 6 nearest sales, the 15 nearest and all 36 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs work; the director's view, 25 Nov 2026, is light refurbishment and modernisation · the guide is about 31% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (¼–½ mile), median £102,500 · conservative £110,000 (lower quartile of 29 three-bed semi-detached sales within 1 mile), realistic £102,500 (median of the 6 closest, ¼–½ mile away), optimistic £195,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £170,343 (130 sales), semi-detached £154,704 (49), three-bed £142,335 (67) · result HOLDS at £70,000: the price is 36.4% below the conservative value and 31.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £100,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed semi-detached house in Middlesbrough — guide £70,000",
    "area": "Middlesbrough",
    "outcode": "TS3",
@@ -11360,13 +12580,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£70,000 auction guide (a starting figure)",
    "value": [
-    100000,
+    87000,
     102000,
     110000
    ],
-   "value_label": "£100k–£110k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_label": "£87k–£110k",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -11398,7 +12618,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-188",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £112k / £116k / £130k, being the medians of the 6 nearest sales, the 15 nearest and all 39 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · sold with a tenant in place at £500 a month as advertised; tenancy terms to confirm · the asking price is about 31% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (¼–½ mile), median £148,500 · conservative £118,500 (lower quartile of 38 three-bed semi-detached sales within 1 mile), realistic £148,500 (median of the 8 closest, ¼–½ mile away), optimistic £157,250 (upper quartile) · local averages within 1 mile: all homes £118,131 (113 sales), semi-detached £129,464 (61), three-bed £121,956 (68) · result HOLDS at £80,000: the price is 32.5% below the conservative value and 46.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £112k / £116k / £130k, being the medians of the 6 nearest sales, the 15 nearest and all 39 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · sold with a tenant in place at £500 a month as advertised; tenancy terms to confirm · the asking price is about 31% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (¼–½ mile), median £148,500 · conservative £118,500 (lower quartile of 38 three-bed semi-detached sales within 1 mile), realistic £148,500 (median of the 8 closest, ¼–½ mile away), optimistic £157,250 (upper quartile) · local averages within 1 mile: all homes £118,131 (113 sales), semi-detached £129,464 (61), three-bed £121,956 (68) · result HOLDS at £80,000: the price is 32.5% below the conservative value and 46.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £112,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Tenanted three-bed semi-detached house in Middlesbrough — asking price £80,000",
    "area": "Middlesbrough",
    "outcode": "TS3",
@@ -11413,13 +12633,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£80,000 asking price",
    "value": [
-    112000,
+    101000,
     116000,
     130000
    ],
-   "value_label": "£112k–£130k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_label": "£101k–£130k",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -11452,7 +12672,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-190",
    "deal_room": "deal-room/kem-190.json",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £95k / £96k / £98k, being the medians of the 6 nearest sales, the 15 nearest and all 46 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 27% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £95k / £96k / £98k, being the medians of the 6 nearest sales, the 15 nearest and all 46 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 27% below the mid value · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £95,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Middlesbrough — guide £70,000",
    "area": "Middlesbrough",
    "outcode": "TS3",
@@ -11467,13 +12687,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£70,000 auction guide (a starting figure)",
    "value": [
-    95000,
+    81000,
     96000,
     98000
    ],
-   "value_label": "£95k–£98k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_label": "£81k–£98k",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -11505,7 +12725,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-191",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £124k / £135k / £142k, being the medians of the 6 nearest sales, the 15 nearest and all 67 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 41% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 19 sales (¼–½ mile), median £146,000 · conservative £123,000 (lower quartile of 61 three-bed semi-detached sales within 1 mile), realistic £146,000 (median of the 19 closest, ¼–½ mile away), optimistic £176,000 (upper quartile) · local averages within 1 mile: all homes £121,064 (244 sales), semi-detached £150,481 (96), three-bed £129,159 (132) · result HOLDS at £80,000: the price is 35.0% below the conservative value and 45.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £124k / £135k / £142k, being the medians of the 6 nearest sales, the 15 nearest and all 67 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 41% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 19 sales (¼–½ mile), median £146,000 · conservative £123,000 (lower quartile of 61 three-bed semi-detached sales within 1 mile), realistic £146,000 (median of the 19 closest, ¼–½ mile away), optimistic £176,000 (upper quartile) · local averages within 1 mile: all homes £121,064 (244 sales), semi-detached £150,481 (96), three-bed £129,159 (132) · result HOLDS at £80,000: the price is 35.0% below the conservative value and 45.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £124,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed semi-detached house in Middlesbrough — asking price £80,000",
    "area": "Middlesbrough",
    "outcode": "TS4",
@@ -11520,13 +12740,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£80,000 asking price",
    "value": [
-    124000,
+    120000,
     135000,
     142000
    ],
-   "value_label": "£124k–£142k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_label": "£120k–£142k",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -11558,7 +12778,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-192",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £120k / £120k / £120k, being the medians of the 6 nearest sales, the 15 nearest and all 15 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 33% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £120k / £120k / £120k, being the medians of the 6 nearest sales, the 15 nearest and all 15 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 33% below the mid value",
    "headline": "Three-bed terraced house in Middlesbrough — asking price £80,000",
    "area": "Middlesbrough",
    "outcode": "TS4",
@@ -11578,8 +12798,8 @@ window.KEMEK_PIPELINE = {
     120000
    ],
    "value_label": "£120k–£120k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -11612,7 +12832,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-193",
    "deal_room": "deal-room/kem-193.json",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £150k / £165k / £172k, being the medians of the 6 nearest sales, the 15 nearest and all 97 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it has potential to modernise, with scope for improvement throughout; the director's view, 25 Nov 2026, is that it is turnkey and needs no work · the guide is about 48% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (≤ ¼ mile), median £147,500 · conservative £143,000 (lower quartile of 81 three-bed semi-detached sales within 1 mile), realistic £147,500 (median of the 7 closest, within ¼ mile), optimistic £187,000 (upper quartile) · local averages within 1 mile: all homes £149,910 (250 sales), semi-detached £174,926 (121), three-bed £146,898 (148) · result HOLDS at £85,000: the price is 40.6% below the conservative value and 42.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £150k / £165k / £172k, being the medians of the 6 nearest sales, the 15 nearest and all 97 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it has potential to modernise, with scope for improvement throughout; the director's view, 25 Nov 2026, is that it is turnkey and needs no work · the guide is about 48% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (≤ ¼ mile), median £147,500 · conservative £143,000 (lower quartile of 81 three-bed semi-detached sales within 1 mile), realistic £147,500 (median of the 7 closest, within ¼ mile), optimistic £187,000 (upper quartile) · local averages within 1 mile: all homes £149,910 (250 sales), semi-detached £174,926 (121), three-bed £146,898 (148) · result HOLDS at £85,000: the price is 40.6% below the conservative value and 42.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £150,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed semi-detached house in Middlesbrough — guide £85,000",
    "area": "Middlesbrough",
    "outcode": "TS5",
@@ -11632,8 +12852,8 @@ window.KEMEK_PIPELINE = {
     172000
    ],
    "value_label": "£150k–£172k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -11665,7 +12885,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-194",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £148k / £154k / £155k, being the medians of the 6 nearest sales, the 15 nearest and all 65 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs work · the guide is about 29% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £148k / £154k / £155k, being the medians of the 6 nearest sales, the 15 nearest and all 65 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs work · the guide is about 29% below the mid value",
    "headline": "Three-bed semi-detached house in Middlesbrough — guide £110,000",
    "area": "Middlesbrough",
    "outcode": "TS5",
@@ -11685,8 +12905,8 @@ window.KEMEK_PIPELINE = {
     155000
    ],
    "value_label": "£148k–£155k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -11718,7 +12938,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-195",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £128k / £149k / £160k, being the medians of the 6 nearest sales, the 15 nearest and all 49 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · sold with a tenant in place at £575 a month as advertised; tenancy terms to confirm · the guide is about 60% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £128k / £149k / £160k, being the medians of the 6 nearest sales, the 15 nearest and all 49 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · sold with a tenant in place at £575 a month as advertised; tenancy terms to confirm · the guide is about 60% below the mid value",
    "headline": "Tenanted three-bed semi-detached house in Middlesbrough — guide £60,000",
    "area": "Middlesbrough",
    "outcode": "TS6",
@@ -11738,8 +12958,8 @@ window.KEMEK_PIPELINE = {
     160000
    ],
    "value_label": "£128k–£160k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -11772,7 +12992,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-196",
    "deal_room": "deal-room/kem-196.json",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £82k / £85k / £90k, being the medians of the 6 nearest sales, the 15 nearest and all 34 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 47% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £82k / £85k / £90k, being the medians of the 6 nearest sales, the 15 nearest and all 34 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the guide is about 47% below the mid value · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £82,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Middlesbrough — guide £45,000",
    "area": "Middlesbrough",
    "outcode": "TS6",
@@ -11787,13 +13007,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£45,000 auction guide (a starting figure)",
    "value": [
-    82000,
+    70000,
     85000,
     90000
    ],
-   "value_label": "£82k–£90k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_label": "£70k–£90k",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -11826,7 +13046,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-197",
    "deal_room": "deal-room/kem-197.json",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £104k / £110k / £115k, being the medians of the 6 nearest sales, the 15 nearest and all 35 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs modernisation throughout; the director's view, 25 Nov 2026, is that it is turnkey, with modernisation if needed · the guide is about 45% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (¼–½ mile), median £127,500 · conservative £86,600 (lower quartile of 29 three-bed terraced sales within 1 mile), realistic £127,500 (median of the 8 closest, ¼–½ mile away), optimistic £125,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £150,386 (186 sales), terraced £99,578 (49), three-bed £140,147 (102) · result HOLDS at £60,000: the price is 30.7% below the conservative value and 52.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £104k / £110k / £115k, being the medians of the 6 nearest sales, the 15 nearest and all 35 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · the marketing says it needs modernisation throughout; the director's view, 25 Nov 2026, is that it is turnkey, with modernisation if needed · the guide is about 45% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (¼–½ mile), median £127,500 · conservative £86,600 (lower quartile of 29 three-bed terraced sales within 1 mile), realistic £127,500 (median of the 8 closest, ¼–½ mile away), optimistic £125,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £150,386 (186 sales), terraced £99,578 (49), three-bed £140,147 (102) · result HOLDS at £60,000: the price is 30.7% below the conservative value and 52.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £104,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Middlesbrough — guide £60,000",
    "area": "Middlesbrough",
    "outcode": "TS6",
@@ -11841,13 +13061,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£60,000 auction guide (a starting figure)",
    "value": [
-    104000,
+    95000,
     110000,
     115000
    ],
-   "value_label": "£104k–£115k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_label": "£95k–£115k",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -11880,7 +13100,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-198",
    "deal_room": "deal-room/kem-198.json",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £80k / £82k / £88k, being the medians of the 6 nearest sales, the 15 nearest and all 42 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · condition: turnkey in the director's view, 25 Nov 2026; not stated in the marketing · the guide is about 39% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 10 sales (¼–½ mile), median £90,000 · conservative £88,500 (lower quartile of 18 three-bed terraced sales within 1 mile), realistic £90,000 (median of the 10 closest, ¼–½ mile away), optimistic £128,750 (upper quartile) · local averages within 1 mile: all homes £155,775 (134 sales), terraced £103,383 (32), three-bed £149,283 (69) · result HOLDS at £50,000: the price is 43.5% below the conservative value and 44.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £80k / £82k / £88k, being the medians of the 6 nearest sales, the 15 nearest and all 42 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · condition: turnkey in the director's view, 25 Nov 2026; not stated in the marketing · the guide is about 39% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 10 sales (¼–½ mile), median £90,000 · conservative £88,500 (lower quartile of 18 three-bed terraced sales within 1 mile), realistic £90,000 (median of the 10 closest, ¼–½ mile away), optimistic £128,750 (upper quartile) · local averages within 1 mile: all homes £155,775 (134 sales), terraced £103,383 (32), three-bed £149,283 (69) · result HOLDS at £50,000: the price is 43.5% below the conservative value and 44.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £80,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Middlesbrough — guide £50,000",
    "area": "Middlesbrough",
    "outcode": "TS6",
@@ -11895,13 +13115,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£50,000 auction guide (a starting figure)",
    "value": [
-    80000,
+    67000,
     82000,
     88000
    ],
-   "value_label": "£80k–£88k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_label": "£67k–£88k",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -11933,7 +13153,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-199",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £150k / £155k / £176k, being the medians of the 6 nearest sales, the 15 nearest and all 111 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the asking price is about 39% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £150k / £155k / £176k, being the medians of the 6 nearest sales, the 15 nearest and all 111 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the asking price is about 39% below the mid value",
    "headline": "Three-bed semi-detached house in Middlesbrough — asking price £95,000",
    "area": "Middlesbrough",
    "outcode": "TS6",
@@ -11953,8 +13173,8 @@ window.KEMEK_PIPELINE = {
     176000
    ],
    "value_label": "£150k–£176k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -11986,7 +13206,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-200",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £114k / £116k / £135k, being the medians of the 6 nearest sales, the 15 nearest and all 69 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · sold with a tenant in place; tenancy terms to confirm · the asking price is about 35% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 11 sales (¼–½ mile), median £155,000 · conservative £129,500 (lower quartile of 52 three-bed semi-detached sales within 1 mile), realistic £155,000 (median of the 11 closest, ¼–½ mile away), optimistic £170,000 (upper quartile) · local averages within 1 mile: all homes £152,685 (146 sales), semi-detached £148,985 (94), three-bed £145,107 (75) · result HOLDS at £75,000: the price is 42.1% below the conservative value and 51.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £114k / £116k / £135k, being the medians of the 6 nearest sales, the 15 nearest and all 69 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · sold with a tenant in place; tenancy terms to confirm · the asking price is about 35% below the mid value · Kemek's Teesside stress test beside it, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 11 sales (¼–½ mile), median £155,000 · conservative £129,500 (lower quartile of 52 three-bed semi-detached sales within 1 mile), realistic £155,000 (median of the 11 closest, ¼–½ mile away), optimistic £170,000 (upper quartile) · local averages within 1 mile: all homes £152,685 (146 sales), semi-detached £148,985 (94), three-bed £145,107 (75) · result HOLDS at £75,000: the price is 42.1% below the conservative value and 51.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the value on the card is unchanged · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £114,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Tenanted three-bed semi-detached house in Middlesbrough — asking price £75,000",
    "area": "Middlesbrough",
    "outcode": "TS6",
@@ -12001,13 +13221,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£75,000 asking price",
    "value": [
-    114000,
+    101000,
     116000,
     135000
    ],
-   "value_label": "£114k–£135k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_label": "£101k–£135k",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -12040,7 +13260,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-201",
    "deal_room": "deal-room/kem-201.json",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £82k / £85k / £90k, being the medians of the 6 nearest sales, the 15 nearest and all 34 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · sold with a tenant in place at £495 a month as advertised; tenancy terms to confirm · the guide is about 29% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of terraced houses over the last 24 months: £82k / £85k / £90k, being the medians of the 6 nearest sales, the 15 nearest and all 34 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · sold with a tenant in place at £495 a month as advertised; tenancy terms to confirm · the guide is about 29% below the mid value · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £82,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Tenanted three-bed terraced house in Middlesbrough — guide £60,000",
    "area": "Middlesbrough",
    "outcode": "TS6",
@@ -12055,13 +13275,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£60,000 auction guide (a starting figure)",
    "value": [
-    82000,
+    70000,
     85000,
     90000
    ],
-   "value_label": "£82k–£90k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_label": "£70k–£90k",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -12093,7 +13313,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-202",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of detached houses over the last 24 months: £268k / £270k / £270k, being the medians of the 6 nearest sales, the 15 nearest and all 48 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 30% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of detached houses over the last 24 months: £268k / £270k / £270k, being the medians of the 6 nearest sales, the 15 nearest and all 48 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 30% below the mid value",
    "headline": "Three-bed detached house in Middlesbrough — asking price £190,000",
    "area": "Middlesbrough",
    "outcode": "TS7",
@@ -12113,8 +13333,8 @@ window.KEMEK_PIPELINE = {
     270000
    ],
    "value_label": "£268k–£270k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -12146,7 +13366,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-203",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £138k / £162k / £168k, being the medians of the 6 nearest sales, the 15 nearest and all 74 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 38% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £138k / £162k / £168k, being the medians of the 6 nearest sales, the 15 nearest and all 74 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the asking price is about 38% below the mid value",
    "headline": "Three-bed semi-detached house in Middlesbrough — asking price £100,000",
    "area": "Middlesbrough",
    "outcode": "TS8",
@@ -12166,8 +13386,8 @@ window.KEMEK_PIPELINE = {
     168000
    ],
    "value_label": "£138k–£168k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -12200,7 +13420,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-206",
    "deal_room": "deal-room/kem-206.json",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £190k / £191k / £200k, being the medians of the 6 nearest sales, the 15 nearest and all 57 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · condition: turnkey in the director's view, 25 Nov 2026; not stated in the marketing · the guide is about 29% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of semi-detached houses over the last 24 months: £190k / £191k / £200k, being the medians of the 6 nearest sales, the 15 nearest and all 57 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · offered by auction: the guide is a starting figure, not a price · condition: turnkey in the director's view, 25 Nov 2026; not stated in the marketing · the guide is about 29% below the mid value · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £190,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed semi-detached house in Northallerton — guide £135,000",
    "area": "Northallerton, North Yorkshire",
    "outcode": "DL6",
@@ -12215,13 +13435,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£135,000 auction guide (a starting figure)",
    "value": [
-    190000,
+    176000,
     191000,
     200000
    ],
-   "value_label": "£190k–£200k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_label": "£176k–£200k",
+   "value_kind": "Resale value · screening estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -12253,7 +13473,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-208",
-   "value_source": "Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of detached houses over the last 24 months: £255k / £308k / £308k, being the medians of the 6 nearest sales, the 15 nearest and all 12 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the asking price is about 41% below the mid value",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's screening range, 25 Nov 2026, from Land Registry sold prices of detached houses over the last 24 months: £255k / £308k / £308k, being the medians of the 6 nearest sales, the 15 nearest and all 12 within half a mile, in ascending order · a screening figure, not a valuation: bedrooms, size and condition are not matched, so the real value may be lower · the marketing says it needs work · the asking price is about 41% below the mid value",
    "headline": "Three-bed detached house in Durham — asking price £182,950",
    "area": "Durham",
    "outcode": "DH1",
@@ -12273,8 +13493,8 @@ window.KEMEK_PIPELINE = {
     308000
    ],
    "value_label": "£255k–£308k",
-   "value_kind": "Resale value · screening estimate",
-   "confidence": "Low",
+   "value_kind": "Resale value · screening estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -12414,7 +13634,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-257",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £575,000 (lower quartile of 9 three-bed semi-detached sales), realistic £587,000 (median of the 9 closest three-bed semi-detached sales, ½–1 mile away), optimistic £625,000 (upper quartile) · local averages: all homes £466,135 (103 sales), semi-detached £558,143 (21), three-bed £563,654 (26) · result HOLDS at offers over £275,000: the price is 52.2% below the conservative value and 53.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited after the closing date passed on 11 Nov 2026 without a sale (UNVERIFIED: from the selling agent's listing as indexed on 25 Nov 2026)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £575,000 (lower quartile of 9 three-bed semi-detached sales), realistic £587,000 (median of the 9 closest three-bed semi-detached sales, ½–1 mile away), optimistic £625,000 (upper quartile) · local averages: all homes £466,135 (103 sales), semi-detached £558,143 (21), three-bed £563,654 (26) · result HOLDS at offers over £275,000: the price is 52.2% below the conservative value and 53.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited after the closing date passed on 11 Nov 2026 without a sale (UNVERIFIED: from the selling agent's listing as indexed on 25 Nov 2026)",
    "headline": "Three-bed semi-detached house in Neasden, London — offers over £275,000",
    "area": "Neasden, London",
    "outcode": "NW10",
@@ -12434,8 +13654,8 @@ window.KEMEK_PIPELINE = {
     625000
    ],
    "value_label": "£575k–£625k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -12628,7 +13848,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-269",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £519,250 (lower quartile of 62 three-bed terraced sales), realistic £458,500 (median of the 4 closest three-bed terraced sales, within ¼ mile), optimistic £603,125 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £497,869 (197 sales), terraced £542,687 (112), three-bed £556,033 (82) · result HOLDS at offers over £340,000: the price is 34.5% below the conservative value and 25.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited after the closing date passed on 11 Nov 2026 without a sale (UNVERIFIED: from the selling agent's listing as indexed on 25 Nov 2026)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £519,250 (lower quartile of 62 three-bed terraced sales), realistic £458,500 (median of the 4 closest three-bed terraced sales, within ¼ mile), optimistic £603,125 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £497,869 (197 sales), terraced £542,687 (112), three-bed £556,033 (82) · result HOLDS at offers over £340,000: the price is 34.5% below the conservative value and 25.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited after the closing date passed on 11 Nov 2026 without a sale (UNVERIFIED: from the selling agent's listing as indexed on 25 Nov 2026)",
    "headline": "Three-bed terraced house in Ilford, London — offers over £340,000",
    "area": "Ilford, London",
    "outcode": "IG2",
@@ -12648,8 +13868,8 @@ window.KEMEK_PIPELINE = {
     603125
    ],
    "value_label": "£458.5k–£603.125k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -12680,7 +13900,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-274",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £330,000 (lower quartile of 25 two-bed terraced sales), realistic £360,000 (median of the 3 closest two-bed terraced sales, within ¼ mile), optimistic £385,000 (upper quartile) · local averages: all homes £440,041 (213 sales), terraced £390,912 (68), two-bed £361,133 (71) · result HOLDS: the price is 39.4% below the conservative value and 44.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £330,000 (lower quartile of 25 two-bed terraced sales), realistic £360,000 (median of the 3 closest two-bed terraced sales, within ¼ mile), optimistic £385,000 (upper quartile) · local averages: all homes £440,041 (213 sales), terraced £390,912 (68), two-bed £361,133 (71) · result HOLDS: the price is 39.4% below the conservative value and 44.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
    "headline": "Two-bed terraced house in Orpington, London — closing 9 Dec, guide £200,000+",
    "area": "Orpington, London",
    "outcode": "BR5",
@@ -12700,8 +13920,8 @@ window.KEMEK_PIPELINE = {
     385000
    ],
    "value_label": "£330k–£385k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -12894,7 +14114,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-287",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £501,500 (lower quartile of 15 three-bed semi-detached sales), realistic £490,500 (median of the 4 closest three-bed semi-detached sales, within ¼ mile), optimistic £545,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £518,504 (75 sales), semi-detached £558,879 (31), three-bed £507,155 (29) · result HOLDS at offers over £325,000: the price is 35.2% below the conservative value and 33.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited after the closing date passed on 11 Nov 2026 without a sale (UNVERIFIED: from the selling agent's listing as indexed on 25 Nov 2026) · the listing's description and any tenancy are to be confirmed before relying on this: listings for it differ (UNVERIFIED)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £501,500 (lower quartile of 15 three-bed semi-detached sales), realistic £490,500 (median of the 4 closest three-bed semi-detached sales, within ¼ mile), optimistic £545,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £518,504 (75 sales), semi-detached £558,879 (31), three-bed £507,155 (29) · result HOLDS at offers over £325,000: the price is 35.2% below the conservative value and 33.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited after the closing date passed on 11 Nov 2026 without a sale (UNVERIFIED: from the selling agent's listing as indexed on 25 Nov 2026) · the listing's description and any tenancy are to be confirmed before relying on this: listings for it differ (UNVERIFIED)",
    "headline": "Three-bed semi-detached house in South Croydon, London — offers over £325,000",
    "area": "South Croydon, London",
    "outcode": "CR2",
@@ -12914,8 +14134,8 @@ window.KEMEK_PIPELINE = {
     545000
    ],
    "value_label": "£490.5k–£545k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -12946,7 +14166,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-290",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £548,750 (lower quartile of 84 three-bed terraced sales), realistic £568,500 (median of the 4 closest three-bed terraced sales, within ¼ mile), optimistic £715,750 (upper quartile) · local averages: all homes £548,996 (287 sales), terraced £624,796 (167), three-bed £626,346 (103) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 28.9% below the conservative value and 31.4% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £548,750 (lower quartile of 84 three-bed terraced sales), realistic £568,500 (median of the 4 closest three-bed terraced sales, within ¼ mile), optimistic £715,750 (upper quartile) · local averages: all homes £548,996 (287 sales), terraced £624,796 (167), three-bed £626,346 (103) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 28.9% below the conservative value and 31.4% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
    "headline": "Three-bed terraced house in Wood Green, London — closing 9 Dec, guide £390,000+",
    "area": "Wood Green, London",
    "outcode": "N22",
@@ -12966,8 +14186,8 @@ window.KEMEK_PIPELINE = {
     715750
    ],
    "value_label": "£548.75k–£715.75k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -13108,7 +14328,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-304",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £210,000 (lower quartile of 18 two-bed semi-detached sales), realistic £218,750 (median of the 4 closest two-bed semi-detached sales, within ¼ mile), optimistic £235,625 (upper quartile) · local averages: all homes £268,432 (214 sales), semi-detached £275,390 (91), two-bed £198,360 (50) · result HOLDS: the price is 88.1% below the conservative value and 88.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £210,000 (lower quartile of 18 two-bed semi-detached sales), realistic £218,750 (median of the 4 closest two-bed semi-detached sales, within ¼ mile), optimistic £235,625 (upper quartile) · local averages: all homes £268,432 (214 sales), semi-detached £275,390 (91), two-bed £198,360 (50) · result HOLDS: the price is 88.1% below the conservative value and 88.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Two-bed semi-detached house in Rednal, Birmingham — closing 9 Dec, guide £25,000+",
    "area": "Rednal, Birmingham",
    "outcode": "B45",
@@ -13128,8 +14348,8 @@ window.KEMEK_PIPELINE = {
     235625
    ],
    "value_label": "£210k–£235.625k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -13162,7 +14382,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-333",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £159,500 · conservative £184,750 (lower quartile of 28 three-bed semi-detached sales within 1 mile), realistic £159,500 (median of the 4 closest, within ¼ mile), optimistic £290,625 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £256,968 (140 sales), semi-detached £250,810 (42), three-bed £237,830 (64) · result HOLDS: the price is 72.9% below the conservative value and 68.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £159,500 · conservative £184,750 (lower quartile of 28 three-bed semi-detached sales within 1 mile), realistic £159,500 (median of the 4 closest, within ¼ mile), optimistic £290,625 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £256,968 (140 sales), semi-detached £250,810 (42), three-bed £237,830 (64) · result HOLDS: the price is 72.9% below the conservative value and 68.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed semi-detached house in Coventry — closing 9 Dec, guide £50,000",
    "area": "Coventry",
    "outcode": "CV4",
@@ -13182,8 +14402,8 @@ window.KEMEK_PIPELINE = {
     290625
    ],
    "value_label": "£159.5k–£290.625k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -13482,7 +14702,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-339",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (½–1 mile), median £245,000 · conservative £207,000 (lower quartile of 5 three-bed terraced sales within 1 mile), realistic £245,000 (median of the 5 closest, ½–1 mile away), optimistic £256,000 (upper quartile) · local averages within 1 mile: all homes £238,556 (50 sales), terraced £212,619 (21), three-bed £259,222 (9) · result HOLDS: the price is 51.7% below the conservative value and 59.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (½–1 mile), median £245,000 · conservative £207,000 (lower quartile of 5 three-bed terraced sales within 1 mile), realistic £245,000 (median of the 5 closest, ½–1 mile away), optimistic £256,000 (upper quartile) · local averages within 1 mile: all homes £238,556 (50 sales), terraced £212,619 (21), three-bed £259,222 (9) · result HOLDS: the price is 51.7% below the conservative value and 59.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Guston, Dover — closing 9 Dec, guide £100,000",
    "area": "Guston, Dover",
    "outcode": "CT15",
@@ -13502,8 +14722,8 @@ window.KEMEK_PIPELINE = {
     256000
    ],
    "value_label": "£207k–£256k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -13536,7 +14756,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-340",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £370,000 · conservative £319,000 (lower quartile of 25 two-bed terraced sales within 1 mile), realistic £370,000 (median of the 3 closest, within ¼ mile), optimistic £365,800 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £434,483 (210 sales), terraced £390,699 (73), two-bed £307,469 (69) · result HOLDS: the price is 34.2% below the conservative value and 43.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £370,000 · conservative £319,000 (lower quartile of 25 two-bed terraced sales within 1 mile), realistic £370,000 (median of the 3 closest, within ¼ mile), optimistic £365,800 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £434,483 (210 sales), terraced £390,699 (73), two-bed £307,469 (69) · result HOLDS: the price is 34.2% below the conservative value and 43.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
    "headline": "Two-bed terraced house in Tonbridge, Kent — closing 9 Dec, guide £210,000+",
    "area": "Tonbridge, Kent",
    "outcode": "TN9",
@@ -13556,8 +14776,8 @@ window.KEMEK_PIPELINE = {
     370000
    ],
    "value_label": "£319k–£370k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -13746,7 +14966,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-212",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £318,000 (lower quartile of 7 three-bed semi-detached sales), realistic £350,000 (median of the 7 closest three-bed semi-detached sales, ½–1 mile away), optimistic £362,500 (upper quartile) · local averages: all homes £330,542 (36 sales), semi-detached £372,583 (12), three-bed £329,800 (10) · result HOLDS: the price is 84.3% below the conservative value and 85.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £318,000 (lower quartile of 7 three-bed semi-detached sales), realistic £350,000 (median of the 7 closest three-bed semi-detached sales, ½–1 mile away), optimistic £362,500 (upper quartile) · local averages: all homes £330,542 (36 sales), semi-detached £372,583 (12), three-bed £329,800 (10) · result HOLDS: the price is 84.3% below the conservative value and 85.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed semi-detached house in Castle Hedingham, Essex — guide £50,000",
    "area": "Castle Hedingham, Essex",
    "outcode": "CO9",
@@ -13766,8 +14986,8 @@ window.KEMEK_PIPELINE = {
     362500
    ],
    "value_label": "£318k–£362.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -13798,7 +15018,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-213",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £318,000 (lower quartile of 7 three-bed semi-detached sales), realistic £350,000 (median of the 7 closest three-bed semi-detached sales, ½–1 mile away), optimistic £362,500 (upper quartile) · local averages: all homes £330,542 (36 sales), semi-detached £372,583 (12), three-bed £329,800 (10) · result HOLDS: the price is 37.1% below the conservative value and 42.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £318,000 (lower quartile of 7 three-bed semi-detached sales), realistic £350,000 (median of the 7 closest three-bed semi-detached sales, ½–1 mile away), optimistic £362,500 (upper quartile) · local averages: all homes £330,542 (36 sales), semi-detached £372,583 (12), three-bed £329,800 (10) · result HOLDS: the price is 37.1% below the conservative value and 42.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Three-bed semi-detached house in Castle Hedingham, Essex — guide £200,000+",
    "area": "Castle Hedingham, Essex",
    "outcode": "CO9",
@@ -13818,8 +15038,8 @@ window.KEMEK_PIPELINE = {
     362500
    ],
    "value_label": "£318k–£362.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -13954,7 +15174,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-216",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £166,000 (lower quartile of 9 two-bed terraced sales), realistic £164,500 (median of the 4 closest two-bed terraced sales, within ¼ mile), optimistic £190,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £230,648 (98 sales), terraced £201,976 (42), two-bed £175,120 (25) · result HOLDS: the price is 69.9% below the conservative value and 69.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £166,000 (lower quartile of 9 two-bed terraced sales), realistic £164,500 (median of the 4 closest two-bed terraced sales, within ¼ mile), optimistic £190,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £230,648 (98 sales), terraced £201,976 (42), two-bed £175,120 (25) · result HOLDS: the price is 69.9% below the conservative value and 69.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Two-bed terraced house in Harwich, Essex — guide £50,000",
    "area": "Harwich, Essex",
    "outcode": "CO12",
@@ -13974,8 +15194,8 @@ window.KEMEK_PIPELINE = {
     190000
    ],
    "value_label": "£164.5k–£190k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -14006,7 +15226,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-217",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £338,625 (lower quartile of 16 three-bed semi-detached sales), realistic £358,750 (median of the 4 closest three-bed semi-detached sales, within ¼ mile), optimistic £402,500 (upper quartile) · local averages: all homes £325,547 (139 sales), semi-detached £361,616 (43), three-bed £346,313 (56) · result HOLDS: the price is 43.9% below the conservative value and 47.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £338,625 (lower quartile of 16 three-bed semi-detached sales), realistic £358,750 (median of the 4 closest three-bed semi-detached sales, within ¼ mile), optimistic £402,500 (upper quartile) · local averages: all homes £325,547 (139 sales), semi-detached £361,616 (43), three-bed £346,313 (56) · result HOLDS: the price is 43.9% below the conservative value and 47.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Three-bed semi-detached house in Witham, Essex — guide £190,000",
    "area": "Witham, Essex",
    "outcode": "CM8",
@@ -14026,8 +15246,8 @@ window.KEMEK_PIPELINE = {
     402500
    ],
    "value_label": "£338.625k–£402.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -14058,7 +15278,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-218",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £351,875 (lower quartile of 8 three-bed semi-detached sales), realistic £357,500 (median of the 4 closest three-bed semi-detached sales, ¼–½ mile away), optimistic £393,750 (upper quartile) · local averages: all homes £452,644 (52 sales), semi-detached £374,393 (14), three-bed £389,978 (23) · result HOLDS: the price is 43.2% below the conservative value and 44.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £351,875 (lower quartile of 8 three-bed semi-detached sales), realistic £357,500 (median of the 4 closest three-bed semi-detached sales, ¼–½ mile away), optimistic £393,750 (upper quartile) · local averages: all homes £452,644 (52 sales), semi-detached £374,393 (14), three-bed £389,978 (23) · result HOLDS: the price is 43.2% below the conservative value and 44.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Three-bed semi-detached house in West Bergholt, Essex — guide £200,000",
    "area": "West Bergholt, Essex",
    "outcode": "CO6",
@@ -14078,8 +15298,8 @@ window.KEMEK_PIPELINE = {
     393750
    ],
    "value_label": "£351.875k–£393.75k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -14110,7 +15330,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-219",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £158,000 (lower quartile of 15 two-bed terraced sales), realistic £191,500 (median of the 4 closest two-bed terraced sales, within ¼ mile), optimistic £191,250 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £229,199 (158 sales), terraced £193,720 (59), two-bed £184,440 (42) · result HOLDS: the price is 30.4% below the conservative value and 42.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £158,000 (lower quartile of 15 two-bed terraced sales), realistic £191,500 (median of the 4 closest two-bed terraced sales, within ¼ mile), optimistic £191,250 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £229,199 (158 sales), terraced £193,720 (59), two-bed £184,440 (42) · result HOLDS: the price is 30.4% below the conservative value and 42.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Two-bed terraced house in Harwich, Essex — guide £110,000",
    "area": "Harwich, Essex",
    "outcode": "CO12",
@@ -14130,8 +15350,8 @@ window.KEMEK_PIPELINE = {
     191500
    ],
    "value_label": "£158k–£191.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -14422,7 +15642,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-225",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £255,000 (lower quartile of 5 three-bed semi-detached sales), realistic £285,000 (median of the 5 closest three-bed semi-detached sales, ½–1 mile away), optimistic £290,000 (upper quartile) · local averages: all homes £351,155 (29 sales), semi-detached £297,308 (13), three-bed £329,792 (12) · result HOLDS: the price is 31.4% below the conservative value and 38.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £255,000 (lower quartile of 5 three-bed semi-detached sales), realistic £285,000 (median of the 5 closest three-bed semi-detached sales, ½–1 mile away), optimistic £290,000 (upper quartile) · local averages: all homes £351,155 (29 sales), semi-detached £297,308 (13), three-bed £329,792 (12) · result HOLDS: the price is 31.4% below the conservative value and 38.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Three-bed semi-detached house in Little Clacton, Essex — guide £175,000",
    "area": "Little Clacton, Essex",
    "outcode": "CO16",
@@ -14442,8 +15662,8 @@ window.KEMEK_PIPELINE = {
     290000
    ],
    "value_label": "£255k–£290k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -14526,7 +15746,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-227",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £219,250 (lower quartile of 4 two-bed semi-detached sales), realistic £260,500 (median of the 4 closest two-bed semi-detached sales, ½–1 mile away), optimistic £313,250 (upper quartile) · local averages: all homes £377,809 (55 sales), semi-detached £351,310 (21), two-bed £291,885 (13) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 22.5% below the conservative value and 34.7% below the realistic one (measured from £170,000)) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £219,250 (lower quartile of 4 two-bed semi-detached sales), realistic £260,500 (median of the 4 closest two-bed semi-detached sales, ½–1 mile away), optimistic £313,250 (upper quartile) · local averages: all homes £377,809 (55 sales), semi-detached £351,310 (21), two-bed £291,885 (13) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 22.5% below the conservative value and 34.7% below the realistic one (measured from £170,000)) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Two-bed semi-detached house in Bocking, Braintree — asking £170,000–£190,000",
    "area": "Bocking, Braintree",
    "outcode": "CM7",
@@ -14546,8 +15766,8 @@ window.KEMEK_PIPELINE = {
     313250
    ],
    "value_label": "£219.25k–£313.25k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -14578,7 +15798,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-228",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £219,250 (lower quartile of 4 two-bed semi-detached sales), realistic £260,500 (median of the 4 closest two-bed semi-detached sales, ½–1 mile away), optimistic £313,250 (upper quartile) · local averages: all homes £377,809 (55 sales), semi-detached £351,310 (21), two-bed £291,885 (13) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 20.2% below the conservative value and 32.8% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £219,250 (lower quartile of 4 two-bed semi-detached sales), realistic £260,500 (median of the 4 closest two-bed semi-detached sales, ½–1 mile away), optimistic £313,250 (upper quartile) · local averages: all homes £377,809 (55 sales), semi-detached £351,310 (21), two-bed £291,885 (13) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 20.2% below the conservative value and 32.8% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Two-bed semi-detached house in Bocking, Braintree — offers over £175,000",
    "area": "Bocking, Braintree",
    "outcode": "CM7",
@@ -14598,8 +15818,8 @@ window.KEMEK_PIPELINE = {
     313250
    ],
    "value_label": "£219.25k–£313.25k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -14630,7 +15850,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-229",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £254,000 (lower quartile of 9 three-bed terraced sales), realistic £260,000 (median of the 3 closest three-bed terraced sales, within ¼ mile), optimistic £285,000 (upper quartile) · local averages: all homes £274,102 (93 sales), terraced £238,217 (23), three-bed £281,784 (37) · result HOLDS: the price is 33.1% below the conservative value and 34.6% below the realistic one (measured from £170,000) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £254,000 (lower quartile of 9 three-bed terraced sales), realistic £260,000 (median of the 3 closest three-bed terraced sales, within ¼ mile), optimistic £285,000 (upper quartile) · local averages: all homes £274,102 (93 sales), terraced £238,217 (23), three-bed £281,784 (37) · result HOLDS: the price is 33.1% below the conservative value and 34.6% below the realistic one (measured from £170,000) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Three-bed terraced house in Brightlingsea, Essex — asking £170,000–£180,000",
    "area": "Brightlingsea, Essex",
    "outcode": "CO7",
@@ -14650,8 +15870,8 @@ window.KEMEK_PIPELINE = {
     285000
    ],
    "value_label": "£254k–£285k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -14786,7 +16006,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-232",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £367,500 (lower quartile of 7 four-bed terraced sales), realistic £380,500 (median of the 7 closest four-bed terraced sales, ½–1 mile away), optimistic £465,000 (upper quartile) · local averages: all homes £346,413 (166 sales), terraced £321,860 (57), four-bed £434,620 (25) · result HOLDS: the price is 45.6% below the conservative value and 47.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £367,500 (lower quartile of 7 four-bed terraced sales), realistic £380,500 (median of the 7 closest four-bed terraced sales, ½–1 mile away), optimistic £465,000 (upper quartile) · local averages: all homes £346,413 (166 sales), terraced £321,860 (57), four-bed £434,620 (25) · result HOLDS: the price is 45.6% below the conservative value and 47.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Four-bed terraced house in Fullers Slade, Milton Keynes — offers over £200,000",
    "area": "Fullers Slade, Milton Keynes",
    "outcode": "MK11",
@@ -14806,8 +16026,8 @@ window.KEMEK_PIPELINE = {
     465000
    ],
    "value_label": "£367.5k–£465k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -14942,7 +16162,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-235",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £202,500 (lower quartile of 5 two-bed terraced sales), realistic £270,000 (median of the 5 closest two-bed terraced sales, ½–1 mile away), optimistic £294,000 (upper quartile) · local averages: all homes £307,765 (143 sales), terraced £281,960 (32), two-bed £237,411 (38) · result HOLDS: the price is 40.7% below the conservative value and 55.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £202,500 (lower quartile of 5 two-bed terraced sales), realistic £270,000 (median of the 5 closest two-bed terraced sales, ½–1 mile away), optimistic £294,000 (upper quartile) · local averages: all homes £307,765 (143 sales), terraced £281,960 (32), two-bed £237,411 (38) · result HOLDS: the price is 40.7% below the conservative value and 55.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Two-bed terraced house in Bletchley, Milton Keynes — guide £120,000",
    "area": "Bletchley, Milton Keynes",
    "outcode": "MK2",
@@ -14962,8 +16182,8 @@ window.KEMEK_PIPELINE = {
     294000
    ],
    "value_label": "£202.5k–£294k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -14994,7 +16214,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-236",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £253,125 (lower quartile of 4 two-bed terraced sales), realistic £282,000 (median of the 4 closest two-bed terraced sales, ½–1 mile away), optimistic £295,500 (upper quartile) · local averages: all homes £305,212 (148 sales), terraced £285,991 (33), two-bed £238,135 (38) · result HOLDS: the price is 36.8% below the conservative value and 43.3% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £253,125 (lower quartile of 4 two-bed terraced sales), realistic £282,000 (median of the 4 closest two-bed terraced sales, ½–1 mile away), optimistic £295,500 (upper quartile) · local averages: all homes £305,212 (148 sales), terraced £285,991 (33), two-bed £238,135 (38) · result HOLDS: the price is 36.8% below the conservative value and 43.3% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Two-bed terraced house in Bletchley, Milton Keynes — guide £160,000",
    "area": "Bletchley, Milton Keynes",
    "outcode": "MK2",
@@ -15014,8 +16234,8 @@ window.KEMEK_PIPELINE = {
     295500
    ],
    "value_label": "£253.125k–£295.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -15046,7 +16266,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-237",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £273,750 (lower quartile of 8 two-bed semi-detached sales), realistic £295,000 (median of the 8 closest two-bed semi-detached sales, ½–1 mile away), optimistic £317,750 (upper quartile) · local averages: all homes £310,579 (103 sales), semi-detached £326,600 (30), two-bed £222,207 (32) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 25.1% below the conservative value and 30.5% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £273,750 (lower quartile of 8 two-bed semi-detached sales), realistic £295,000 (median of the 8 closest two-bed semi-detached sales, ½–1 mile away), optimistic £317,750 (upper quartile) · local averages: all homes £310,579 (103 sales), semi-detached £326,600 (30), two-bed £222,207 (32) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 25.1% below the conservative value and 30.5% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Two-bed semi-detached house in Fenny Stratford, Milton Keynes — asking £205,000",
    "area": "Fenny Stratford, Milton Keynes",
    "outcode": "MK2",
@@ -15066,8 +16286,8 @@ window.KEMEK_PIPELINE = {
     317750
    ],
    "value_label": "£273.75k–£317.75k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -15150,7 +16370,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-240",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £343,500 (lower quartile of 3 four-bed terraced sales), realistic £390,000 (median of the 3 closest four-bed terraced sales, ½–1 mile away), optimistic £427,500 (upper quartile) · local averages: all homes £253,746 (99 sales), terraced £276,271 (41), four-bed £403,438 (8) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 24.3% below the conservative value and 33.3% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £343,500 (lower quartile of 3 four-bed terraced sales), realistic £390,000 (median of the 3 closest four-bed terraced sales, ½–1 mile away), optimistic £427,500 (upper quartile) · local averages: all homes £253,746 (99 sales), terraced £276,271 (41), four-bed £403,438 (8) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 24.3% below the conservative value and 33.3% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Four-bed terraced house in Fishermead, Milton Keynes — guide £260,000",
    "area": "Fishermead, Milton Keynes",
    "outcode": "MK6",
@@ -15170,8 +16390,8 @@ window.KEMEK_PIPELINE = {
     427500
    ],
    "value_label": "£343.5k–£427.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -15462,7 +16682,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-246",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £535,000 (lower quartile of 5 four-bed terraced sales), realistic £570,000 (median of the 5 closest four-bed terraced sales, ½–1 mile away), optimistic £895,000 (upper quartile) · local averages: all homes £450,428 (166 sales), terraced £430,953 (65), four-bed £740,967 (15) · result HOLDS: the price is 34.6% below the conservative value and 38.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £535,000 (lower quartile of 5 four-bed terraced sales), realistic £570,000 (median of the 5 closest four-bed terraced sales, ½–1 mile away), optimistic £895,000 (upper quartile) · local averages: all homes £450,428 (166 sales), terraced £430,953 (65), four-bed £740,967 (15) · result HOLDS: the price is 34.6% below the conservative value and 38.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Four-bed terraced house in Kings Hedges, Cambridge — asking £350,000",
    "area": "Kings Hedges, Cambridge",
    "outcode": "CB4",
@@ -15482,8 +16702,8 @@ window.KEMEK_PIPELINE = {
     895000
    ],
    "value_label": "£535k–£895k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -15514,7 +16734,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-247",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £429,000 (lower quartile of 7 three-bed terraced sales), realistic £641,500 (median of the 4 closest three-bed terraced sales, ¼–½ mile away), optimistic £710,000 (upper quartile) · local averages: all homes £593,557 (83 sales), terraced £667,423 (26), three-bed £520,313 (16) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 6.8% below the conservative value and 37.6% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £429,000 (lower quartile of 7 three-bed terraced sales), realistic £641,500 (median of the 4 closest three-bed terraced sales, ¼–½ mile away), optimistic £710,000 (upper quartile) · local averages: all homes £593,557 (83 sales), terraced £667,423 (26), three-bed £520,313 (16) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 6.8% below the conservative value and 37.6% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Three-bed terraced house in Trumpington, Cambridge — asking £400,000",
    "area": "Trumpington, Cambridge",
    "outcode": "CB2",
@@ -15534,8 +16754,8 @@ window.KEMEK_PIPELINE = {
     710000
    ],
    "value_label": "£429k–£710k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -15566,7 +16786,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-248",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £437,500 (lower quartile of 22 three-bed semi-detached sales), realistic £420,000 (median of the 3 closest three-bed semi-detached sales, ¼–½ mile away), optimistic £568,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £422,030 (131 sales), semi-detached £545,377 (34), three-bed £484,625 (52) · result HOLDS: the price is 33.7% below the conservative value and 31.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £437,500 (lower quartile of 22 three-bed semi-detached sales), realistic £420,000 (median of the 3 closest three-bed semi-detached sales, ¼–½ mile away), optimistic £568,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £422,030 (131 sales), semi-detached £545,377 (34), three-bed £484,625 (52) · result HOLDS: the price is 33.7% below the conservative value and 31.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Three-bed semi-detached house in Kings Hedges, Cambridge — asking £290,000",
    "area": "Kings Hedges, Cambridge",
    "outcode": "CB4",
@@ -15586,8 +16806,8 @@ window.KEMEK_PIPELINE = {
     568000
    ],
    "value_label": "£420k–£568k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -15618,7 +16838,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-249",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £475,000 (lower quartile of 23 three-bed semi-detached sales), realistic £475,000 (median of the 3 closest three-bed semi-detached sales, within ¼ mile), optimistic £564,000 (upper quartile) · local averages: all homes £403,772 (124 sales), semi-detached £526,233 (30), three-bed £480,852 (54) · result HOLDS: the price is 36.8% below the conservative value and 36.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £475,000 (lower quartile of 23 three-bed semi-detached sales), realistic £475,000 (median of the 3 closest three-bed semi-detached sales, within ¼ mile), optimistic £564,000 (upper quartile) · local averages: all homes £403,772 (124 sales), semi-detached £526,233 (30), three-bed £480,852 (54) · result HOLDS: the price is 36.8% below the conservative value and 36.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Three-bed semi-detached house in Cambridge — asking £300,000",
    "area": "Cambridge",
    "outcode": "CB4",
@@ -15638,8 +16858,8 @@ window.KEMEK_PIPELINE = {
     564000
    ],
    "value_label": "£475k–£564k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -16138,7 +17358,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-263",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £550,000 (lower quartile of 8 three-bed terraced sales), realistic £577,500 (median of the 5 closest three-bed terraced sales, ¼–½ mile away), optimistic £655,000 (upper quartile) · local averages: all homes £647,829 (143 sales), terraced £648,196 (23), three-bed £665,309 (34) · result HOLDS: the price is 54.5% below the conservative value and 56.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £550,000 (lower quartile of 8 three-bed terraced sales), realistic £577,500 (median of the 5 closest three-bed terraced sales, ¼–½ mile away), optimistic £655,000 (upper quartile) · local averages: all homes £647,829 (143 sales), terraced £648,196 (23), three-bed £665,309 (34) · result HOLDS: the price is 54.5% below the conservative value and 56.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Barnet, London — guide £250,000",
    "area": "Barnet, London",
    "outcode": "EN5",
@@ -16158,8 +17378,8 @@ window.KEMEK_PIPELINE = {
     655000
    ],
    "value_label": "£550k–£655k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -16242,7 +17462,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-266",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £490,000 (lower quartile of 5 four-bed terraced sales), realistic £500,000 (median of the 5 closest four-bed terraced sales, ½–1 mile away), optimistic £511,500 (upper quartile) · local averages: all homes £396,392 (148 sales), terraced £394,401 (78), four-bed £614,614 (11) · result HOLDS: the price is 38.8% below the conservative value and 40.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £490,000 (lower quartile of 5 four-bed terraced sales), realistic £500,000 (median of the 5 closest four-bed terraced sales, ½–1 mile away), optimistic £511,500 (upper quartile) · local averages: all homes £396,392 (148 sales), terraced £394,401 (78), four-bed £614,614 (11) · result HOLDS: the price is 38.8% below the conservative value and 40.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Four-bed terraced house in Harold Hill, London — offers over £300,000",
    "area": "Harold Hill, London",
    "outcode": "RM3",
@@ -16262,8 +17482,8 @@ window.KEMEK_PIPELINE = {
     511500
    ],
    "value_label": "£490k–£511.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -16294,7 +17514,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-267",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £500,000 (lower quartile of 39 two-bed terraced sales), realistic £581,750 (median of the 4 closest two-bed terraced sales, ¼–½ mile away), optimistic £700,000 (upper quartile) · local averages: all homes £612,934 (450 sales), terraced £771,679 (174), two-bed £497,752 (160) · result HOLDS: the price is 42.0% below the conservative value and 50.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £500,000 (lower quartile of 39 two-bed terraced sales), realistic £581,750 (median of the 4 closest two-bed terraced sales, ¼–½ mile away), optimistic £700,000 (upper quartile) · local averages: all homes £612,934 (450 sales), terraced £771,679 (174), two-bed £497,752 (160) · result HOLDS: the price is 42.0% below the conservative value and 50.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Two-bed terraced house in Leytonstone, London — guide £290,000",
    "area": "Leytonstone, London",
    "outcode": "E11",
@@ -16314,8 +17534,8 @@ window.KEMEK_PIPELINE = {
     700000
    ],
    "value_label": "£500k–£700k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -16346,7 +17566,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-268",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £423,750 (lower quartile of 4 two-bed semi-detached sales), realistic £477,500 (median of the 4 closest two-bed semi-detached sales, ½–1 mile away), optimistic £490,000 (upper quartile) · local averages: all homes £465,858 (129 sales), semi-detached £559,900 (43), two-bed £363,239 (44) · result HOLDS: the price is 46.9% below the conservative value and 52.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £423,750 (lower quartile of 4 two-bed semi-detached sales), realistic £477,500 (median of the 4 closest two-bed semi-detached sales, ½–1 mile away), optimistic £490,000 (upper quartile) · local averages: all homes £465,858 (129 sales), semi-detached £559,900 (43), two-bed £363,239 (44) · result HOLDS: the price is 46.9% below the conservative value and 52.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
    "headline": "Two-bed semi-detached house in Uxbridge, London — guide £225,000",
    "area": "Uxbridge, London",
    "outcode": "UB8",
@@ -16366,8 +17586,8 @@ window.KEMEK_PIPELINE = {
     490000
    ],
    "value_label": "£423.75k–£490k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -16398,7 +17618,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-270",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £500,000 (lower quartile of 17 three-bed semi-detached sales), realistic £565,000 (median of the 3 closest three-bed semi-detached sales, ¼–½ mile away), optimistic £600,000 (upper quartile) · local averages: all homes £478,999 (220 sales), semi-detached £625,964 (45), three-bed £470,269 (76) · result HOLDS: the price is 64.0% below the conservative value and 68.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £500,000 (lower quartile of 17 three-bed semi-detached sales), realistic £565,000 (median of the 3 closest three-bed semi-detached sales, ¼–½ mile away), optimistic £600,000 (upper quartile) · local averages: all homes £478,999 (220 sales), semi-detached £625,964 (45), three-bed £470,269 (76) · result HOLDS: the price is 64.0% below the conservative value and 68.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed semi-detached house in Grove Park, London — guide £180,000",
    "area": "Grove Park, London",
    "outcode": "SE12",
@@ -16418,8 +17638,8 @@ window.KEMEK_PIPELINE = {
     600000
    ],
    "value_label": "£500k–£600k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -16502,7 +17722,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-272",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £580,000 (lower quartile of 69 three-bed terraced sales), realistic £765,000 (median of the 3 closest three-bed terraced sales, within ¼ mile), optimistic £755,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £550,235 (509 sales), terraced £745,918 (181), three-bed £637,022 (112) · result HOLDS: the price is 48.3% below the conservative value and 60.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £580,000 (lower quartile of 69 three-bed terraced sales), realistic £765,000 (median of the 3 closest three-bed terraced sales, within ¼ mile), optimistic £755,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £550,235 (509 sales), terraced £745,918 (181), three-bed £637,022 (112) · result HOLDS: the price is 48.3% below the conservative value and 60.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Lewisham, London — guide £300,000",
    "area": "Lewisham, London",
    "outcode": "SE13",
@@ -16522,8 +17742,8 @@ window.KEMEK_PIPELINE = {
     765000
    ],
    "value_label": "£580k–£765k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -16554,7 +17774,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-273",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £496,250 (lower quartile of 18 four-bed semi-detached sales), realistic £590,000 (median of the 3 closest four-bed semi-detached sales, ¼–½ mile away), optimistic £641,000 (upper quartile) · local averages: all homes £476,302 (225 sales), semi-detached £502,482 (93), four-bed £671,211 (32) · result HOLDS: the price is 61.7% below the conservative value and 67.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £496,250 (lower quartile of 18 four-bed semi-detached sales), realistic £590,000 (median of the 3 closest four-bed semi-detached sales, ¼–½ mile away), optimistic £641,000 (upper quartile) · local averages: all homes £476,302 (225 sales), semi-detached £502,482 (93), four-bed £671,211 (32) · result HOLDS: the price is 61.7% below the conservative value and 67.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Four-bed semi-detached house in Orpington, London — guide £190,000",
    "area": "Orpington, London",
    "outcode": "BR5",
@@ -16574,8 +17794,8 @@ window.KEMEK_PIPELINE = {
     641000
    ],
    "value_label": "£496.25k–£641k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -17022,7 +18242,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-286",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £305,000 (lower quartile of 5 two-bed terraced sales), realistic £357,000 (median of the 5 closest two-bed terraced sales, ½–1 mile away), optimistic £375,000 (upper quartile) · local averages: all homes £414,235 (66 sales), terraced £399,420 (25), two-bed £318,750 (18) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 21.3% below the conservative value and 32.8% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £305,000 (lower quartile of 5 two-bed terraced sales), realistic £357,000 (median of the 5 closest two-bed terraced sales, ½–1 mile away), optimistic £375,000 (upper quartile) · local averages: all homes £414,235 (66 sales), terraced £399,420 (25), two-bed £318,750 (18) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 21.3% below the conservative value and 32.8% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Two-bed terraced house in Wennington, Rainham — starting figure £240,000",
    "area": "Wennington, Rainham",
    "outcode": "RM13",
@@ -17042,8 +18262,8 @@ window.KEMEK_PIPELINE = {
     375000
    ],
    "value_label": "£305k–£375k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -17074,7 +18294,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-288",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £405,000 (lower quartile of 45 three-bed terraced sales), realistic £402,500 (median of the 4 closest three-bed terraced sales, ¼–½ mile away), optimistic £465,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £389,337 (150 sales), terraced £425,798 (94), three-bed £444,342 (60) · result HOLDS: the price is 32.1% below the conservative value and 31.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £405,000 (lower quartile of 45 three-bed terraced sales), realistic £402,500 (median of the 4 closest three-bed terraced sales, ¼–½ mile away), optimistic £465,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £389,337 (150 sales), terraced £425,798 (94), three-bed £444,342 (60) · result HOLDS: the price is 32.1% below the conservative value and 31.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Three-bed terraced house in Edmonton, London — guide £275,000",
    "area": "Edmonton, London",
    "outcode": "N9",
@@ -17094,8 +18314,8 @@ window.KEMEK_PIPELINE = {
     465000
    ],
    "value_label": "£402.5k–£465k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -17126,7 +18346,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-289",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £438,500 (lower quartile of 20 three-bed semi-detached sales), realistic £430,000 (median of the 4 closest three-bed semi-detached sales, ¼–½ mile away), optimistic £515,750 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £414,676 (124 sales), semi-detached £505,923 (39), three-bed £446,869 (42) · result HOLDS: the price is 31.6% below the conservative value and 30.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £438,500 (lower quartile of 20 three-bed semi-detached sales), realistic £430,000 (median of the 4 closest three-bed semi-detached sales, ¼–½ mile away), optimistic £515,750 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £414,676 (124 sales), semi-detached £505,923 (39), three-bed £446,869 (42) · result HOLDS: the price is 31.6% below the conservative value and 30.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Three-bed semi-detached house in St Paul's Cray, London — offers over £300,000",
    "area": "St Paul's Cray, London",
    "outcode": "BR5",
@@ -17146,8 +18366,8 @@ window.KEMEK_PIPELINE = {
     515750
    ],
    "value_label": "£430k–£515.75k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -17178,7 +18398,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-291",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £358,000 (lower quartile of 16 four-bed terraced sales), realistic £315,000 (median of the 4 closest four-bed terraced sales, ¼–½ mile away), optimistic £452,500 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £374,829 (165 sales), terraced £408,716 (113), four-bed £406,222 (18) · result HOLDS: the price is 38.5% below the conservative value and 30.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £358,000 (lower quartile of 16 four-bed terraced sales), realistic £315,000 (median of the 4 closest four-bed terraced sales, ¼–½ mile away), optimistic £452,500 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £374,829 (165 sales), terraced £408,716 (113), four-bed £406,222 (18) · result HOLDS: the price is 38.5% below the conservative value and 30.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Four-bed terraced house in Abbey Wood, London — asking £220,000",
    "area": "Abbey Wood, London",
    "outcode": "SE2",
@@ -17198,8 +18418,8 @@ window.KEMEK_PIPELINE = {
     452500
    ],
    "value_label": "£315k–£452.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -17230,7 +18450,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-292",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £402,495 (lower quartile of 5 two-bed terraced sales), realistic £435,000 (median of the 3 closest two-bed terraced sales, within ¼ mile), optimistic £435,000 (upper quartile) · local averages: all homes £517,755 (53 sales), terraced £499,714 (14), two-bed £415,853 (17) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 25.5% below the conservative value and 31.0% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £402,495 (lower quartile of 5 two-bed terraced sales), realistic £435,000 (median of the 3 closest two-bed terraced sales, within ¼ mile), optimistic £435,000 (upper quartile) · local averages: all homes £517,755 (53 sales), terraced £499,714 (14), two-bed £415,853 (17) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 25.5% below the conservative value and 31.0% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Two-bed terraced house in Harefield, London — offers over £300,000",
    "area": "Harefield, London",
    "outcode": "UB9",
@@ -17250,8 +18470,8 @@ window.KEMEK_PIPELINE = {
     435000
    ],
    "value_label": "£402.495k–£435k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -17750,7 +18970,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-305",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £143,750 (lower quartile of 16 two-bed terraced sales), realistic £160,000 (median of the 4 closest two-bed terraced sales, ¼–½ mile away), optimistic £174,250 (upper quartile) · local averages: all homes £191,695 (88 sales), terraced £178,601 (63), two-bed £161,472 (18) · result HOLDS: the price is 49.2% below the conservative value and 54.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £143,750 (lower quartile of 16 two-bed terraced sales), realistic £160,000 (median of the 4 closest two-bed terraced sales, ¼–½ mile away), optimistic £174,250 (upper quartile) · local averages: all homes £191,695 (88 sales), terraced £178,601 (63), two-bed £161,472 (18) · result HOLDS: the price is 49.2% below the conservative value and 54.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Two-bed terraced house in Birmingham — guide £73,000",
    "area": "Birmingham",
    "outcode": "B18",
@@ -17770,8 +18990,8 @@ window.KEMEK_PIPELINE = {
     174250
    ],
    "value_label": "£143.75k–£174.25k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -17802,7 +19022,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-306",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £243,000 (lower quartile of 20 three-bed terraced sales), realistic £250,000 (median of the 4 closest three-bed terraced sales, ¼–½ mile away), optimistic £280,375 (upper quartile) · local averages: all homes £304,217 (137 sales), terraced £287,389 (57), three-bed £324,330 (50) · result HOLDS: the price is 38.3% below the conservative value and 40.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £243,000 (lower quartile of 20 three-bed terraced sales), realistic £250,000 (median of the 4 closest three-bed terraced sales, ¼–½ mile away), optimistic £280,375 (upper quartile) · local averages: all homes £304,217 (137 sales), terraced £287,389 (57), three-bed £324,330 (50) · result HOLDS: the price is 38.3% below the conservative value and 40.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Three-bed terraced house in Selly Oak, Birmingham — offers over £150,000",
    "area": "Selly Oak, Birmingham",
    "outcode": "B29",
@@ -17822,8 +19042,8 @@ window.KEMEK_PIPELINE = {
     280375
    ],
    "value_label": "£243k–£280.375k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -17854,7 +19074,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-307",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £231,000 (lower quartile of 51 three-bed terraced sales), realistic £276,000 (median of the 4 closest three-bed terraced sales, within ¼ mile), optimistic £314,000 (upper quartile) · local averages: all homes £318,937 (282 sales), terraced £271,615 (74), three-bed £306,267 (150) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 28.6% below the conservative value and 40.2% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £231,000 (lower quartile of 51 three-bed terraced sales), realistic £276,000 (median of the 4 closest three-bed terraced sales, within ¼ mile), optimistic £314,000 (upper quartile) · local averages: all homes £318,937 (282 sales), terraced £271,615 (74), three-bed £306,267 (150) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 28.6% below the conservative value and 40.2% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Three-bed terraced house in Hall Green, Birmingham — offers over £165,000",
    "area": "Hall Green, Birmingham",
    "outcode": "B28",
@@ -17874,8 +19094,8 @@ window.KEMEK_PIPELINE = {
     314000
    ],
    "value_label": "£231k–£314k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -17906,7 +19126,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-308",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £450,000 (lower quartile of 9 four-bed terraced sales), realistic £667,500 (median of the 3 closest four-bed terraced sales, within ¼ mile), optimistic £667,500 (upper quartile) · local averages: all homes £410,886 (190 sales), terraced £376,535 (71), four-bed £611,584 (29) · result HOLDS: the price is 42.2% below the conservative value and 61.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £450,000 (lower quartile of 9 four-bed terraced sales), realistic £667,500 (median of the 3 closest four-bed terraced sales, within ¼ mile), optimistic £667,500 (upper quartile) · local averages: all homes £410,886 (190 sales), terraced £376,535 (71), four-bed £611,584 (29) · result HOLDS: the price is 42.2% below the conservative value and 61.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Four-bed terraced house in Harborne, Birmingham — guide £260,000+",
    "area": "Harborne, Birmingham",
    "outcode": "B17",
@@ -17926,8 +19146,8 @@ window.KEMEK_PIPELINE = {
     667500
    ],
    "value_label": "£450k–£667.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -17958,7 +19178,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-309",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £244,500 (lower quartile of 35 three-bed semi-detached sales), realistic £300,000 (median of the 3 closest three-bed semi-detached sales, within ¼ mile), optimistic £320,000 (upper quartile) · local averages: all homes £268,008 (156 sales), semi-detached £282,928 (68), three-bed £280,033 (77) · result HOLDS: the price is 38.7% below the conservative value and 50.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £244,500 (lower quartile of 35 three-bed semi-detached sales), realistic £300,000 (median of the 3 closest three-bed semi-detached sales, within ¼ mile), optimistic £320,000 (upper quartile) · local averages: all homes £268,008 (156 sales), semi-detached £282,928 (68), three-bed £280,033 (77) · result HOLDS: the price is 38.7% below the conservative value and 50.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Three-bed semi-detached house in Birmingham — guide £150,000",
    "area": "Birmingham",
    "outcode": "B29",
@@ -17978,8 +19198,8 @@ window.KEMEK_PIPELINE = {
     320000
    ],
    "value_label": "£244.5k–£320k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -18010,7 +19230,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-310",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £262,500 (lower quartile of 18 three-bed terraced sales), realistic £330,000 (median of the 3 closest three-bed terraced sales, ¼–½ mile away), optimistic £373,213 (upper quartile) · local averages: all homes £366,963 (111 sales), terraced £332,093 (37), three-bed £354,435 (24) · result HOLDS: the price is 39.0% below the conservative value and 51.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £262,500 (lower quartile of 18 three-bed terraced sales), realistic £330,000 (median of the 3 closest three-bed terraced sales, ¼–½ mile away), optimistic £373,213 (upper quartile) · local averages: all homes £366,963 (111 sales), terraced £332,093 (37), three-bed £354,435 (24) · result HOLDS: the price is 39.0% below the conservative value and 51.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Three-bed terraced house in Birmingham — asking £160,000",
    "area": "Birmingham",
    "outcode": "B5",
@@ -18030,8 +19250,8 @@ window.KEMEK_PIPELINE = {
     373213
    ],
    "value_label": "£262.5k–£373.213k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -18530,7 +19750,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-320",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £200,000 (lower quartile of 58 three-bed terraced sales), realistic £237,500 (median of the 4 closest three-bed terraced sales, within ¼ mile), optimistic £255,750 (upper quartile) · local averages: all homes £230,877 (291 sales), terraced £220,420 (117), three-bed £257,256 (133) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 25.0% below the conservative value and 36.8% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £200,000 (lower quartile of 58 three-bed terraced sales), realistic £237,500 (median of the 4 closest three-bed terraced sales, within ¼ mile), optimistic £255,750 (upper quartile) · local averages: all homes £230,877 (291 sales), terraced £220,420 (117), three-bed £257,256 (133) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 25.0% below the conservative value and 36.8% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Three-bed terraced house in Erdington, Birmingham — guide £150,000",
    "area": "Erdington, Birmingham",
    "outcode": "B23",
@@ -18550,8 +19770,8 @@ window.KEMEK_PIPELINE = {
     255750
    ],
    "value_label": "£200k–£255.75k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -18582,7 +19802,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-321",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £202,500 (lower quartile of 43 three-bed terraced sales), realistic £217,000 (median of the 4 closest three-bed terraced sales, within ¼ mile), optimistic £269,000 (upper quartile) · local averages: all homes £240,732 (198 sales), terraced £228,508 (65), three-bed £251,438 (108) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 28.4% below the conservative value and 33.2% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £202,500 (lower quartile of 43 three-bed terraced sales), realistic £217,000 (median of the 4 closest three-bed terraced sales, within ¼ mile), optimistic £269,000 (upper quartile) · local averages: all homes £240,732 (198 sales), terraced £228,508 (65), three-bed £251,438 (108) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 28.4% below the conservative value and 33.2% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Three-bed terraced house in Kings Norton, Birmingham — guide £145,000",
    "area": "Kings Norton, Birmingham",
    "outcode": "B14",
@@ -18602,8 +19822,8 @@ window.KEMEK_PIPELINE = {
     269000
    ],
    "value_label": "£202.5k–£269k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -18634,7 +19854,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-322",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £240,000 (lower quartile of 15 three-bed semi-detached sales), realistic £267,500 (median of the 4 closest three-bed semi-detached sales, ¼–½ mile away), optimistic £316,000 (upper quartile) · local averages: all homes £295,432 (81 sales), semi-detached £322,526 (19), three-bed £290,271 (48) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 29.2% below the conservative value and 36.4% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £240,000 (lower quartile of 15 three-bed semi-detached sales), realistic £267,500 (median of the 4 closest three-bed semi-detached sales, ¼–½ mile away), optimistic £316,000 (upper quartile) · local averages: all homes £295,432 (81 sales), semi-detached £322,526 (19), three-bed £290,271 (48) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 29.2% below the conservative value and 36.4% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Three-bed semi-detached house in Bartley Green, Birmingham — asking £170,000",
    "area": "Bartley Green, Birmingham",
    "outcode": "B32",
@@ -18654,8 +19874,8 @@ window.KEMEK_PIPELINE = {
     316000
    ],
    "value_label": "£240k–£316k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -18686,7 +19906,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-323",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £199,000 (lower quartile of 47 three-bed terraced sales), realistic £226,000 (median of the 4 closest three-bed terraced sales, within ¼ mile), optimistic £240,000 (upper quartile) · local averages: all homes £254,235 (234 sales), terraced £228,462 (81), three-bed £257,197 (136) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 21.6% below the conservative value and 31.0% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £199,000 (lower quartile of 47 three-bed terraced sales), realistic £226,000 (median of the 4 closest three-bed terraced sales, within ¼ mile), optimistic £240,000 (upper quartile) · local averages: all homes £254,235 (234 sales), terraced £228,462 (81), three-bed £257,197 (136) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 21.6% below the conservative value and 31.0% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Three-bed terraced house in Kingstanding, Birmingham — offers over £156,000",
    "area": "Kingstanding, Birmingham",
    "outcode": "B44",
@@ -18706,8 +19926,8 @@ window.KEMEK_PIPELINE = {
     240000
    ],
    "value_label": "£199k–£240k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -18738,7 +19958,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-324",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £196,500 (lower quartile of 60 three-bed terraced sales), realistic £240,000 (median of the 4 closest three-bed terraced sales, within ¼ mile), optimistic £240,000 (upper quartile) · local averages: all homes £250,860 (284 sales), terraced £215,824 (95), three-bed £254,402 (171) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 16.0% below the conservative value and 31.2% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £196,500 (lower quartile of 60 three-bed terraced sales), realistic £240,000 (median of the 4 closest three-bed terraced sales, within ¼ mile), optimistic £240,000 (upper quartile) · local averages: all homes £250,860 (284 sales), terraced £215,824 (95), three-bed £254,402 (171) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 16.0% below the conservative value and 31.2% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Three-bed terraced house in Kingstanding, Birmingham — guide £165,000",
    "area": "Kingstanding, Birmingham",
    "outcode": "B44",
@@ -18758,8 +19978,8 @@ window.KEMEK_PIPELINE = {
     240000
    ],
    "value_label": "£196.5k–£240k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -18790,7 +20010,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-325",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £187,500 (lower quartile of 45 three-bed terraced sales), realistic £225,000 (median of the 4 closest three-bed terraced sales, within ¼ mile), optimistic £245,000 (upper quartile) · local averages: all homes £213,927 (163 sales), terraced £198,883 (105), three-bed £221,325 (53) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 25.3% below the conservative value and 37.8% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £187,500 (lower quartile of 45 three-bed terraced sales), realistic £225,000 (median of the 4 closest three-bed terraced sales, within ¼ mile), optimistic £245,000 (upper quartile) · local averages: all homes £213,927 (163 sales), terraced £198,883 (105), three-bed £221,325 (53) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 25.3% below the conservative value and 37.8% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Three-bed terraced house in Sparkhill, Birmingham — guide £140,000",
    "area": "Sparkhill, Birmingham",
    "outcode": "B11",
@@ -18810,8 +20030,8 @@ window.KEMEK_PIPELINE = {
     245000
    ],
    "value_label": "£187.5k–£245k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -18842,7 +20062,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-326",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £265,000 (lower quartile of 91 three-bed semi-detached sales), realistic £245,000 (median of the 3 closest three-bed semi-detached sales, within ¼ mile), optimistic £348,250 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £275,402 (323 sales), semi-detached £303,287 (158), three-bed £284,553 (164) · result HOLDS: the price is 39.6% below the conservative value and 34.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £265,000 (lower quartile of 91 three-bed semi-detached sales), realistic £245,000 (median of the 3 closest three-bed semi-detached sales, within ¼ mile), optimistic £348,250 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £275,402 (323 sales), semi-detached £303,287 (158), three-bed £284,553 (164) · result HOLDS: the price is 39.6% below the conservative value and 34.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Three-bed semi-detached house in Acocks Green, Birmingham — guide £160,000",
    "area": "Acocks Green, Birmingham",
    "outcode": "B27",
@@ -18862,8 +20082,8 @@ window.KEMEK_PIPELINE = {
     348250
    ],
    "value_label": "£245k–£348.25k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -18894,7 +20114,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-327",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £215,000 (lower quartile of 7 three-bed semi-detached sales), realistic £220,000 (median of the 3 closest three-bed semi-detached sales, ¼–½ mile away), optimistic £267,500 (upper quartile) · local averages: all homes £203,162 (96 sales), semi-detached £298,769 (13), three-bed £199,809 (34) · result HOLDS: the price is 32.6% below the conservative value and 34.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £215,000 (lower quartile of 7 three-bed semi-detached sales), realistic £220,000 (median of the 3 closest three-bed semi-detached sales, ¼–½ mile away), optimistic £267,500 (upper quartile) · local averages: all homes £203,162 (96 sales), semi-detached £298,769 (13), three-bed £199,809 (34) · result HOLDS: the price is 32.6% below the conservative value and 34.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Three-bed semi-detached house in Hockley, Birmingham — guide £145,000",
    "area": "Hockley, Birmingham",
    "outcode": "B18",
@@ -18914,8 +20134,8 @@ window.KEMEK_PIPELINE = {
     267500
    ],
    "value_label": "£215k–£267.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -18946,7 +20166,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-328",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £231,500 (lower quartile of 44 three-bed terraced sales), realistic £239,000 (median of the 3 closest three-bed terraced sales, within ¼ mile), optimistic £342,625 (upper quartile) · local averages: all homes £326,889 (279 sales), terraced £284,130 (69), three-bed £313,308 (140) · result HOLDS: the price is 30.9% below the conservative value and 33.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £231,500 (lower quartile of 44 three-bed terraced sales), realistic £239,000 (median of the 3 closest three-bed terraced sales, within ¼ mile), optimistic £342,625 (upper quartile) · local averages: all homes £326,889 (279 sales), terraced £284,130 (69), three-bed £313,308 (140) · result HOLDS: the price is 30.9% below the conservative value and 33.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Three-bed terraced house in Hall Green, Birmingham — guide £160,000",
    "area": "Hall Green, Birmingham",
    "outcode": "B28",
@@ -18966,8 +20186,8 @@ window.KEMEK_PIPELINE = {
     342625
    ],
    "value_label": "£231.5k–£342.625k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -18998,7 +20218,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-329",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £194,000 (lower quartile of 49 three-bed terraced sales), realistic £255,000 (median of the 3 closest three-bed terraced sales, within ¼ mile), optimistic £240,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £225,380 (171 sales), terraced £211,804 (73), three-bed £236,719 (100) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 12.4% below the conservative value and 33.3% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £194,000 (lower quartile of 49 three-bed terraced sales), realistic £255,000 (median of the 3 closest three-bed terraced sales, within ¼ mile), optimistic £240,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £225,380 (171 sales), terraced £211,804 (73), three-bed £236,719 (100) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 12.4% below the conservative value and 33.3% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Three-bed terraced house in West Heath, Birmingham — guide £170,000",
    "area": "West Heath, Birmingham",
    "outcode": "B31",
@@ -19018,8 +20238,8 @@ window.KEMEK_PIPELINE = {
     255000
    ],
    "value_label": "£194k–£255k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -19050,7 +20270,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-330",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £220,000 (lower quartile of 84 three-bed semi-detached sales), realistic £210,000 (median of the 3 closest three-bed semi-detached sales, within ¼ mile), optimistic £270,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £248,359 (197 sales), semi-detached £246,342 (112), three-bed £246,126 (137) · result HOLDS: the price is 34.1% below the conservative value and 31.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £220,000 (lower quartile of 84 three-bed semi-detached sales), realistic £210,000 (median of the 3 closest three-bed semi-detached sales, within ¼ mile), optimistic £270,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages: all homes £248,359 (197 sales), semi-detached £246,342 (112), three-bed £246,126 (137) · result HOLDS: the price is 34.1% below the conservative value and 31.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Three-bed semi-detached house in Great Barr, Birmingham — guide £145,000",
    "area": "Great Barr, Birmingham",
    "outcode": "B42",
@@ -19070,8 +20290,8 @@ window.KEMEK_PIPELINE = {
     270000
    ],
    "value_label": "£210k–£270k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -19102,7 +20322,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-331",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £200,625 (lower quartile of 12 two-bed semi-detached sales), realistic £220,000 (median of the 3 closest two-bed semi-detached sales, ¼–½ mile away), optimistic £234,000 (upper quartile) · local averages: all homes £237,120 (224 sales), semi-detached £256,665 (97), two-bed £193,167 (60) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 25.2% below the conservative value and 31.8% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £200,625 (lower quartile of 12 two-bed semi-detached sales), realistic £220,000 (median of the 3 closest two-bed semi-detached sales, ¼–½ mile away), optimistic £234,000 (upper quartile) · local averages: all homes £237,120 (224 sales), semi-detached £256,665 (97), two-bed £193,167 (60) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 25.2% below the conservative value and 31.8% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Two-bed semi-detached house in Northfield, Birmingham — guide £150,000",
    "area": "Northfield, Birmingham",
    "outcode": "B31",
@@ -19122,8 +20342,8 @@ window.KEMEK_PIPELINE = {
     234000
    ],
    "value_label": "£200.625k–£234k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -19154,7 +20374,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-332",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £190,000 (lower quartile of 56 three-bed terraced sales), realistic £215,000 (median of the 3 closest three-bed terraced sales, within ¼ mile), optimistic £242,000 (upper quartile) · local averages: all homes £223,397 (181 sales), terraced £203,878 (112), three-bed £239,019 (86) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 21.1% below the conservative value and 30.2% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £190,000 (lower quartile of 56 three-bed terraced sales), realistic £215,000 (median of the 3 closest three-bed terraced sales, within ¼ mile), optimistic £242,000 (upper quartile) · local averages: all homes £223,397 (181 sales), terraced £203,878 (112), three-bed £239,019 (86) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 21.1% below the conservative value and 30.2% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
    "headline": "Three-bed terraced house in Tyseley, Birmingham — asking £150,000",
    "area": "Tyseley, Birmingham",
    "outcode": "B11",
@@ -19174,8 +20394,8 @@ window.KEMEK_PIPELINE = {
     242000
    ],
    "value_label": "£190k–£242k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -19206,7 +20426,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-341",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £203,125 (lower quartile of 50 two-bed semi-detached sales), realistic £208,000 (median of the 3 closest two-bed semi-detached sales, within ¼ mile), optimistic £241,875 (upper quartile) · local averages: all homes £245,581 (278 sales), semi-detached £245,685 (104), two-bed £206,881 (124) · result HOLDS: the price is 31.1% below the conservative value and 32.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £203,125 (lower quartile of 50 two-bed semi-detached sales), realistic £208,000 (median of the 3 closest two-bed semi-detached sales, within ¼ mile), optimistic £241,875 (upper quartile) · local averages: all homes £245,581 (278 sales), semi-detached £245,685 (104), two-bed £206,881 (124) · result HOLDS: the price is 31.1% below the conservative value and 32.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · a starting figure, not a price",
    "headline": "Two-bed semi-detached house in Clacton-on-Sea, Essex — starting figure £140,000",
    "area": "Clacton-on-Sea, Essex",
    "outcode": "CO15",
@@ -19226,8 +20446,8 @@ window.KEMEK_PIPELINE = {
     241875
    ],
    "value_label": "£203.125k–£241.875k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -19259,7 +20479,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-342",
    "deal_room": "deal-room/kem-342.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 19 sales (½–1 mile), median £120,500 · conservative £93,000 (lower quartile of 19 three-bed terraced sales within 1 mile), realistic £120,500 (median of the 19 closest, ½–1 mile away), optimistic £147,500 (upper quartile) · local averages within 1 mile: all homes £156,607 (182 sales), terraced £104,739 (58), three-bed £167,569 (76) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 25.8% below the conservative value and 42.7% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 19 sales (½–1 mile), median £120,500 · conservative £93,000 (lower quartile of 19 three-bed terraced sales within 1 mile), realistic £120,500 (median of the 19 closest, ½–1 mile away), optimistic £147,500 (upper quartile) · local averages within 1 mile: all homes £156,607 (182 sales), terraced £104,739 (58), three-bed £167,569 (76) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 25.8% below the conservative value and 42.7% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £93,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Darlington — guide £69,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -19274,12 +20494,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£69,000 guide (a starting figure)",
    "value": [
-    93000,
+    105500,
     120500,
     147500
    ],
-   "value_label": "£93k–£147.5k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£105.5k–£147.5k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -19312,7 +20532,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-343",
    "deal_room": "deal-room/kem-343.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 12 sales (½–1 mile), median £242,500 · conservative £180,000 (lower quartile of 12 four-bed terraced sales within 1 mile), realistic £242,500 (median of the 12 closest, ½–1 mile away), optimistic £340,500 (upper quartile) · local averages within 1 mile: all homes £150,273 (278 sales), terraced £129,070 (110), four-bed £284,096 (26) · result HOLDS: the price is 44.5% below the conservative value and 58.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 12 sales (½–1 mile), median £242,500 · conservative £180,000 (lower quartile of 12 four-bed terraced sales within 1 mile), realistic £242,500 (median of the 12 closest, ½–1 mile away), optimistic £340,500 (upper quartile) · local averages within 1 mile: all homes £150,273 (278 sales), terraced £129,070 (110), four-bed £284,096 (26) · result HOLDS: the price is 44.5% below the conservative value and 58.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £180,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Four-bed terraced house in Darlington — asking £99,950",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -19327,12 +20547,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£99,950 asking price",
    "value": [
-    180000,
+    227500,
     242500,
     340500
    ],
-   "value_label": "£180k–£340.5k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£227.5k–£340.5k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -19365,7 +20585,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-344",
    "deal_room": "deal-room/kem-344.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 10 sales (≤ ¼ mile), median £161,000 · conservative £115,625 (lower quartile of 35 three-bed terraced sales within 1 mile), realistic £161,000 (median of the 10 closest, within ¼ mile), optimistic £172,500 (upper quartile) · local averages within 1 mile: all homes £174,387 (288 sales), terraced £133,706 (120), three-bed £183,695 (103) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 17.8% below the conservative value and 41.0% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price",
+   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 10 sales (≤ ¼ mile), median £161,000 · conservative £115,625 (lower quartile of 35 three-bed terraced sales within 1 mile), realistic £161,000 (median of the 10 closest, within ¼ mile), optimistic £172,500 (upper quartile) · local averages within 1 mile: all homes £174,387 (288 sales), terraced £133,706 (120), three-bed £183,695 (103) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 17.8% below the conservative value and 41.0% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £115,625), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Darlington — asking £95,000",
    "area": "Darlington, County Durham",
    "outcode": "DL3",
@@ -19380,12 +20600,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£95,000 asking price",
    "value": [
-    115625,
+    146000,
     161000,
     172500
    ],
-   "value_label": "£115.625k–£172.5k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£146k–£172.5k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -19418,7 +20638,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-345",
    "deal_room": "deal-room/kem-345.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (½–1 mile), median £225,000 · conservative £191,000 (lower quartile of 7 four-bed semi-detached sales within 1 mile), realistic £225,000 (median of the 7 closest, ½–1 mile away), optimistic £327,500 (upper quartile) · local averages within 1 mile: all homes £168,281 (208 sales), semi-detached £181,239 (88), four-bed £283,727 (22) · result HOLDS: the price is 37.2% below the conservative value and 46.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers over this figure are invited, as marketed: not a sold price · currently a house in multiple occupation with tenants, priced on investment terms (reported) · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (½–1 mile), median £225,000 · conservative £191,000 (lower quartile of 7 four-bed semi-detached sales within 1 mile), realistic £225,000 (median of the 7 closest, ½–1 mile away), optimistic £327,500 (upper quartile) · local averages within 1 mile: all homes £168,281 (208 sales), semi-detached £181,239 (88), four-bed £283,727 (22) · result HOLDS: the price is 37.2% below the conservative value and 46.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers over this figure are invited, as marketed: not a sold price · currently a house in multiple occupation with tenants, priced on investment terms (reported) · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £191,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Four-bed semi-detached house in Darlington — offers over £120,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -19433,13 +20653,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers over £120,000",
    "value": [
-    191000,
+    210000,
     225000,
     327500
    ],
-   "value_label": "£191k–£327.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£210k–£327.5k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -19471,7 +20691,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-346",
    "deal_room": "deal-room/kem-346.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (¼–½ mile), median £155,000 · conservative £104,000 (lower quartile of 34 three-bed terraced sales within 1 mile), realistic £155,000 (median of the 7 closest, ¼–½ mile away), optimistic £167,250 (upper quartile) · local averages within 1 mile: all homes £140,124 (225 sales), terraced £107,183 (87), three-bed £156,005 (87) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 23.1% below the conservative value and 48.4% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (¼–½ mile), median £155,000 · conservative £104,000 (lower quartile of 34 three-bed terraced sales within 1 mile), realistic £155,000 (median of the 7 closest, ¼–½ mile away), optimistic £167,250 (upper quartile) · local averages within 1 mile: all homes £140,124 (225 sales), terraced £107,183 (87), three-bed £156,005 (87) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 23.1% below the conservative value and 48.4% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £104,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Darlington — offers over £80,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -19486,12 +20706,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers over £80,000",
    "value": [
-    104000,
+    140000,
     155000,
     167250
    ],
-   "value_label": "£104k–£167.25k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£140k–£167.25k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -19524,7 +20744,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-347",
    "deal_room": "deal-room/kem-347.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (¼–½ mile), median £158,000 · conservative £154,750 (lower quartile of 12 three-bed terraced sales within 1 mile), realistic £158,000 (median of the 5 closest, ¼–½ mile away), optimistic £173,500 (upper quartile) · local averages within 1 mile: all homes £164,670 (139 sales), terraced £138,851 (26), three-bed £171,778 (63) · result HOLDS: the price is 51.5% below the conservative value and 52.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · sold with a tenancy as part of a portfolio (reported) · possible non-standard construction: check mortgageability · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (¼–½ mile), median £158,000 · conservative £154,750 (lower quartile of 12 three-bed terraced sales within 1 mile), realistic £158,000 (median of the 5 closest, ¼–½ mile away), optimistic £173,500 (upper quartile) · local averages within 1 mile: all homes £164,670 (139 sales), terraced £138,851 (26), three-bed £171,778 (63) · result HOLDS: the price is 51.5% below the conservative value and 52.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · sold with a tenancy as part of a portfolio (reported) · possible non-standard construction: check mortgageability · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £154,750), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Darlington — asking £75,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -19539,12 +20759,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£75,000 asking price",
    "value": [
-    154750,
+    143000,
     158000,
     173500
    ],
-   "value_label": "£154.75k–£173.5k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£143k–£173.5k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -19577,7 +20797,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-348",
    "deal_room": "deal-room/kem-348.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £116,250 · conservative £107,000 (lower quartile of 39 three-bed terraced sales within 1 mile), realistic £116,250 (median of the 5 closest, within ¼ mile), optimistic £171,000 (upper quartile) · local averages within 1 mile: all homes £145,144 (267 sales), terraced £111,013 (130), three-bed £163,999 (101) · result HOLDS: the price is 36.4% below the conservative value and 41.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £116,250 · conservative £107,000 (lower quartile of 39 three-bed terraced sales within 1 mile), realistic £116,250 (median of the 5 closest, within ¼ mile), optimistic £171,000 (upper quartile) · local averages within 1 mile: all homes £145,144 (267 sales), terraced £111,013 (130), three-bed £163,999 (101) · result HOLDS: the price is 36.4% below the conservative value and 41.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £107,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Darlington — asking £68,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -19592,12 +20812,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£68,000 asking price",
    "value": [
-    107000,
+    101250,
     116250,
     171000
    ],
-   "value_label": "£107k–£171k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£101.25k–£171k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -19630,7 +20850,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-349",
    "deal_room": "deal-room/kem-349.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (¼–½ mile), median £222,500 · conservative £211,875 (lower quartile of 10 three-bed detached sales within 1 mile), realistic £222,500 (median of the 4 closest, ¼–½ mile away), optimistic £241,750 (upper quartile) · local averages within 1 mile: all homes £161,709 (161 sales), detached £268,121 (31), three-bed £170,977 (70) · result HOLDS: the price is 43.4% below the conservative value and 46.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (¼–½ mile), median £222,500 · conservative £211,875 (lower quartile of 10 three-bed detached sales within 1 mile), realistic £222,500 (median of the 4 closest, ¼–½ mile away), optimistic £241,750 (upper quartile) · local averages within 1 mile: all homes £161,709 (161 sales), detached £268,121 (31), three-bed £170,977 (70) · result HOLDS: the price is 43.4% below the conservative value and 46.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £211,875), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed detached house in Darlington — guide £120,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -19645,13 +20865,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£120,000 guide (a starting figure)",
    "value": [
-    211875,
+    207500,
     222500,
     241750
    ],
-   "value_label": "£211.875k–£241.75k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£207.5k–£241.75k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -19683,7 +20903,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-350",
    "deal_room": "deal-room/kem-350.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £160,750 · conservative £109,250 (lower quartile of 32 three-bed terraced sales within 1 mile), realistic £160,750 (median of the 4 closest, within ¼ mile), optimistic £165,000 (upper quartile) · local averages within 1 mile: all homes £140,804 (215 sales), terraced £113,831 (73), three-bed £153,178 (91) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 22.2% below the conservative value and 47.1% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers around this figure are invited, as marketed: not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £160,750 · conservative £109,250 (lower quartile of 32 three-bed terraced sales within 1 mile), realistic £160,750 (median of the 4 closest, within ¼ mile), optimistic £165,000 (upper quartile) · local averages within 1 mile: all homes £140,804 (215 sales), terraced £113,831 (73), three-bed £153,178 (91) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 22.2% below the conservative value and 47.1% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers around this figure are invited, as marketed: not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £109,250), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Darlington — offers around £85,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -19698,13 +20918,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers around £85,000",
    "value": [
-    109250,
+    145750,
     160750,
     165000
    ],
-   "value_label": "£109.25k–£165k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£145.75k–£165k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -19736,7 +20956,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-351",
    "deal_room": "deal-room/kem-351.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £96,000 · conservative £94,500 (lower quartile of 8 three-bed terraced sales within 1 mile), realistic £96,000 (median of the 3 closest, within ¼ mile), optimistic £155,000 (upper quartile) · local averages within 1 mile: all homes £176,162 (115 sales), terraced £125,875 (19), three-bed £176,667 (51) · result HOLDS: the price is 52.4% below the conservative value and 53.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £96,000 · conservative £94,500 (lower quartile of 8 three-bed terraced sales within 1 mile), realistic £96,000 (median of the 3 closest, within ¼ mile), optimistic £155,000 (upper quartile) · local averages within 1 mile: all homes £176,162 (115 sales), terraced £125,875 (19), three-bed £176,667 (51) · result HOLDS: the price is 52.4% below the conservative value and 53.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £94,500), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Darlington — closing 8 Dec, guide £45,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -19751,13 +20971,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£45,000 guide (a starting figure) · closing 8 Dec 2026",
    "value": [
-    94500,
+    81000,
     96000,
     155000
    ],
-   "value_label": "£94.5k–£155k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£81k–£155k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-08",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -19791,7 +21011,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-352",
    "deal_room": "deal-room/kem-352.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £235,000 · conservative £217,000 (lower quartile of 13 four-bed terraced sales within 1 mile), realistic £235,000 (median of the 3 closest, within ¼ mile), optimistic £340,000 (upper quartile) · local averages within 1 mile: all homes £164,454 (321 sales), terraced £128,395 (159), four-bed £308,273 (34) · result HOLDS: the price is 42.4% below the conservative value and 46.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · the postcode district (DL3) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £235,000 · conservative £217,000 (lower quartile of 13 four-bed terraced sales within 1 mile), realistic £235,000 (median of the 3 closest, within ¼ mile), optimistic £340,000 (upper quartile) · local averages within 1 mile: all homes £164,454 (321 sales), terraced £128,395 (159), four-bed £308,273 (34) · result HOLDS: the price is 42.4% below the conservative value and 46.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · the postcode district (DL3) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £217,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Four-bed terraced house in Darlington — guide £125,000",
    "area": "Darlington, County Durham",
    "outcode": "DL3",
@@ -19806,13 +21026,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£125,000 guide (a starting figure)",
    "value": [
-    217000,
+    220000,
     235000,
     340000
    ],
-   "value_label": "£217k–£340k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£220k–£340k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -19844,7 +21064,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-353",
    "deal_room": "deal-room/kem-353.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £158,000 · conservative £144,375 (lower quartile of 28 two-bed semi-detached sales within 1 mile), realistic £158,000 (median of the 3 closest, within ¼ mile), optimistic £170,000 (upper quartile) · local averages within 1 mile: all homes £201,751 (300 sales), semi-detached £203,952 (124), two-bed £132,809 (92) · result HOLDS: the price is 37.7% below the conservative value and 43.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers over this figure are invited, as marketed: not a sold price · a sitting tenant pays £500 a month (reported) · it has been on the market since at least May 2025 · the postcode district (DL3) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £158,000 · conservative £144,375 (lower quartile of 28 two-bed semi-detached sales within 1 mile), realistic £158,000 (median of the 3 closest, within ¼ mile), optimistic £170,000 (upper quartile) · local averages within 1 mile: all homes £201,751 (300 sales), semi-detached £203,952 (124), two-bed £132,809 (92) · result HOLDS: the price is 37.7% below the conservative value and 43.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers over this figure are invited, as marketed: not a sold price · a sitting tenant pays £500 a month (reported) · it has been on the market since at least May 2025 · the postcode district (DL3) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £144,375), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed semi-detached house in Darlington — offers over £90,000",
    "area": "Darlington, County Durham",
    "outcode": "DL3",
@@ -19859,13 +21079,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers over £90,000",
    "value": [
-    144375,
+    143000,
     158000,
     170000
    ],
-   "value_label": "£144.375k–£170k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£143k–£170k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -19897,7 +21117,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-354",
    "deal_room": "deal-room/kem-354.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £96,000 · conservative £94,500 (lower quartile of 8 three-bed terraced sales within 1 mile), realistic £96,000 (median of the 3 closest, within ¼ mile), optimistic £155,000 (upper quartile) · local averages within 1 mile: all homes £176,162 (115 sales), terraced £125,875 (19), three-bed £176,667 (51) · result HOLDS: the price is 41.8% below the conservative value and 42.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £96,000 · conservative £94,500 (lower quartile of 8 three-bed terraced sales within 1 mile), realistic £96,000 (median of the 3 closest, within ¼ mile), optimistic £155,000 (upper quartile) · local averages within 1 mile: all homes £176,162 (115 sales), terraced £125,875 (19), three-bed £176,667 (51) · result HOLDS: the price is 41.8% below the conservative value and 42.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £94,500), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Darlington — closing 8 Dec, guide £55,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -19912,13 +21132,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£55,000 guide (a starting figure) · closing 8 Dec 2026",
    "value": [
-    94500,
+    81000,
     96000,
     155000
    ],
-   "value_label": "£94.5k–£155k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£81k–£155k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-08",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -19952,7 +21172,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-355",
    "deal_room": "deal-room/kem-355.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 14 sales (¼–½ mile), median £127,500 · conservative £104,000 (lower quartile of 38 three-bed terraced sales within 1 mile), realistic £127,500 (median of the 14 closest, ¼–½ mile away), optimistic £155,750 (upper quartile) · local averages within 1 mile: all homes £152,153 (299 sales), terraced £124,268 (133), three-bed £164,286 (88) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 23.1% below the conservative value and 37.3% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 14 sales (¼–½ mile), median £127,500 · conservative £104,000 (lower quartile of 38 three-bed terraced sales within 1 mile), realistic £127,500 (median of the 14 closest, ¼–½ mile away), optimistic £155,750 (upper quartile) · local averages within 1 mile: all homes £152,153 (299 sales), terraced £124,268 (133), three-bed £164,286 (88) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 23.1% below the conservative value and 37.3% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £104,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Darlington — asking £80,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -19967,12 +21187,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£80,000 asking price",
    "value": [
-    104000,
+    112500,
     127500,
     155750
    ],
-   "value_label": "£104k–£155.75k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£112.5k–£155.75k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -20005,7 +21225,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-356",
    "deal_room": "deal-room/kem-356.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 11 sales (¼–½ mile), median £180,000 · conservative £155,250 (lower quartile of 55 three-bed semi-detached sales within 1 mile), realistic £180,000 (median of the 11 closest, ¼–½ mile away), optimistic £188,750 (upper quartile) · local averages within 1 mile: all homes £147,199 (259 sales), semi-detached £171,154 (97), three-bed £163,714 (101) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 22.7% below the conservative value and 33.3% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · the postcode district (DL3) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 11 sales (¼–½ mile), median £180,000 · conservative £155,250 (lower quartile of 55 three-bed semi-detached sales within 1 mile), realistic £180,000 (median of the 11 closest, ¼–½ mile away), optimistic £188,750 (upper quartile) · local averages within 1 mile: all homes £147,199 (259 sales), semi-detached £171,154 (97), three-bed £163,714 (101) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 22.7% below the conservative value and 33.3% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · the postcode district (DL3) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £155,250), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed semi-detached house in Darlington — asking £120,000",
    "area": "Darlington, County Durham",
    "outcode": "DL3",
@@ -20020,12 +21240,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£120,000 asking price",
    "value": [
-    155250,
+    165000,
     180000,
     188750
    ],
-   "value_label": "£155.25k–£188.75k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£165k–£188.75k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -20058,7 +21278,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-357",
    "deal_room": "deal-room/kem-357.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 11 sales (¼–½ mile), median £141,500 · conservative £111,500 (lower quartile of 30 three-bed terraced sales within 1 mile), realistic £141,500 (median of the 11 closest, ¼–½ mile away), optimistic £161,500 (upper quartile) · local averages within 1 mile: all homes £142,136 (224 sales), terraced £118,719 (68), three-bed £154,914 (97) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 19.3% below the conservative value and 36.4% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 11 sales (¼–½ mile), median £141,500 · conservative £111,500 (lower quartile of 30 three-bed terraced sales within 1 mile), realistic £141,500 (median of the 11 closest, ¼–½ mile away), optimistic £161,500 (upper quartile) · local averages within 1 mile: all homes £142,136 (224 sales), terraced £118,719 (68), three-bed £154,914 (97) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 19.3% below the conservative value and 36.4% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £111,500), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Darlington — offers over £90,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -20073,12 +21293,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers over £90,000",
    "value": [
-    111500,
+    126500,
     141500,
     161500
    ],
-   "value_label": "£111.5k–£161.5k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£126.5k–£161.5k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -20111,7 +21331,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-358",
    "deal_room": "deal-room/kem-358.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (¼–½ mile), median £114,500 · conservative £105,000 (lower quartile of 43 three-bed terraced sales within 1 mile), realistic £114,500 (median of the 8 closest, ¼–½ mile away), optimistic £171,000 (upper quartile) · local averages within 1 mile: all homes £145,938 (306 sales), terraced £120,853 (158), three-bed £157,558 (81) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 28.6% below the conservative value and 34.5% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (¼–½ mile), median £114,500 · conservative £105,000 (lower quartile of 43 three-bed terraced sales within 1 mile), realistic £114,500 (median of the 8 closest, ¼–½ mile away), optimistic £171,000 (upper quartile) · local averages within 1 mile: all homes £145,938 (306 sales), terraced £120,853 (158), three-bed £157,558 (81) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 28.6% below the conservative value and 34.5% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £105,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Darlington — asking £75,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -20126,12 +21346,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£75,000 asking price",
    "value": [
-    105000,
+    99500,
     114500,
     171000
    ],
-   "value_label": "£105k–£171k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£99.5k–£171k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -20164,7 +21384,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-359",
    "deal_room": "deal-room/kem-359.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (≤ ¼ mile), median £124,950 · conservative £115,313 (lower quartile of 38 three-bed terraced sales within 1 mile), realistic £124,950 (median of the 7 closest, within ¼ mile), optimistic £172,750 (upper quartile) · local averages within 1 mile: all homes £155,784 (284 sales), terraced £124,844 (139), three-bed £165,722 (95) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 26.3% below the conservative value and 32.0% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · offers around this figure are invited, as marketed: not a sold price · the postcode district (DL3) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (≤ ¼ mile), median £124,950 · conservative £115,313 (lower quartile of 38 three-bed terraced sales within 1 mile), realistic £124,950 (median of the 7 closest, within ¼ mile), optimistic £172,750 (upper quartile) · local averages within 1 mile: all homes £155,784 (284 sales), terraced £124,844 (139), three-bed £165,722 (95) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 26.3% below the conservative value and 32.0% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · offers around this figure are invited, as marketed: not a sold price · the postcode district (DL3) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £115,313), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Darlington — offers around £85,000",
    "area": "Darlington, County Durham",
    "outcode": "DL3",
@@ -20179,12 +21399,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers around £85,000",
    "value": [
-    115313,
+    109950,
     124950,
     172750
    ],
-   "value_label": "£115.313k–£172.75k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£109.95k–£172.75k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -20217,7 +21437,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-360",
    "deal_room": "deal-room/kem-360.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (≤ ¼ mile), median £142,000 · conservative £106,000 (lower quartile of 36 three-bed terraced sales within 1 mile), realistic £142,000 (median of the 7 closest, within ¼ mile), optimistic £159,333 (upper quartile) · local averages within 1 mile: all homes £140,597 (261 sales), terraced £125,496 (98), three-bed £152,719 (99) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 15.1% below the conservative value and 36.6% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (≤ ¼ mile), median £142,000 · conservative £106,000 (lower quartile of 36 three-bed terraced sales within 1 mile), realistic £142,000 (median of the 7 closest, within ¼ mile), optimistic £159,333 (upper quartile) · local averages within 1 mile: all homes £140,597 (261 sales), terraced £125,496 (98), three-bed £152,719 (99) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 15.1% below the conservative value and 36.6% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £106,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Darlington — asking £90,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -20232,12 +21452,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£90,000 asking price",
    "value": [
-    106000,
+    127000,
     142000,
     159333
    ],
-   "value_label": "£106k–£159.333k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£127k–£159.333k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -20270,7 +21490,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-361",
    "deal_room": "deal-room/kem-361.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (≤ ¼ mile), median £146,250 · conservative £150,000 (lower quartile of 41 three-bed semi-detached sales within 1 mile), realistic £146,250 (median of the 6 closest, within ¼ mile), optimistic £180,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £157,655 (191 sales), semi-detached £159,403 (93), three-bed £166,743 (76) · result HOLDS: the price is 40.0% below the conservative value and 38.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (≤ ¼ mile), median £146,250 · conservative £150,000 (lower quartile of 41 three-bed semi-detached sales within 1 mile), realistic £146,250 (median of the 6 closest, within ¼ mile), optimistic £180,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £157,655 (191 sales), semi-detached £159,403 (93), three-bed £166,743 (76) · result HOLDS: the price is 40.0% below the conservative value and 38.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £146,250), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed semi-detached house in Darlington — guide £90,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -20285,12 +21505,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£90,000 guide (a starting figure)",
    "value": [
-    146250,
+    135000,
     150000,
     180000
    ],
-   "value_label": "£146.25k–£180k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£135k–£180k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -20323,7 +21543,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-362",
    "deal_room": "deal-room/kem-362.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (¼–½ mile), median £180,000 · conservative £153,250 (lower quartile of 54 three-bed semi-detached sales within 1 mile), realistic £180,000 (median of the 6 closest, ¼–½ mile away), optimistic £185,000 (upper quartile) · local averages within 1 mile: all homes £144,228 (269 sales), semi-detached £163,341 (96), three-bed £162,788 (102) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 28.2% below the conservative value and 38.9% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (¼–½ mile), median £180,000 · conservative £153,250 (lower quartile of 54 three-bed semi-detached sales within 1 mile), realistic £180,000 (median of the 6 closest, ¼–½ mile away), optimistic £185,000 (upper quartile) · local averages within 1 mile: all homes £144,228 (269 sales), semi-detached £163,341 (96), three-bed £162,788 (102) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 28.2% below the conservative value and 38.9% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £153,250), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed semi-detached house in Darlington — asking £110,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -20338,12 +21558,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£110,000 asking price",
    "value": [
-    153250,
+    165000,
     180000,
     185000
    ],
-   "value_label": "£153.25k–£185k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£165k–£185k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -20376,7 +21596,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-363",
    "deal_room": "deal-room/kem-363.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £116,250 · conservative £107,000 (lower quartile of 39 three-bed terraced sales within 1 mile), realistic £116,250 (median of the 5 closest, within ¼ mile), optimistic £171,000 (upper quartile) · local averages within 1 mile: all homes £144,836 (268 sales), terraced £113,050 (134), three-bed £162,932 (97) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 29.0% below the conservative value and 34.6% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £116,250 · conservative £107,000 (lower quartile of 39 three-bed terraced sales within 1 mile), realistic £116,250 (median of the 5 closest, within ¼ mile), optimistic £171,000 (upper quartile) · local averages within 1 mile: all homes £144,836 (268 sales), terraced £113,050 (134), three-bed £162,932 (97) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 29.0% below the conservative value and 34.6% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £107,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Darlington — asking £76,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -20391,12 +21611,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£76,000 asking price",
    "value": [
-    107000,
+    101250,
     116250,
     171000
    ],
-   "value_label": "£107k–£171k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£101.25k–£171k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -20429,7 +21649,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-364",
    "deal_room": "deal-room/kem-364.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (same street), median £81,000 · conservative £70,500 (lower quartile of 58 two-bed terraced sales within 1 mile), realistic £91,000 (median of the 30 closest, within ¼ mile), optimistic £110,000 (upper quartile) · local averages within 1 mile: all homes £172,201 (282 sales), terraced £133,911 (127), two-bed £108,388 (108) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 29.1% below the conservative value and 45.1% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price",
+   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (same street), median £81,000 · conservative £70,500 (lower quartile of 58 two-bed terraced sales within 1 mile), realistic £91,000 (median of the 30 closest, within ¼ mile), optimistic £110,000 (upper quartile) · local averages within 1 mile: all homes £172,201 (282 sales), terraced £133,911 (127), two-bed £108,388 (108) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 29.1% below the conservative value and 45.1% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £70,500), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed terraced house in Darlington — closing 15 Dec, guide £50,000",
    "area": "Darlington, County Durham",
    "outcode": "DL3",
@@ -20444,12 +21664,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£50,000 guide (a starting figure) · closing 15 Dec 2026",
    "value": [
-    70500,
+    76000,
     91000,
     110000
    ],
-   "value_label": "£70.5k–£110k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£76k–£110k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
@@ -20484,7 +21704,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-365",
    "deal_room": "deal-room/kem-365.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £135,000 · conservative £114,500 (lower quartile of 16 three-bed terraced sales within 1 mile), realistic £135,000 (median of the 3 closest, within ¼ mile), optimistic £157,833 (upper quartile) · local averages within 1 mile: all homes £142,023 (153 sales), terraced £110,120 (40), three-bed £153,702 (66) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 25.8% below the conservative value and 37.0% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £135,000 · conservative £114,500 (lower quartile of 16 three-bed terraced sales within 1 mile), realistic £135,000 (median of the 3 closest, within ¼ mile), optimistic £157,833 (upper quartile) · local averages within 1 mile: all homes £142,023 (153 sales), terraced £110,120 (40), three-bed £153,702 (66) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 25.8% below the conservative value and 37.0% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £114,500), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Darlington — guide £85,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -20499,13 +21719,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£85,000 guide (a starting figure)",
    "value": [
-    114500,
+    120000,
     135000,
     157833
    ],
-   "value_label": "£114.5k–£157.833k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£120k–£157.833k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -20537,7 +21757,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-366",
    "deal_room": "deal-room/kem-366.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £96,000 · conservative £93,000 (lower quartile of 7 three-bed terraced sales within 1 mile), realistic £96,000 (median of the 3 closest, ¼–½ mile away), optimistic £155,000 (upper quartile) · local averages within 1 mile: all homes £178,556 (109 sales), terraced £129,709 (15), three-bed £177,347 (49) · result HOLDS: the price is 35.5% below the conservative value and 37.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £96,000 · conservative £93,000 (lower quartile of 7 three-bed terraced sales within 1 mile), realistic £96,000 (median of the 3 closest, ¼–½ mile away), optimistic £155,000 (upper quartile) · local averages within 1 mile: all homes £178,556 (109 sales), terraced £129,709 (15), three-bed £177,347 (49) · result HOLDS: the price is 35.5% below the conservative value and 37.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £93,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Darlington — closing 8 Dec, guide £60,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -20552,13 +21772,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£60,000 guide (a starting figure) · closing 8 Dec 2026",
    "value": [
-    93000,
+    81000,
     96000,
     155000
    ],
-   "value_label": "£93k–£155k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£81k–£155k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-08",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
@@ -20592,7 +21812,7 @@ window.KEMEK_PIPELINE = {
   {
    "id": "KEM-367",
    "deal_room": "deal-room/kem-367.json",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £132,000 · conservative £119,375 (lower quartile of 36 two-bed semi-detached sales within 1 mile), realistic £132,000 (median of the 3 closest, within ¼ mile), optimistic £140,000 (upper quartile) · local averages within 1 mile: all homes £137,971 (183 sales), semi-detached £148,772 (95), two-bed £117,423 (65) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 24.6% below the conservative value and 31.8% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £132,000 · conservative £119,375 (lower quartile of 36 two-bed semi-detached sales within 1 mile), realistic £132,000 (median of the 3 closest, within ¼ mile), optimistic £140,000 (upper quartile) · local averages within 1 mile: all homes £137,971 (183 sales), semi-detached £148,772 (95), two-bed £117,423 (65) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 24.6% below the conservative value and 31.8% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price · the postcode district (DL1) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £119,375), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed semi-detached house in Darlington — offers over £90,000",
    "area": "Darlington, County Durham",
    "outcode": "DL1",
@@ -20607,13 +21827,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers over £90,000",
    "value": [
-    119375,
+    117000,
     132000,
     140000
    ],
-   "value_label": "£119.375k–£140k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£117k–£140k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "GO — Deal Room",
    "date_checked": "2026-11-25",
@@ -21064,7 +22284,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-376",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £185,000 · conservative £184,000 (lower quartile of 39 three-bed terraced sales within 1 mile), realistic £185,000 (median of the 4 closest, within ¼ mile), optimistic £242,500 (upper quartile) · local averages within 1 mile: all homes £238,928 (251 sales), terraced £200,766 (105), three-bed £256,262 (120) · result HOLDS: the price is 78.3% below the conservative value and 78.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £185,000 · conservative £184,000 (lower quartile of 39 three-bed terraced sales within 1 mile), realistic £185,000 (median of the 4 closest, within ¼ mile), optimistic £242,500 (upper quartile) · local averages within 1 mile: all homes £238,928 (251 sales), terraced £200,766 (105), three-bed £256,262 (120) · result HOLDS: the price is 78.3% below the conservative value and 78.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Failsworth, Manchester — closing 2 Dec, guide £40,000",
    "area": "Failsworth, Manchester",
    "outcode": "M35",
@@ -21084,8 +22304,8 @@ window.KEMEK_PIPELINE = {
     242500
    ],
    "value_label": "£184k–£242.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-02",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -21118,7 +22338,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-377",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (¼–½ mile), median £228,750 · conservative £228,750 (lower quartile of 7 four-bed terraced sales within 1 mile), realistic £228,750 (median of the 4 closest, ¼–½ mile away), optimistic £333,750 (upper quartile) · local averages within 1 mile: all homes £214,399 (228 sales), terraced £222,074 (79), four-bed £344,423 (13) · result HOLDS: the price is 43.2% below the conservative value and 43.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (¼–½ mile), median £228,750 · conservative £228,750 (lower quartile of 7 four-bed terraced sales within 1 mile), realistic £228,750 (median of the 4 closest, ¼–½ mile away), optimistic £333,750 (upper quartile) · local averages within 1 mile: all homes £214,399 (228 sales), terraced £222,074 (79), four-bed £344,423 (13) · result HOLDS: the price is 43.2% below the conservative value and 43.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
    "headline": "Four-bed terraced house in Salford — closing 2 Dec, guide £130,000",
    "area": "Salford",
    "outcode": "M6",
@@ -21138,8 +22358,8 @@ window.KEMEK_PIPELINE = {
     333750
    ],
    "value_label": "£228.75k–£333.75k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-02",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -21172,7 +22392,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-378",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £281,000 · conservative £200,000 (lower quartile of 21 two-bed terraced sales within 1 mile), realistic £281,000 (median of the 4 closest, within ¼ mile), optimistic £260,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £239,635 (157 sales), terraced £236,594 (61), two-bed £195,974 (43) · result HOLDS: the price is 30.0% below the conservative value and 50.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · first listed in May 2026 and the sale was postponed: confirm the current timing (UNVERIFIED)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £281,000 · conservative £200,000 (lower quartile of 21 two-bed terraced sales within 1 mile), realistic £281,000 (median of the 4 closest, within ¼ mile), optimistic £260,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £239,635 (157 sales), terraced £236,594 (61), two-bed £195,974 (43) · result HOLDS: the price is 30.0% below the conservative value and 50.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · first listed in May 2026 and the sale was postponed: confirm the current timing (UNVERIFIED)",
    "headline": "Two-bed terraced house in Salford — guide £140,000",
    "area": "Salford",
    "outcode": "M6",
@@ -21192,8 +22412,8 @@ window.KEMEK_PIPELINE = {
     281000
    ],
    "value_label": "£200k–£281k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -21224,7 +22444,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-379",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £210,000 · conservative £165,000 (lower quartile of 31 two-bed terraced sales within 1 mile), realistic £210,000 (median of the 3 closest, within ¼ mile), optimistic £210,000 (upper quartile) · local averages within 1 mile: all homes £235,069 (195 sales), terraced £206,087 (92), two-bed £180,267 (49) · result HOLDS: the price is 51.5% below the conservative value and 61.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £210,000 · conservative £165,000 (lower quartile of 31 two-bed terraced sales within 1 mile), realistic £210,000 (median of the 3 closest, within ¼ mile), optimistic £210,000 (upper quartile) · local averages within 1 mile: all homes £235,069 (195 sales), terraced £206,087 (92), two-bed £180,267 (49) · result HOLDS: the price is 51.5% below the conservative value and 61.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Two-bed terraced house in Abbey Hey, Manchester — starting figure £80,000",
    "area": "Abbey Hey, Manchester",
    "outcode": "M18",
@@ -21244,8 +22464,8 @@ window.KEMEK_PIPELINE = {
     210000
    ],
    "value_label": "£165k–£210k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -21276,7 +22496,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-380",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £261,000 · conservative £183,875 (lower quartile of 14 two-bed terraced sales within 1 mile), realistic £261,000 (median of the 3 closest, within ¼ mile), optimistic £264,000 (upper quartile) · local averages within 1 mile: all homes £245,818 (211 sales), terraced £259,101 (43), two-bed £243,061 (96) · result HOLDS: the price is 30.4% below the conservative value and 51.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £261,000 · conservative £183,875 (lower quartile of 14 two-bed terraced sales within 1 mile), realistic £261,000 (median of the 3 closest, within ¼ mile), optimistic £264,000 (upper quartile) · local averages within 1 mile: all homes £245,818 (211 sales), terraced £259,101 (43), two-bed £243,061 (96) · result HOLDS: the price is 30.4% below the conservative value and 51.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
    "headline": "Two-bed terraced house in Miles Platting, Manchester — closing 10 Dec, guide £128,000",
    "area": "Miles Platting, Manchester",
    "outcode": "M40",
@@ -21296,8 +22516,8 @@ window.KEMEK_PIPELINE = {
     264000
    ],
    "value_label": "£183.875k–£264k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-10",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -21906,7 +23126,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-392",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £247,500 · conservative £265,000 (lower quartile of 43 three-bed semi-detached sales within 1 mile), realistic £247,500 (median of the 4 closest, within ¼ mile), optimistic £392,500 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £257,488 (242 sales), semi-detached £312,158 (65), three-bed £294,231 (96) · result HOLDS: the price is 39.6% below the conservative value and 35.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · a tenant is in place at £1,100 a month (reported)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £247,500 · conservative £265,000 (lower quartile of 43 three-bed semi-detached sales within 1 mile), realistic £247,500 (median of the 4 closest, within ¼ mile), optimistic £392,500 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £257,488 (242 sales), semi-detached £312,158 (65), three-bed £294,231 (96) · result HOLDS: the price is 39.6% below the conservative value and 35.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · a tenant is in place at £1,100 a month (reported)",
    "headline": "Three-bed semi-detached house in Manchester — guide £160,000",
    "area": "Manchester",
    "outcode": "M12",
@@ -21926,8 +23146,8 @@ window.KEMEK_PIPELINE = {
     392500
    ],
    "value_label": "£247.5k–£392.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -21958,7 +23178,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-393",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (½–1 mile), median £261,500 · conservative £216,250 (lower quartile of 8 four-bed terraced sales within 1 mile), realistic £261,500 (median of the 8 closest, ½–1 mile away), optimistic £275,000 (upper quartile) · local averages within 1 mile: all homes £198,426 (189 sales), terraced £183,651 (130), four-bed £281,643 (14) · result HOLDS: the price is 39.9% below the conservative value and 50.3% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · a four-bedroom house in multiple occupation with four bathrooms, tenanted and priced on investment terms (reported) · the postcode district (CV6) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (½–1 mile), median £261,500 · conservative £216,250 (lower quartile of 8 four-bed terraced sales within 1 mile), realistic £261,500 (median of the 8 closest, ½–1 mile away), optimistic £275,000 (upper quartile) · local averages within 1 mile: all homes £198,426 (189 sales), terraced £183,651 (130), four-bed £281,643 (14) · result HOLDS: the price is 39.9% below the conservative value and 50.3% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · a four-bedroom house in multiple occupation with four bathrooms, tenanted and priced on investment terms (reported) · the postcode district (CV6) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
    "headline": "Four-bed terraced house in Coventry — guide £130,000",
    "area": "Coventry",
    "outcode": "CV6",
@@ -21978,8 +23198,8 @@ window.KEMEK_PIPELINE = {
     275000
    ],
    "value_label": "£216.25k–£275k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -22010,7 +23230,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-394",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (½–1 mile), median £301,500 · conservative £289,875 (lower quartile of 8 three-bed detached sales within 1 mile), realistic £301,500 (median of the 8 closest, ½–1 mile away), optimistic £335,000 (upper quartile) · local averages within 1 mile: all homes £236,220 (187 sales), detached £354,102 (25), three-bed £234,294 (109) · result HOLDS: the price is 44.8% below the conservative value and 46.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (½–1 mile), median £301,500 · conservative £289,875 (lower quartile of 8 three-bed detached sales within 1 mile), realistic £301,500 (median of the 8 closest, ½–1 mile away), optimistic £335,000 (upper quartile) · local averages within 1 mile: all homes £236,220 (187 sales), detached £354,102 (25), three-bed £234,294 (109) · result HOLDS: the price is 44.8% below the conservative value and 46.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
    "headline": "Three-bed detached house in Keresley, Coventry — guide £160,000",
    "area": "Keresley, Coventry",
    "outcode": "CV6",
@@ -22030,8 +23250,8 @@ window.KEMEK_PIPELINE = {
     335000
    ],
    "value_label": "£289.875k–£335k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -22168,7 +23388,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-397",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (½–1 mile), median £297,500 · conservative £287,500 (lower quartile of 4 three-bed detached sales within 1 mile), realistic £297,500 (median of the 4 closest, ½–1 mile away), optimistic £301,250 (upper quartile) · local averages within 1 mile: all homes £207,966 (206 sales), detached £322,097 (16), three-bed £216,556 (111) · result HOLDS: the price is 39.1% below the conservative value and 41.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · described as newly renovated, yet well below nearby sales: confirm the condition and title before relying on the figure · the postcode district (CV6) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (½–1 mile), median £297,500 · conservative £287,500 (lower quartile of 4 three-bed detached sales within 1 mile), realistic £297,500 (median of the 4 closest, ½–1 mile away), optimistic £301,250 (upper quartile) · local averages within 1 mile: all homes £207,966 (206 sales), detached £322,097 (16), three-bed £216,556 (111) · result HOLDS: the price is 39.1% below the conservative value and 41.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · described as newly renovated, yet well below nearby sales: confirm the condition and title before relying on the figure · the postcode district (CV6) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
    "headline": "Three-bed detached house in Coventry — guide £175,000",
    "area": "Coventry",
    "outcode": "CV6",
@@ -22188,8 +23408,8 @@ window.KEMEK_PIPELINE = {
     301250
    ],
    "value_label": "£287.5k–£301.25k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -22220,7 +23440,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-398",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £209,920 · conservative £185,500 (lower quartile of 71 three-bed terraced sales within 1 mile), realistic £209,920 (median of the 3 closest, within ¼ mile), optimistic £247,000 (upper quartile) · local averages within 1 mile: all homes £224,106 (219 sales), terraced £205,972 (134), three-bed £233,157 (103) · result HOLDS: the price is 59.6% below the conservative value and 64.3% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £209,920 · conservative £185,500 (lower quartile of 71 three-bed terraced sales within 1 mile), realistic £209,920 (median of the 3 closest, within ¼ mile), optimistic £247,000 (upper quartile) · local averages within 1 mile: all homes £224,106 (219 sales), terraced £205,972 (134), three-bed £233,157 (103) · result HOLDS: the price is 59.6% below the conservative value and 64.3% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Stoke, Coventry — closing 2 Dec, guide £75,000",
    "area": "Stoke, Coventry",
    "outcode": "CV1",
@@ -22240,8 +23460,8 @@ window.KEMEK_PIPELINE = {
     247000
    ],
    "value_label": "£185.5k–£247k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-02",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -22274,7 +23494,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-399",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £175,000 · conservative £151,000 (lower quartile of 27 two-bed terraced sales within 1 mile), realistic £175,000 (median of the 3 closest, within ¼ mile), optimistic £181,500 (upper quartile) · local averages within 1 mile: all homes £209,894 (170 sales), terraced £184,813 (97), two-bed £172,393 (46) · result HOLDS: the price is 40.4% below the conservative value and 48.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £175,000 · conservative £151,000 (lower quartile of 27 two-bed terraced sales within 1 mile), realistic £175,000 (median of the 3 closest, within ¼ mile), optimistic £181,500 (upper quartile) · local averages within 1 mile: all homes £209,894 (170 sales), terraced £184,813 (97), two-bed £172,393 (46) · result HOLDS: the price is 40.4% below the conservative value and 48.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
    "headline": "Two-bed terraced house in Coventry — closing 2 Dec, guide £90,000",
    "area": "Coventry",
    "outcode": "CV6",
@@ -22294,8 +23514,8 @@ window.KEMEK_PIPELINE = {
     181500
    ],
    "value_label": "£151k–£181.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-02",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -22328,7 +23548,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-400",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £210,000 · conservative £182,250 (lower quartile of 55 three-bed terraced sales within 1 mile), realistic £210,000 (median of the 3 closest, within ¼ mile), optimistic £229,000 (upper quartile) · local averages within 1 mile: all homes £193,874 (172 sales), terraced £182,544 (117), three-bed £216,764 (80) · result HOLDS: the price is 62.1% below the conservative value and 67.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £210,000 · conservative £182,250 (lower quartile of 55 three-bed terraced sales within 1 mile), realistic £210,000 (median of the 3 closest, within ¼ mile), optimistic £229,000 (upper quartile) · local averages within 1 mile: all homes £193,874 (172 sales), terraced £182,544 (117), three-bed £216,764 (80) · result HOLDS: the price is 62.1% below the conservative value and 67.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Longford, Coventry — closing 16 Dec, guide £69,000",
    "area": "Longford, Coventry",
    "outcode": "CV6",
@@ -22348,8 +23568,8 @@ window.KEMEK_PIPELINE = {
     229000
    ],
    "value_label": "£182.25k–£229k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-16",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -22382,7 +23602,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-401",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £250,000 · conservative £185,875 (lower quartile of 54 three-bed terraced sales within 1 mile), realistic £250,000 (median of the 3 closest, within ¼ mile), optimistic £227,250 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £189,738 (176 sales), terraced £184,464 (119), three-bed £212,964 (77) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 22.0% below the conservative value and 42.0% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers over this figure are invited, as marketed: not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £250,000 · conservative £185,875 (lower quartile of 54 three-bed terraced sales within 1 mile), realistic £250,000 (median of the 3 closest, within ¼ mile), optimistic £227,250 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £189,738 (176 sales), terraced £184,464 (119), three-bed £212,964 (77) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 22.0% below the conservative value and 42.0% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers over this figure are invited, as marketed: not a sold price",
    "headline": "Three-bed terraced house in Coventry — offers over £145,000",
    "area": "Coventry",
    "outcode": "CV1",
@@ -22402,8 +23622,8 @@ window.KEMEK_PIPELINE = {
     250000
    ],
    "value_label": "£185.875k–£250k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -22486,7 +23706,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-403",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £242,000 · conservative £205,000 (lower quartile of 61 three-bed terraced sales within 1 mile), realistic £242,000 (median of the 3 closest, within ¼ mile), optimistic £244,000 (upper quartile) · local averages within 1 mile: all homes £225,723 (184 sales), terraced £210,098 (90), three-bed £230,804 (111) · result HOLDS: the price is 31.7% below the conservative value and 42.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · type UNVERIFIED: the portal lists it as terraced but the description says semi-detached; compared here with terraced sales",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £242,000 · conservative £205,000 (lower quartile of 61 three-bed terraced sales within 1 mile), realistic £242,000 (median of the 3 closest, within ¼ mile), optimistic £244,000 (upper quartile) · local averages within 1 mile: all homes £225,723 (184 sales), terraced £210,098 (90), three-bed £230,804 (111) · result HOLDS: the price is 31.7% below the conservative value and 42.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · type UNVERIFIED: the portal lists it as terraced but the description says semi-detached; compared here with terraced sales",
    "headline": "Three-bed terraced house in Coventry — guide £140,000",
    "area": "Coventry",
    "outcode": "CV2",
@@ -22506,8 +23726,8 @@ window.KEMEK_PIPELINE = {
     244000
    ],
    "value_label": "£205k–£244k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -22850,7 +24070,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-410",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (½–1 mile), median £265,000 · conservative £260,000 (lower quartile of 5 four-bed terraced sales within 1 mile), realistic £270,000 (median of the 5 closest, ½–1 mile away), optimistic £275,000 (upper quartile) · local averages within 1 mile: all homes £223,844 (229 sales), terraced £206,858 (123), four-bed £312,753 (17) · result HOLDS: the price is 36.5% below the conservative value and 38.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price · the postcode district (CV2) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (½–1 mile), median £265,000 · conservative £260,000 (lower quartile of 5 four-bed terraced sales within 1 mile), realistic £270,000 (median of the 5 closest, ½–1 mile away), optimistic £275,000 (upper quartile) · local averages within 1 mile: all homes £223,844 (229 sales), terraced £206,858 (123), four-bed £312,753 (17) · result HOLDS: the price is 36.5% below the conservative value and 38.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price · the postcode district (CV2) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
    "headline": "Four-bed terraced house in Henley Green, Coventry — offers over £165,000",
    "area": "Henley Green, Coventry",
    "outcode": "CV2",
@@ -22870,8 +24090,8 @@ window.KEMEK_PIPELINE = {
     275000
    ],
    "value_label": "£260k–£275k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -22902,7 +24122,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-411",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (¼–½ mile), median £246,500 · conservative £240,000 (lower quartile of 29 three-bed semi-detached sales within 1 mile), realistic £246,500 (median of the 4 closest, ¼–½ mile away), optimistic £302,000 (upper quartile) · local averages within 1 mile: all homes £223,823 (214 sales), semi-detached £277,293 (53), three-bed £231,873 (101) · result HOLDS: the price is 33.3% below the conservative value and 35.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (¼–½ mile), median £246,500 · conservative £240,000 (lower quartile of 29 three-bed semi-detached sales within 1 mile), realistic £246,500 (median of the 4 closest, ¼–½ mile away), optimistic £302,000 (upper quartile) · local averages within 1 mile: all homes £223,823 (214 sales), semi-detached £277,293 (53), three-bed £231,873 (101) · result HOLDS: the price is 33.3% below the conservative value and 35.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
    "headline": "Three-bed semi-detached house in Coventry — guide £160,000",
    "area": "Coventry",
    "outcode": "CV1",
@@ -22922,8 +24142,8 @@ window.KEMEK_PIPELINE = {
     302000
    ],
    "value_label": "£240k–£302k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -22954,7 +24174,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-412",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (½–1 mile), median £200,475 · conservative £196,213 (lower quartile of 4 two-bed semi-detached sales within 1 mile), realistic £200,475 (median of the 4 closest, ½–1 mile away), optimistic £203,250 (upper quartile) · local averages within 1 mile: all homes £212,833 (227 sales), semi-detached £275,272 (33), two-bed £167,017 (56) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 28.6% below the conservative value and 30.2% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (½–1 mile), median £200,475 · conservative £196,213 (lower quartile of 4 two-bed semi-detached sales within 1 mile), realistic £200,475 (median of the 4 closest, ½–1 mile away), optimistic £203,250 (upper quartile) · local averages within 1 mile: all homes £212,833 (227 sales), semi-detached £275,272 (33), two-bed £167,017 (56) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 28.6% below the conservative value and 30.2% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price",
    "headline": "Two-bed semi-detached house in Coventry — offers over £140,000",
    "area": "Coventry",
    "outcode": "CV2",
@@ -22974,8 +24194,8 @@ window.KEMEK_PIPELINE = {
     203250
    ],
    "value_label": "£196.213k–£203.25k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -23488,7 +24708,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-422",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (½–1 mile), median £285,000 · conservative £275,000 (lower quartile of 7 three-bed terraced sales within 1 mile), realistic £285,000 (median of the 7 closest, ½–1 mile away), optimistic £370,000 (upper quartile) · local averages within 1 mile: all homes £341,113 (53 sales), terraced £267,333 (15), three-bed £343,500 (22) · result HOLDS: the price is 40.0% below the conservative value and 42.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · sold with a tenant, as marketed; tenancy terms to confirm · marketed to cash buyers only, so a mortgage may not be available (reported) · offers over this figure are invited, as marketed: not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (½–1 mile), median £285,000 · conservative £275,000 (lower quartile of 7 three-bed terraced sales within 1 mile), realistic £285,000 (median of the 7 closest, ½–1 mile away), optimistic £370,000 (upper quartile) · local averages within 1 mile: all homes £341,113 (53 sales), terraced £267,333 (15), three-bed £343,500 (22) · result HOLDS: the price is 40.0% below the conservative value and 42.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · sold with a tenant, as marketed; tenancy terms to confirm · marketed to cash buyers only, so a mortgage may not be available (reported) · offers over this figure are invited, as marketed: not a sold price",
    "headline": "Three-bed terraced house in Sturry, Canterbury, Kent — offers over £165,000",
    "area": "Sturry, Canterbury, Kent",
    "outcode": "CT2",
@@ -23508,8 +24728,8 @@ window.KEMEK_PIPELINE = {
     370000
    ],
    "value_label": "£275k–£370k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -23592,7 +24812,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-424",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £400,000 · conservative £357,500 (lower quartile of 7 three-bed terraced sales within 1 mile), realistic £400,000 (median of the 5 closest, within ¼ mile), optimistic £423,000 (upper quartile) · local averages within 1 mile: all homes £619,427 (114 sales), terraced £350,767 (15), three-bed £495,681 (36) · result HOLDS: the price is 46.9% below the conservative value and 52.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the postcode district (TN4) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £400,000 · conservative £357,500 (lower quartile of 7 three-bed terraced sales within 1 mile), realistic £400,000 (median of the 5 closest, within ¼ mile), optimistic £423,000 (upper quartile) · local averages within 1 mile: all homes £619,427 (114 sales), terraced £350,767 (15), three-bed £495,681 (36) · result HOLDS: the price is 46.9% below the conservative value and 52.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the postcode district (TN4) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
    "headline": "Three-bed terraced house in Rusthall, Tunbridge Wells, Kent — guide £190,000",
    "area": "Rusthall, Tunbridge Wells, Kent",
    "outcode": "TN4",
@@ -23612,8 +24832,8 @@ window.KEMEK_PIPELINE = {
     423000
    ],
    "value_label": "£357.5k–£423k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -23854,7 +25074,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-429",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £260,000 · conservative £194,000 (lower quartile of 8 three-bed terraced sales within 1 mile), realistic £260,000 (median of the 5 closest, within ¼ mile), optimistic £263,750 (upper quartile) · local averages within 1 mile: all homes £243,387 (31 sales), terraced £237,571 (21), three-bed £238,036 (14) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 22.7% below the conservative value and 42.3% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £260,000 · conservative £194,000 (lower quartile of 8 three-bed terraced sales within 1 mile), realistic £260,000 (median of the 5 closest, within ¼ mile), optimistic £263,750 (upper quartile) · local averages within 1 mile: all homes £243,387 (31 sales), terraced £237,571 (21), three-bed £238,036 (14) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 22.7% below the conservative value and 42.3% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
    "headline": "Three-bed terraced house in Rushenden, Queenborough, Kent — closing 8 Dec, guide £150,000",
    "area": "Rushenden, Queenborough, Kent",
    "outcode": "ME11",
@@ -23874,8 +25094,8 @@ window.KEMEK_PIPELINE = {
     263750
    ],
    "value_label": "£194k–£263.75k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-08",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -23908,7 +25128,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-430",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £260,000 · conservative £194,000 (lower quartile of 8 three-bed terraced sales within 1 mile), realistic £260,000 (median of the 5 closest, within ¼ mile), optimistic £263,750 (upper quartile) · local averages within 1 mile: all homes £243,387 (31 sales), terraced £237,571 (21), three-bed £238,036 (14) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 19.6% below the conservative value and 40.0% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £260,000 · conservative £194,000 (lower quartile of 8 three-bed terraced sales within 1 mile), realistic £260,000 (median of the 5 closest, within ¼ mile), optimistic £263,750 (upper quartile) · local averages within 1 mile: all homes £243,387 (31 sales), terraced £237,571 (21), three-bed £238,036 (14) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 19.6% below the conservative value and 40.0% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
    "headline": "Three-bed terraced house in Rushenden, Queenborough, Kent — closing 10 Dec, guide £156,000",
    "area": "Rushenden, Queenborough, Kent",
    "outcode": "ME11",
@@ -23928,8 +25148,8 @@ window.KEMEK_PIPELINE = {
     263750
    ],
    "value_label": "£194k–£263.75k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-10",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -23962,7 +25182,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-431",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (¼–½ mile), median £402,500 · conservative £395,000 (lower quartile of 15 four-bed semi-detached sales within 1 mile), realistic £402,500 (median of the 4 closest, ¼–½ mile away), optimistic £446,000 (upper quartile) · local averages within 1 mile: all homes £338,677 (300 sales), semi-detached £343,915 (106), four-bed £436,211 (45) · result HOLDS: the price is 68.4% below the conservative value and 68.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (¼–½ mile), median £402,500 · conservative £395,000 (lower quartile of 15 four-bed semi-detached sales within 1 mile), realistic £402,500 (median of the 4 closest, ¼–½ mile away), optimistic £446,000 (upper quartile) · local averages within 1 mile: all homes £338,677 (300 sales), semi-detached £343,915 (106), four-bed £436,211 (45) · result HOLDS: the price is 68.4% below the conservative value and 68.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Four-bed semi-detached house in Walderslade, Chatham, Kent — closing 16 Dec, guide £125,000",
    "area": "Walderslade, Chatham, Kent",
    "outcode": "ME5",
@@ -23982,8 +25202,8 @@ window.KEMEK_PIPELINE = {
     446000
    ],
    "value_label": "£395k–£446k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-16",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -24016,7 +25236,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-432",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £313,500 · conservative £276,000 (lower quartile of 7 three-bed semi-detached sales within 1 mile), realistic £313,500 (median of the 4 closest, within ¼ mile), optimistic £315,000 (upper quartile) · local averages within 1 mile: all homes £300,766 (32 sales), semi-detached £267,222 (9), three-bed £296,042 (12) · result HOLDS: the price is 40.2% below the conservative value and 47.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £313,500 · conservative £276,000 (lower quartile of 7 three-bed semi-detached sales within 1 mile), realistic £313,500 (median of the 4 closest, within ¼ mile), optimistic £315,000 (upper quartile) · local averages within 1 mile: all homes £300,766 (32 sales), semi-detached £267,222 (9), three-bed £296,042 (12) · result HOLDS: the price is 40.2% below the conservative value and 47.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
    "headline": "Three-bed semi-detached house in Teynham, Sittingbourne, Kent — closing 8 Dec, guide £165,000",
    "area": "Teynham, Sittingbourne, Kent",
    "outcode": "ME9",
@@ -24036,8 +25256,8 @@ window.KEMEK_PIPELINE = {
     315000
    ],
    "value_label": "£276k–£315k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-08",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -24070,7 +25290,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-433",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £338,750 · conservative £308,750 (lower quartile of 27 three-bed semi-detached sales within 1 mile), realistic £338,750 (median of the 4 closest, within ¼ mile), optimistic £355,000 (upper quartile) · local averages within 1 mile: all homes £325,812 (185 sales), semi-detached £332,311 (57), three-bed £339,928 (66) · result HOLDS: the price is 41.7% below the conservative value and 46.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price · leasehold with a new lease on completion (60 years quoted): a short lease lowers the value and the mortgage options · the postcode district (CT6) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £338,750 · conservative £308,750 (lower quartile of 27 three-bed semi-detached sales within 1 mile), realistic £338,750 (median of the 4 closest, within ¼ mile), optimistic £355,000 (upper quartile) · local averages within 1 mile: all homes £325,812 (185 sales), semi-detached £332,311 (57), three-bed £339,928 (66) · result HOLDS: the price is 41.7% below the conservative value and 46.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price · leasehold with a new lease on completion (60 years quoted): a short lease lowers the value and the mortgage options · the postcode district (CT6) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
    "headline": "Three-bed semi-detached house in Herne Bay, Kent — offers over £180,000",
    "area": "Herne Bay, Kent",
    "outcode": "CT6",
@@ -24090,8 +25310,8 @@ window.KEMEK_PIPELINE = {
     355000
    ],
    "value_label": "£308.75k–£355k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -24122,7 +25342,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-434",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (¼–½ mile), median £280,000 · conservative £277,750 (lower quartile of 10 two-bed terraced sales within 1 mile), realistic £280,000 (median of the 4 closest, ¼–½ mile away), optimistic £309,250 (upper quartile) · local averages within 1 mile: all homes £335,197 (119 sales), terraced £296,898 (44), two-bed £253,600 (25) · result HOLDS: the price is 42.4% below the conservative value and 42.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (ME17) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (¼–½ mile), median £280,000 · conservative £277,750 (lower quartile of 10 two-bed terraced sales within 1 mile), realistic £280,000 (median of the 4 closest, ¼–½ mile away), optimistic £309,250 (upper quartile) · local averages within 1 mile: all homes £335,197 (119 sales), terraced £296,898 (44), two-bed £253,600 (25) · result HOLDS: the price is 42.4% below the conservative value and 42.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (ME17) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
    "headline": "Two-bed terraced house in Park Wood, Maidstone, Kent — guide £160,000",
    "area": "Park Wood, Maidstone, Kent",
    "outcode": "ME17",
@@ -24142,8 +25362,8 @@ window.KEMEK_PIPELINE = {
     309250
    ],
    "value_label": "£277.75k–£309.25k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -24174,7 +25394,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-435",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £281,000 · conservative £246,000 (lower quartile of 63 three-bed terraced sales within 1 mile), realistic £281,000 (median of the 3 closest, within ¼ mile), optimistic £299,500 (upper quartile) · local averages within 1 mile: all homes £286,893 (303 sales), terraced £264,520 (129), three-bed £305,139 (135) · result HOLDS: the price is 75.6% below the conservative value and 78.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £281,000 · conservative £246,000 (lower quartile of 63 three-bed terraced sales within 1 mile), realistic £281,000 (median of the 3 closest, within ¼ mile), optimistic £299,500 (upper quartile) · local averages within 1 mile: all homes £286,893 (303 sales), terraced £264,520 (129), three-bed £305,139 (135) · result HOLDS: the price is 75.6% below the conservative value and 78.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Milton Regis, Sittingbourne, Kent — closing 2 Dec, guide £60,000",
    "area": "Milton Regis, Sittingbourne, Kent",
    "outcode": "ME10",
@@ -24194,8 +25414,8 @@ window.KEMEK_PIPELINE = {
     299500
    ],
    "value_label": "£246k–£299.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-02",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -24228,7 +25448,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-436",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £317,000 · conservative £317,000 (lower quartile of 21 three-bed semi-detached sales within 1 mile), realistic £317,000 (median of the 3 closest, within ¼ mile), optimistic £370,000 (upper quartile) · local averages within 1 mile: all homes £366,216 (153 sales), semi-detached £321,051 (50), three-bed £373,064 (48) · result HOLDS: the price is 68.5% below the conservative value and 68.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £317,000 · conservative £317,000 (lower quartile of 21 three-bed semi-detached sales within 1 mile), realistic £317,000 (median of the 3 closest, within ¼ mile), optimistic £370,000 (upper quartile) · local averages within 1 mile: all homes £366,216 (153 sales), semi-detached £321,051 (50), three-bed £373,064 (48) · result HOLDS: the price is 68.5% below the conservative value and 68.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed semi-detached house in Herne Bay, Kent — closing 2 Dec, guide £100,000",
    "area": "Herne Bay, Kent",
    "outcode": "CT6",
@@ -24248,8 +25468,8 @@ window.KEMEK_PIPELINE = {
     370000
    ],
    "value_label": "£317k–£370k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-02",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -24282,7 +25502,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-437",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £220,000 · conservative £196,225 (lower quartile of 55 three-bed terraced sales within 1 mile), realistic £220,000 (median of the 3 closest, within ¼ mile), optimistic £245,000 (upper quartile) · local averages within 1 mile: all homes £215,958 (222 sales), terraced £201,101 (137), three-bed £235,842 (84) · result HOLDS: the price is 64.3% below the conservative value and 68.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £220,000 · conservative £196,225 (lower quartile of 55 three-bed terraced sales within 1 mile), realistic £220,000 (median of the 3 closest, within ¼ mile), optimistic £245,000 (upper quartile) · local averages within 1 mile: all homes £215,958 (222 sales), terraced £201,101 (137), three-bed £235,842 (84) · result HOLDS: the price is 64.3% below the conservative value and 68.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
    "headline": "Three-bed terraced house in Dover, Kent — closing 2 Dec, guide £70,000",
    "area": "Dover, Kent",
    "outcode": "CT17",
@@ -24302,8 +25522,8 @@ window.KEMEK_PIPELINE = {
     245000
    ],
    "value_label": "£196.225k–£245k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-02",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -24336,7 +25556,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-438",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £425,000 · conservative £418,750 (lower quartile of 12 four-bed semi-detached sales within 1 mile), realistic £425,000 (median of the 3 closest, ¼–½ mile away), optimistic £550,875 (upper quartile) · local averages within 1 mile: all homes £340,419 (200 sales), semi-detached £384,018 (50), four-bed £523,465 (31) · result HOLDS: the price is 57.0% below the conservative value and 57.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · bedroom count partly UNVERIFIED: the listing says three or four bedrooms; compared here with four-bed semi-detached sales",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £425,000 · conservative £418,750 (lower quartile of 12 four-bed semi-detached sales within 1 mile), realistic £425,000 (median of the 3 closest, ¼–½ mile away), optimistic £550,875 (upper quartile) · local averages within 1 mile: all homes £340,419 (200 sales), semi-detached £384,018 (50), four-bed £523,465 (31) · result HOLDS: the price is 57.0% below the conservative value and 57.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · bedroom count partly UNVERIFIED: the listing says three or four bedrooms; compared here with four-bed semi-detached sales",
    "headline": "Four-bed semi-detached house in Faversham, Kent — guide £180,000",
    "area": "Faversham, Kent",
    "outcode": "ME13",
@@ -24356,8 +25576,8 @@ window.KEMEK_PIPELINE = {
     550875
    ],
    "value_label": "£418.75k–£550.875k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -24388,7 +25608,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-439",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £310,000 · conservative £301,000 (lower quartile of 3 two-bed semi-detached sales within 1 mile), realistic £310,000 (median of the 3 closest, ¼–½ mile away), optimistic £322,500 (upper quartile) · local averages within 1 mile: all homes £326,998 (115 sales), semi-detached £369,736 (36), two-bed £269,500 (35) · result HOLDS: the price is 40.2% below the conservative value and 41.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (ME6) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £310,000 · conservative £301,000 (lower quartile of 3 two-bed semi-detached sales within 1 mile), realistic £310,000 (median of the 3 closest, ¼–½ mile away), optimistic £322,500 (upper quartile) · local averages within 1 mile: all homes £326,998 (115 sales), semi-detached £369,736 (36), two-bed £269,500 (35) · result HOLDS: the price is 40.2% below the conservative value and 41.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (ME6) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
    "headline": "Two-bed semi-detached house in Snodland, Kent — guide £180,000",
    "area": "Snodland, Kent",
    "outcode": "ME6",
@@ -24408,8 +25628,8 @@ window.KEMEK_PIPELINE = {
     322500
    ],
    "value_label": "£301k–£322.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -24440,7 +25660,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-440",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £300,000 · conservative £305,000 (lower quartile of 31 three-bed semi-detached sales within 1 mile), realistic £300,000 (median of the 3 closest, within ¼ mile), optimistic £362,500 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £297,502 (187 sales), semi-detached £319,725 (60), three-bed £314,947 (75) · result HOLDS: the price is 45.9% below the conservative value and 45.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the postcode district (TN24) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £300,000 · conservative £305,000 (lower quartile of 31 three-bed semi-detached sales within 1 mile), realistic £300,000 (median of the 3 closest, within ¼ mile), optimistic £362,500 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £297,502 (187 sales), semi-detached £319,725 (60), three-bed £314,947 (75) · result HOLDS: the price is 45.9% below the conservative value and 45.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the postcode district (TN24) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
    "headline": "Three-bed semi-detached house in Willesborough, Ashford, Kent — guide £165,000",
    "area": "Willesborough, Ashford, Kent",
    "outcode": "TN24",
@@ -24460,8 +25680,8 @@ window.KEMEK_PIPELINE = {
     362500
    ],
    "value_label": "£300k–£362.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -24492,7 +25712,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-441",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £388,000 · conservative £358,500 (lower quartile of 4 three-bed terraced sales within 1 mile), realistic £388,000 (median of the 3 closest, within ¼ mile), optimistic £453,750 (upper quartile) · local averages within 1 mile: all homes £529,800 (45 sales), terraced £382,227 (11), three-bed £442,200 (15) · result HOLDS: the price is 47.0% below the conservative value and 51.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the postcode district (TN15) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £388,000 · conservative £358,500 (lower quartile of 4 three-bed terraced sales within 1 mile), realistic £388,000 (median of the 3 closest, within ¼ mile), optimistic £453,750 (upper quartile) · local averages within 1 mile: all homes £529,800 (45 sales), terraced £382,227 (11), three-bed £442,200 (15) · result HOLDS: the price is 47.0% below the conservative value and 51.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the postcode district (TN15) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
    "headline": "Three-bed terraced house in Platt, Sevenoaks, Kent — closing 15 Dec, guide £190,000",
    "area": "Platt, Sevenoaks, Kent",
    "outcode": "TN15",
@@ -24512,8 +25732,8 @@ window.KEMEK_PIPELINE = {
     453750
    ],
    "value_label": "£358.5k–£453.75k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -25430,7 +26650,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-459",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (¼–½ mile), median £240,000 · conservative £216,500 (lower quartile of 8 two-bed terraced sales within 1 mile), realistic £240,000 (median of the 5 closest, ¼–½ mile away), optimistic £242,500 (upper quartile) · local averages within 1 mile: all homes £328,069 (157 sales), terraced £260,845 (29), two-bed £246,528 (36) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 26.1% below the conservative value and 33.3% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · marketed to cash buyers only, so a mortgage may not be available (reported) · an asking price, not a sold price · the postcode district (ME12) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (¼–½ mile), median £240,000 · conservative £216,500 (lower quartile of 8 two-bed terraced sales within 1 mile), realistic £240,000 (median of the 5 closest, ¼–½ mile away), optimistic £242,500 (upper quartile) · local averages within 1 mile: all homes £328,069 (157 sales), terraced £260,845 (29), two-bed £246,528 (36) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 26.1% below the conservative value and 33.3% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · marketed to cash buyers only, so a mortgage may not be available (reported) · an asking price, not a sold price · the postcode district (ME12) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
    "headline": "Two-bed terraced house in Sheerness, Kent — asking £160,000",
    "area": "Sheerness, Kent",
    "outcode": "ME12",
@@ -25450,8 +26670,8 @@ window.KEMEK_PIPELINE = {
     242500
    ],
    "value_label": "£216.5k–£242.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -25482,7 +26702,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-460",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £314,750 · conservative £265,500 (lower quartile of 15 three-bed terraced sales within 1 mile), realistic £314,750 (median of the 4 closest, within ¼ mile), optimistic £285,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £329,685 (135 sales), terraced £285,367 (35), three-bed £325,662 (50) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 28.4% below the conservative value and 39.6% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (CT8) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £314,750 · conservative £265,500 (lower quartile of 15 three-bed terraced sales within 1 mile), realistic £314,750 (median of the 4 closest, within ¼ mile), optimistic £285,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £329,685 (135 sales), terraced £285,367 (35), three-bed £325,662 (50) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 28.4% below the conservative value and 39.6% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (CT8) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
    "headline": "Three-bed terraced house in Westgate-on-Sea, Kent — guide £190,000",
    "area": "Westgate-on-Sea, Kent",
    "outcode": "CT8",
@@ -25502,8 +26722,8 @@ window.KEMEK_PIPELINE = {
     314750
    ],
    "value_label": "£265.5k–£314.75k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -25534,7 +26754,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-461",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (¼–½ mile), median £305,250 · conservative £250,000 (lower quartile of 25 three-bed terraced sales within 1 mile), realistic £305,250 (median of the 4 closest, ¼–½ mile away), optimistic £312,500 (upper quartile) · local averages within 1 mile: all homes £265,679 (206 sales), terraced £310,152 (85), three-bed £290,141 (46) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 24.0% below the conservative value and 37.8% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (CT9) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (¼–½ mile), median £305,250 · conservative £250,000 (lower quartile of 25 three-bed terraced sales within 1 mile), realistic £305,250 (median of the 4 closest, ¼–½ mile away), optimistic £312,500 (upper quartile) · local averages within 1 mile: all homes £265,679 (206 sales), terraced £310,152 (85), three-bed £290,141 (46) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 24.0% below the conservative value and 37.8% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (CT9) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
    "headline": "Three-bed terraced house in Margate, Kent — guide £190,000",
    "area": "Margate, Kent",
    "outcode": "CT9",
@@ -25554,8 +26774,8 @@ window.KEMEK_PIPELINE = {
     312500
    ],
    "value_label": "£250k–£312.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -25586,7 +26806,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-462",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £256,500 · conservative £254,000 (lower quartile of 33 three-bed terraced sales within 1 mile), realistic £256,500 (median of the 4 closest, within ¼ mile), optimistic £285,000 (upper quartile) · local averages within 1 mile: all homes £267,846 (197 sales), terraced £274,504 (92), three-bed £288,603 (58) · result HOLDS: the price is 31.1% below the conservative value and 31.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the postcode district (CT19) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £256,500 · conservative £254,000 (lower quartile of 33 three-bed terraced sales within 1 mile), realistic £256,500 (median of the 4 closest, within ¼ mile), optimistic £285,000 (upper quartile) · local averages within 1 mile: all homes £267,846 (197 sales), terraced £274,504 (92), three-bed £288,603 (58) · result HOLDS: the price is 31.1% below the conservative value and 31.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the postcode district (CT19) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
    "headline": "Three-bed terraced house in Folkestone, Kent — guide £175,000",
    "area": "Folkestone, Kent",
    "outcode": "CT19",
@@ -25606,8 +26826,8 @@ window.KEMEK_PIPELINE = {
     285000
    ],
    "value_label": "£254k–£285k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -25638,7 +26858,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-463",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (¼–½ mile), median £287,500 · conservative £241,250 (lower quartile of 19 three-bed semi-detached sales within 1 mile), realistic £287,500 (median of the 4 closest, ¼–½ mile away), optimistic £300,000 (upper quartile) · local averages within 1 mile: all homes £214,084 (213 sales), semi-detached £268,656 (32), three-bed £233,072 (79) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 23.3% below the conservative value and 35.7% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · the postcode district (CT17) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (¼–½ mile), median £287,500 · conservative £241,250 (lower quartile of 19 three-bed semi-detached sales within 1 mile), realistic £287,500 (median of the 4 closest, ¼–½ mile away), optimistic £300,000 (upper quartile) · local averages within 1 mile: all homes £214,084 (213 sales), semi-detached £268,656 (32), three-bed £233,072 (79) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 23.3% below the conservative value and 35.7% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · the postcode district (CT17) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
    "headline": "Three-bed semi-detached house in Dover, Kent — asking £184,950",
    "area": "Dover, Kent",
    "outcode": "CT17",
@@ -25658,8 +26878,8 @@ window.KEMEK_PIPELINE = {
     300000
    ],
    "value_label": "£241.25k–£300k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -25690,7 +26910,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-464",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £252,500 · conservative £236,250 (lower quartile of 35 two-bed terraced sales within 1 mile), realistic £252,500 (median of the 4 closest, within ¼ mile), optimistic £267,250 (upper quartile) · local averages within 1 mile: all homes £290,046 (271 sales), terraced £276,274 (108), two-bed £234,429 (84) · result HOLDS: the price is 32.3% below the conservative value and 36.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (TN23) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (≤ ¼ mile), median £252,500 · conservative £236,250 (lower quartile of 35 two-bed terraced sales within 1 mile), realistic £252,500 (median of the 4 closest, within ¼ mile), optimistic £267,250 (upper quartile) · local averages within 1 mile: all homes £290,046 (271 sales), terraced £276,274 (108), two-bed £234,429 (84) · result HOLDS: the price is 32.3% below the conservative value and 36.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (TN23) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
    "headline": "Two-bed terraced house in Ashford, Kent — guide £160,000",
    "area": "Ashford, Kent",
    "outcode": "TN23",
@@ -25710,8 +26930,8 @@ window.KEMEK_PIPELINE = {
     267250
    ],
    "value_label": "£236.25k–£267.25k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -25742,7 +26962,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-465",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £187,500 · conservative £210,000 (lower quartile of 45 two-bed terraced sales within 1 mile), realistic £187,500 (median of the 3 closest, within ¼ mile), optimistic £240,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £275,856 (322 sales), terraced £261,149 (206), two-bed £231,382 (72) · result HOLDS: the price is 42.9% below the conservative value and 36.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £187,500 · conservative £210,000 (lower quartile of 45 two-bed terraced sales within 1 mile), realistic £187,500 (median of the 3 closest, within ¼ mile), optimistic £240,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £275,856 (322 sales), terraced £261,149 (206), two-bed £231,382 (72) · result HOLDS: the price is 42.9% below the conservative value and 36.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
    "headline": "Two-bed terraced house in Chatham, Kent — guide £120,000",
    "area": "Chatham, Kent",
    "outcode": "ME5",
@@ -25762,8 +26982,8 @@ window.KEMEK_PIPELINE = {
     240000
    ],
    "value_label": "£187.5k–£240k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -25794,7 +27014,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-466",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £199,950 · conservative £185,000 (lower quartile of 43 three-bed terraced sales within 1 mile), realistic £199,950 (median of the 3 closest, ¼–½ mile away), optimistic £246,250 (upper quartile) · local averages within 1 mile: all homes £211,951 (166 sales), terraced £199,179 (104), three-bed £228,834 (59) · result HOLDS: the price is 35.1% below the conservative value and 40.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · marketed to cash buyers only, so a mortgage may not be available (reported) · an asking price, not a sold price · the postcode district (CT17) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £199,950 · conservative £185,000 (lower quartile of 43 three-bed terraced sales within 1 mile), realistic £199,950 (median of the 3 closest, ¼–½ mile away), optimistic £246,250 (upper quartile) · local averages within 1 mile: all homes £211,951 (166 sales), terraced £199,179 (104), three-bed £228,834 (59) · result HOLDS: the price is 35.1% below the conservative value and 40.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · marketed to cash buyers only, so a mortgage may not be available (reported) · an asking price, not a sold price · the postcode district (CT17) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
    "headline": "Three-bed terraced house in Dover, Kent — asking £120,000",
    "area": "Dover, Kent",
    "outcode": "CT17",
@@ -25814,8 +27034,8 @@ window.KEMEK_PIPELINE = {
     246250
    ],
    "value_label": "£185k–£246.25k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -25846,7 +27066,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-467",
-   "value_source": "Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (½–1 mile), median £260,000 · conservative £232,500 (lower quartile of 3 two-bed terraced sales within 1 mile), realistic £260,000 (median of the 3 closest, ½–1 mile away), optimistic £263,500 (upper quartile) · local averages within 1 mile: all homes £340,790 (50 sales), terraced £262,250 (10), two-bed £250,750 (12) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 24.7% below the conservative value and 32.7% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (TN28) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's second stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (½–1 mile), median £260,000 · conservative £232,500 (lower quartile of 3 two-bed terraced sales within 1 mile), realistic £260,000 (median of the 3 closest, ½–1 mile away), optimistic £263,500 (upper quartile) · local averages within 1 mile: all homes £340,790 (50 sales), terraced £262,250 (10), two-bed £250,750 (12) · result PARTLY HOLDS: 30% or more below the realistic value only (the price is 24.7% below the conservative value and 32.7% below the realistic one) · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (TN28) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
    "headline": "Two-bed terraced house in New Romney, Kent — guide £175,000",
    "area": "New Romney, Kent",
    "outcode": "TN28",
@@ -25866,8 +27086,8 @@ window.KEMEK_PIPELINE = {
     263500
    ],
    "value_label": "£232.5k–£263.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -25898,7 +27118,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-468",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 14 sales (½–1 mile), median £132,500 · conservative £117,750 (lower quartile of 14 two-bed semi-detached sales within 1 mile), realistic £132,500 (median of the 14 closest, ½–1 mile away), optimistic £140,000 (upper quartile) · local averages within 1 mile: all homes £127,222 (99 sales), semi-detached £128,427 (58), two-bed £118,356 (26) · result HOLDS: the price is 36.3% below the conservative value and 43.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · the postcode district (TS6) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 14 sales (½–1 mile), median £132,500 · conservative £117,750 (lower quartile of 14 two-bed semi-detached sales within 1 mile), realistic £132,500 (median of the 14 closest, ½–1 mile away), optimistic £140,000 (upper quartile) · local averages within 1 mile: all homes £127,222 (99 sales), semi-detached £128,427 (58), two-bed £118,356 (26) · result HOLDS: the price is 36.3% below the conservative value and 43.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · the postcode district (TS6) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £117,750), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed semi-detached house in Grangetown, Middlesbrough — asking £75,000",
    "area": "Grangetown, Middlesbrough",
    "outcode": "TS6",
@@ -25913,12 +27133,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£75,000 asking price",
    "value": [
-    117750,
+    117500,
     132500,
     140000
    ],
-   "value_label": "£117.75k–£140k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£117.5k–£140k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -25950,7 +27170,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-469",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 12 sales (½–1 mile), median £132,000 · conservative £110,750 (lower quartile of 12 two-bed semi-detached sales within 1 mile), realistic £132,000 (median of the 12 closest, ½–1 mile away), optimistic £141,250 (upper quartile) · local averages within 1 mile: all homes £125,858 (76 sales), semi-detached £122,693 (51), two-bed £124,097 (18) · result HOLDS: the price is 32.3% below the conservative value and 43.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers around this figure are invited, as marketed: not a sold price · the postcode district (TS6) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 12 sales (½–1 mile), median £132,000 · conservative £110,750 (lower quartile of 12 two-bed semi-detached sales within 1 mile), realistic £132,000 (median of the 12 closest, ½–1 mile away), optimistic £141,250 (upper quartile) · local averages within 1 mile: all homes £125,858 (76 sales), semi-detached £122,693 (51), two-bed £124,097 (18) · result HOLDS: the price is 32.3% below the conservative value and 43.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers around this figure are invited, as marketed: not a sold price · the postcode district (TS6) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £110,750), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed semi-detached house in Grangetown, Middlesbrough — offers around £75,000",
    "area": "Grangetown, Middlesbrough",
    "outcode": "TS6",
@@ -25965,12 +27185,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers around £75,000",
    "value": [
-    110750,
+    117000,
     132000,
     141250
    ],
-   "value_label": "£110.75k–£141.25k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£117k–£141.25k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -26002,7 +27222,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-470",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 9 sales (¼–½ mile), median £150,000 · conservative £121,500 (lower quartile of 40 three-bed semi-detached sales within 1 mile), realistic £150,000 (median of the 9 closest, ¼–½ mile away), optimistic £159,250 (upper quartile) · local averages within 1 mile: all homes £120,054 (117 sales), semi-detached £131,381 (65), three-bed £122,507 (71) · result HOLDS: the price is 34.2% below the conservative value and 46.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 9 sales (¼–½ mile), median £150,000 · conservative £121,500 (lower quartile of 40 three-bed semi-detached sales within 1 mile), realistic £150,000 (median of the 9 closest, ¼–½ mile away), optimistic £159,250 (upper quartile) · local averages within 1 mile: all homes £120,054 (117 sales), semi-detached £131,381 (65), three-bed £122,507 (71) · result HOLDS: the price is 34.2% below the conservative value and 46.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £121,500), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed semi-detached house in Middlesbrough — guide £80,000",
    "area": "Middlesbrough",
    "outcode": "TS3",
@@ -26017,12 +27237,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£80,000 guide (a starting figure)",
    "value": [
-    121500,
+    135000,
     150000,
     159250
    ],
-   "value_label": "£121.5k–£159.25k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£135k–£159.25k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -26054,7 +27274,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-471",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (½–1 mile), median £192,500 · conservative £172,500 (lower quartile of 6 four-bed terraced sales within 1 mile), realistic £192,500 (median of the 6 closest, ½–1 mile away), optimistic £215,125 (upper quartile) · local averages within 1 mile: all homes £124,685 (222 sales), terraced £102,471 (136), four-bed £233,027 (15) · result HOLDS: the price is 59.4% below the conservative value and 63.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers around this figure are invited, as marketed: not a sold price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (½–1 mile), median £192,500 · conservative £172,500 (lower quartile of 6 four-bed terraced sales within 1 mile), realistic £192,500 (median of the 6 closest, ½–1 mile away), optimistic £215,125 (upper quartile) · local averages within 1 mile: all homes £124,685 (222 sales), terraced £102,471 (136), four-bed £233,027 (15) · result HOLDS: the price is 59.4% below the conservative value and 63.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers around this figure are invited, as marketed: not a sold price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £172,500), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Four-bed terraced house in Middlesbrough — offers around £70,000",
    "area": "Middlesbrough",
    "outcode": "TS1",
@@ -26069,13 +27289,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers around £70,000",
    "value": [
-    172500,
+    177500,
     192500,
     215125
    ],
-   "value_label": "£172.5k–£215.125k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£177.5k–£215.125k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -26106,7 +27326,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-472",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (½–1 mile), median £192,500 · conservative £172,500 (lower quartile of 6 four-bed terraced sales within 1 mile), realistic £192,500 (median of the 6 closest, ½–1 mile away), optimistic £215,125 (upper quartile) · local averages within 1 mile: all homes £123,952 (220 sales), terraced £101,920 (136), four-bed £233,027 (15) · result HOLDS: the price is 51.0% below the conservative value and 56.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers around this figure are invited, as marketed: not a sold price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · let as four rentable rooms, priced on investment terms (reported) · the postcode district (TS5) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (½–1 mile), median £192,500 · conservative £172,500 (lower quartile of 6 four-bed terraced sales within 1 mile), realistic £192,500 (median of the 6 closest, ½–1 mile away), optimistic £215,125 (upper quartile) · local averages within 1 mile: all homes £123,952 (220 sales), terraced £101,920 (136), four-bed £233,027 (15) · result HOLDS: the price is 51.0% below the conservative value and 56.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers around this figure are invited, as marketed: not a sold price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · let as four rentable rooms, priced on investment terms (reported) · the postcode district (TS5) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £172,500), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Four-bed terraced house in Middlesbrough — offers around £84,500",
    "area": "Middlesbrough",
    "outcode": "TS5",
@@ -26121,13 +27341,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers around £84,500",
    "value": [
-    172500,
+    177500,
     192500,
     215125
    ],
-   "value_label": "£172.5k–£215.125k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£177.5k–£215.125k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -26158,7 +27378,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-473",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (½–1 mile), median £192,500 · conservative £172,500 (lower quartile of 6 four-bed terraced sales within 1 mile), realistic £192,500 (median of the 6 closest, ½–1 mile away), optimistic £215,125 (upper quartile) · local averages within 1 mile: all homes £124,163 (224 sales), terraced £101,950 (139), four-bed £233,463 (16) · result HOLDS: the price is 46.4% below the conservative value and 51.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (½–1 mile), median £192,500 · conservative £172,500 (lower quartile of 6 four-bed terraced sales within 1 mile), realistic £192,500 (median of the 6 closest, ½–1 mile away), optimistic £215,125 (upper quartile) · local averages within 1 mile: all homes £124,163 (224 sales), terraced £101,950 (139), four-bed £233,463 (16) · result HOLDS: the price is 46.4% below the conservative value and 51.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £172,500), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Four-bed terraced house in Middlesbrough — guide £92,500",
    "area": "Middlesbrough",
    "outcode": "TS1",
@@ -26173,13 +27393,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£92,500 guide (a starting figure)",
    "value": [
-    172500,
+    177500,
     192500,
     215125
    ],
-   "value_label": "£172.5k–£215.125k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£177.5k–£215.125k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -26210,7 +27430,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-474",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £145,000 · conservative £123,000 (lower quartile of 57 three-bed semi-detached sales within 1 mile), realistic £145,000 (median of the 5 closest, within ¼ mile), optimistic £167,000 (upper quartile) · local averages within 1 mile: all homes £144,538 (164 sales), semi-detached £140,121 (101), three-bed £140,387 (88) · result HOLDS: the price is 30.9% below the conservative value and 41.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · the postcode district (TS6) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £145,000 · conservative £123,000 (lower quartile of 57 three-bed semi-detached sales within 1 mile), realistic £145,000 (median of the 5 closest, within ¼ mile), optimistic £167,000 (upper quartile) · local averages within 1 mile: all homes £144,538 (164 sales), semi-detached £140,121 (101), three-bed £140,387 (88) · result HOLDS: the price is 30.9% below the conservative value and 41.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · the postcode district (TS6) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £123,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed semi-detached house in Eston, Middlesbrough — asking £85,000",
    "area": "Eston, Middlesbrough",
    "outcode": "TS6",
@@ -26225,12 +27445,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£85,000 asking price",
    "value": [
-    123000,
+    130000,
     145000,
     167000
    ],
-   "value_label": "£123k–£167k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£130k–£167k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -26262,7 +27482,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-475",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (¼–½ mile), median £100,000 · conservative £93,500 (lower quartile of 11 three-bed terraced sales within 1 mile), realistic £100,000 (median of the 5 closest, ¼–½ mile away), optimistic £155,000 (upper quartile) · local averages within 1 mile: all homes £187,659 (144 sales), terraced £108,895 (22), three-bed £179,144 (64) · result HOLDS: the price is 35.8% below the conservative value and 40.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (TS8) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (¼–½ mile), median £100,000 · conservative £93,500 (lower quartile of 11 three-bed terraced sales within 1 mile), realistic £100,000 (median of the 5 closest, ¼–½ mile away), optimistic £155,000 (upper quartile) · local averages within 1 mile: all homes £187,659 (144 sales), terraced £108,895 (22), three-bed £179,144 (64) · result HOLDS: the price is 35.8% below the conservative value and 40.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (TS8) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £93,500), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Hemlington, Middlesbrough — guide £60,000",
    "area": "Hemlington, Middlesbrough",
    "outcode": "TS8",
@@ -26277,12 +27497,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£60,000 guide (a starting figure)",
    "value": [
-    93500,
+    85000,
     100000,
     155000
    ],
-   "value_label": "£93.5k–£155k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£85k–£155k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -26314,7 +27534,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-476",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (½–1 mile), median £205,000 · conservative £170,000 (lower quartile of 5 four-bed terraced sales within 1 mile), realistic £205,000 (median of the 5 closest, ½–1 mile away), optimistic £218,500 (upper quartile) · local averages within 1 mile: all homes £114,702 (208 sales), terraced £100,084 (138), four-bed £211,940 (10) · result HOLDS: the price is 45.9% below the conservative value and 55.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the postcode district (TS5) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (½–1 mile), median £205,000 · conservative £170,000 (lower quartile of 5 four-bed terraced sales within 1 mile), realistic £205,000 (median of the 5 closest, ½–1 mile away), optimistic £218,500 (upper quartile) · local averages within 1 mile: all homes £114,702 (208 sales), terraced £100,084 (138), four-bed £211,940 (10) · result HOLDS: the price is 45.9% below the conservative value and 55.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the postcode district (TS5) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £170,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Four-bed terraced house in Middlesbrough — offers over £92,000",
    "area": "Middlesbrough",
    "outcode": "TS5",
@@ -26329,13 +27549,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers over £92,000",
    "value": [
-    170000,
+    190000,
     205000,
     218500
    ],
-   "value_label": "£170k–£218.5k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£190k–£218.5k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -26366,7 +27586,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-477",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (¼–½ mile), median £172,425 · conservative £137,500 (lower quartile of 47 three-bed semi-detached sales within 1 mile), realistic £172,425 (median of the 5 closest, ¼–½ mile away), optimistic £173,713 (upper quartile) · local averages within 1 mile: all homes £146,753 (142 sales), semi-detached £149,507 (82), three-bed £142,176 (79) · result HOLDS: the price is 30.9% below the conservative value and 44.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (¼–½ mile), median £172,425 · conservative £137,500 (lower quartile of 47 three-bed semi-detached sales within 1 mile), realistic £172,425 (median of the 5 closest, ¼–½ mile away), optimistic £173,713 (upper quartile) · local averages within 1 mile: all homes £146,753 (142 sales), semi-detached £149,507 (82), three-bed £142,176 (79) · result HOLDS: the price is 30.9% below the conservative value and 44.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £137,500), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed semi-detached house in Middlesbrough — asking £95,000",
    "area": "Middlesbrough",
    "outcode": "TS3",
@@ -26381,12 +27601,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£95,000 asking price",
    "value": [
-    137500,
+    157425,
     172425,
     173713
    ],
-   "value_label": "£137.5k–£173.713k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£157.425k–£173.713k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -26418,7 +27638,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-478",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £110,000 · conservative £72,000 (lower quartile of 29 three-bed terraced sales within 1 mile), realistic £110,000 (median of the 5 closest, within ¼ mile), optimistic £115,000 (upper quartile) · local averages within 1 mile: all homes £95,240 (111 sales), terraced £80,083 (64), three-bed £106,739 (54) · result HOLDS: the price is 30.6% below the conservative value and 54.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £110,000 · conservative £72,000 (lower quartile of 29 three-bed terraced sales within 1 mile), realistic £110,000 (median of the 5 closest, within ¼ mile), optimistic £115,000 (upper quartile) · local averages within 1 mile: all homes £95,240 (111 sales), terraced £80,083 (64), three-bed £106,739 (54) · result HOLDS: the price is 30.6% below the conservative value and 54.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £72,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in North Ormesby, Middlesbrough — guide £50,000",
    "area": "North Ormesby, Middlesbrough",
    "outcode": "TS3",
@@ -26433,12 +27653,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£50,000 guide (a starting figure)",
    "value": [
-    72000,
+    95000,
     110000,
     115000
    ],
-   "value_label": "£72k–£115k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£95k–£115k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -26470,7 +27690,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-479",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (¼–½ mile), median £186,213 · conservative £136,750 (lower quartile of 42 three-bed semi-detached sales within 1 mile), realistic £186,213 (median of the 4 closest, ¼–½ mile away), optimistic £191,250 (upper quartile) · local averages within 1 mile: all homes £173,599 (141 sales), semi-detached £159,543 (75), three-bed £149,196 (71) · result HOLDS: the price is 30.5% below the conservative value and 49.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 4 sales (¼–½ mile), median £186,213 · conservative £136,750 (lower quartile of 42 three-bed semi-detached sales within 1 mile), realistic £186,213 (median of the 4 closest, ¼–½ mile away), optimistic £191,250 (upper quartile) · local averages within 1 mile: all homes £173,599 (141 sales), semi-detached £159,543 (75), three-bed £149,196 (71) · result HOLDS: the price is 30.5% below the conservative value and 49.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £136,750), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed semi-detached house in Ormesby, Middlesbrough — asking £95,000",
    "area": "Ormesby, Middlesbrough",
    "outcode": "TS7",
@@ -26485,13 +27705,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£95,000 asking price",
    "value": [
-    136750,
+    171213,
     186213,
     191250
    ],
-   "value_label": "£136.75k–£191.25k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£171.213k–£191.25k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -26522,7 +27742,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-480",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £125,000 · conservative £86,000 (lower quartile of 10 two-bed terraced sales within 1 mile), realistic £125,000 (median of the 3 closest, ¼–½ mile away), optimistic £124,938 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £154,820 (171 sales), terraced £101,554 (42), two-bed £136,138 (38) · result HOLDS: the price is 41.9% below the conservative value and 60.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £125,000 · conservative £86,000 (lower quartile of 10 two-bed terraced sales within 1 mile), realistic £125,000 (median of the 3 closest, ¼–½ mile away), optimistic £124,938 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £154,820 (171 sales), terraced £101,554 (42), two-bed £136,138 (38) · result HOLDS: the price is 41.9% below the conservative value and 60.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £86,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed terraced house in Normanby, Middlesbrough — closing 16 Dec, guide £50,000",
    "area": "Normanby, Middlesbrough",
    "outcode": "TS6",
@@ -26537,13 +27757,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£50,000 guide (a starting figure) · closing 16 Dec 2026",
    "value": [
-    86000,
+    109938,
     124938,
     125000
    ],
-   "value_label": "£86k–£125k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£109.938k–£125k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-16",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -26576,7 +27796,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-481",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £110,000 · conservative £110,000 (lower quartile of 35 three-bed semi-detached sales within 1 mile), realistic £110,000 (median of the 3 closest, within ¼ mile), optimistic £155,000 (upper quartile) · local averages within 1 mile: all homes £132,762 (132 sales), semi-detached £121,877 (63), three-bed £125,039 (73) · result HOLDS: the price is 31.8% below the conservative value and 31.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · offers over this figure are invited, as marketed: not a sold price · the postcode district (TS3) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £110,000 · conservative £110,000 (lower quartile of 35 three-bed semi-detached sales within 1 mile), realistic £110,000 (median of the 3 closest, within ¼ mile), optimistic £155,000 (upper quartile) · local averages within 1 mile: all homes £132,762 (132 sales), semi-detached £121,877 (63), three-bed £125,039 (73) · result HOLDS: the price is 31.8% below the conservative value and 31.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · offers over this figure are invited, as marketed: not a sold price · the postcode district (TS3) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £110,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed semi-detached house in Middlesbrough — offers over £75,000",
    "area": "Middlesbrough",
    "outcode": "TS3",
@@ -26591,13 +27811,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers over £75,000",
    "value": [
-    110000,
+    95000,
     110000,
     155000
    ],
-   "value_label": "£110k–£155k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£95k–£155k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -26628,7 +27848,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-482",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 30 sales (½–1 mile), median £110,000 · conservative £93,900 (lower quartile of 29 three-bed terraced sales within 1 mile), realistic £110,000 (median of the 29 closest, ½–1 mile away), optimistic £140,000 (upper quartile) · local averages within 1 mile: all homes £121,246 (127 sales), terraced £111,840 (62), three-bed £130,853 (68) · result HOLDS: the price is 30.8% below the conservative value and 40.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · sold with a tenant, as marketed; the same house may be listed twice at this price (UNVERIFIED)",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 30 sales (½–1 mile), median £110,000 · conservative £93,900 (lower quartile of 29 three-bed terraced sales within 1 mile), realistic £110,000 (median of the 29 closest, ½–1 mile away), optimistic £140,000 (upper quartile) · local averages within 1 mile: all homes £121,246 (127 sales), terraced £111,840 (62), three-bed £130,853 (68) · result HOLDS: the price is 30.8% below the conservative value and 40.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · sold with a tenant, as marketed; the same house may be listed twice at this price (UNVERIFIED) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £93,900), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Norton, Stockton-on-Tees — asking £65,000",
    "area": "Norton, Stockton-on-Tees",
    "outcode": "TS20",
@@ -26643,12 +27863,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£65,000 asking price",
    "value": [
-    93900,
+    95000,
     110000,
     140000
    ],
-   "value_label": "£93.9k–£140k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£95k–£140k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -26680,7 +27900,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-483",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 10 sales (¼–½ mile), median £135,250 · conservative £116,000 (lower quartile of 29 two-bed semi-detached sales within 1 mile), realistic £135,250 (median of the 10 closest, ¼–½ mile away), optimistic £152,000 (upper quartile) · local averages within 1 mile: all homes £150,053 (209 sales), semi-detached £150,401 (121), two-bed £129,663 (69) · result HOLDS: the price is 31.1% below the conservative value and 40.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · sold with a tenant, as marketed; tenancy terms to confirm · offers over this figure are invited, as marketed: not a sold price · the postcode district (TS20) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 10 sales (¼–½ mile), median £135,250 · conservative £116,000 (lower quartile of 29 two-bed semi-detached sales within 1 mile), realistic £135,250 (median of the 10 closest, ¼–½ mile away), optimistic £152,000 (upper quartile) · local averages within 1 mile: all homes £150,053 (209 sales), semi-detached £150,401 (121), two-bed £129,663 (69) · result HOLDS: the price is 31.1% below the conservative value and 40.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · sold with a tenant, as marketed; tenancy terms to confirm · offers over this figure are invited, as marketed: not a sold price · the postcode district (TS20) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £116,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed semi-detached house in Stockton-on-Tees — offers over £79,950",
    "area": "Stockton-on-Tees",
    "outcode": "TS20",
@@ -26695,12 +27915,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers over £79,950",
    "value": [
-    116000,
+    120250,
     135250,
     152000
    ],
-   "value_label": "£116k–£152k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£120.25k–£152k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -26732,7 +27952,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-484",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (¼–½ mile), median £200,000 · conservative £90,000 (lower quartile of 25 three-bed terraced sales within 1 mile), realistic £200,000 (median of the 5 closest, ¼–½ mile away), optimistic £140,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £118,936 (99 sales), terraced £107,059 (52), three-bed £132,128 (52) · result HOLDS: the price is 33.3% below the conservative value and 70.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the comparable sales include new-build houses, so the conservative value is the safer guide · the postcode district (TS18) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (¼–½ mile), median £200,000 · conservative £90,000 (lower quartile of 25 three-bed terraced sales within 1 mile), realistic £200,000 (median of the 5 closest, ¼–½ mile away), optimistic £140,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £118,936 (99 sales), terraced £107,059 (52), three-bed £132,128 (52) · result HOLDS: the price is 33.3% below the conservative value and 70.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the comparable sales include new-build houses, so the conservative value is the safer guide · the postcode district (TS18) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £90,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Stockton-on-Tees — guide £60,000",
    "area": "Stockton-on-Tees",
    "outcode": "TS18",
@@ -26747,12 +27967,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£60,000 guide (a starting figure)",
    "value": [
-    90000,
+    125000,
     140000,
     200000
    ],
-   "value_label": "£90k–£200k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£125k–£200k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -26784,7 +28004,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-485",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (½–1 mile), median £230,000 · conservative £205,500 (lower quartile of 4 four-bed semi-detached sales within 1 mile), realistic £240,000 (median of the 4 closest, ½–1 mile away), optimistic £266,249 (upper quartile) · local averages within 1 mile: all homes £140,871 (156 sales), semi-detached £170,796 (41), four-bed £217,107 (23) · result HOLDS: the price is 46.5% below the conservative value and 54.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers over this figure are invited, as marketed: not a sold price · four bedrooms over three storeys; only four matching sales, up to 1 mile away",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (½–1 mile), median £230,000 · conservative £205,500 (lower quartile of 4 four-bed semi-detached sales within 1 mile), realistic £240,000 (median of the 4 closest, ½–1 mile away), optimistic £266,249 (upper quartile) · local averages within 1 mile: all homes £140,871 (156 sales), semi-detached £170,796 (41), four-bed £217,107 (23) · result HOLDS: the price is 46.5% below the conservative value and 54.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers over this figure are invited, as marketed: not a sold price · four bedrooms over three storeys; only four matching sales, up to 1 mile away · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £205,500), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Four-bed semi-detached house in Stockton-on-Tees — offers over £110,000",
    "area": "Stockton-on-Tees",
    "outcode": "TS18",
@@ -26799,13 +28019,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers over £110,000",
    "value": [
-    205500,
+    225000,
     240000,
     266249
    ],
-   "value_label": "£205.5k–£266.249k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£225k–£266.249k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -26836,7 +28056,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-486",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £76,600 · conservative £75,000 (lower quartile of 27 three-bed terraced sales within 1 mile), realistic £76,600 (median of the 3 closest, within ¼ mile), optimistic £115,000 (upper quartile) · local averages within 1 mile: all homes £160,819 (180 sales), terraced £88,805 (61), three-bed £171,282 (86) · result HOLDS: the price is 80.0% below the conservative value and 80.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the stress test notes sales of £75,000 and more on the same street: read the legal pack for the reason",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £76,600 · conservative £75,000 (lower quartile of 27 three-bed terraced sales within 1 mile), realistic £76,600 (median of the 3 closest, within ¼ mile), optimistic £115,000 (upper quartile) · local averages within 1 mile: all homes £160,819 (180 sales), terraced £88,805 (61), three-bed £171,282 (86) · result HOLDS: the price is 80.0% below the conservative value and 80.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the stress test notes sales of £75,000 and more on the same street: read the legal pack for the reason · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £75,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Stockton-on-Tees — closing 2 Dec, guide £15,000",
    "area": "Stockton-on-Tees",
    "outcode": "TS19",
@@ -26851,13 +28071,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£15,000 guide (a starting figure) · closing 2 Dec 2026",
    "value": [
-    75000,
+    61600,
     76600,
     115000
    ],
-   "value_label": "£75k–£115k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£61.6k–£115k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "auction_date": "2026-12-02",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -26890,7 +28110,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-487",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £87,999 · conservative £57,000 (lower quartile of 21 two-bed terraced sales within 1 mile), realistic £87,999 (median of the 3 closest, within ¼ mile), optimistic £90,000 (upper quartile) · local averages within 1 mile: all homes £137,734 (167 sales), terraced £89,546 (70), two-bed £106,380 (39) · result HOLDS: the price is 38.6% below the conservative value and 60.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers over this figure are invited, as marketed: not a sold price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the postcode district (TS19) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £87,999 · conservative £57,000 (lower quartile of 21 two-bed terraced sales within 1 mile), realistic £87,999 (median of the 3 closest, within ¼ mile), optimistic £90,000 (upper quartile) · local averages within 1 mile: all homes £137,734 (167 sales), terraced £89,546 (70), two-bed £106,380 (39) · result HOLDS: the price is 38.6% below the conservative value and 60.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers over this figure are invited, as marketed: not a sold price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the postcode district (TS19) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £57,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed terraced house in Stockton-on-Tees — offers over £35,000",
    "area": "Stockton-on-Tees",
    "outcode": "TS19",
@@ -26905,13 +28125,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers over £35,000",
    "value": [
-    57000,
+    72999,
     87999,
     90000
    ],
-   "value_label": "£57k–£90k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£72.999k–£90k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -26942,7 +28162,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-488",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 15 sales (½–1 mile), median £107,000 · conservative £97,500 (lower quartile of 15 three-bed terraced sales within 1 mile), realistic £107,000 (median of the 15 closest, ½–1 mile away), optimistic £132,500 (upper quartile) · local averages within 1 mile: all homes £152,225 (101 sales), terraced £114,338 (39), three-bed £160,911 (45) · result HOLDS: the price is 46.7% below the conservative value and 51.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 15 sales (½–1 mile), median £107,000 · conservative £97,500 (lower quartile of 15 three-bed terraced sales within 1 mile), realistic £107,000 (median of the 15 closest, ½–1 mile away), optimistic £132,500 (upper quartile) · local averages within 1 mile: all homes £152,225 (101 sales), terraced £114,338 (39), three-bed £160,911 (45) · result HOLDS: the price is 46.7% below the conservative value and 51.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £97,500), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Hartlepool — closing 15 Dec, guide £52,000",
    "area": "Hartlepool",
    "outcode": "TS25",
@@ -26957,12 +28177,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£52,000 guide (a starting figure) · closing 15 Dec 2026",
    "value": [
-    97500,
+    92000,
     107000,
     132500
    ],
-   "value_label": "£97.5k–£132.5k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£92k–£132.5k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
@@ -26996,7 +28216,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-489",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 14 sales (¼–½ mile), median £82,999 · conservative £66,750 (lower quartile of 20 two-bed terraced sales within 1 mile), realistic £83,999 (median of the 13 closest, ¼–½ mile away), optimistic £95,125 (upper quartile) · local averages within 1 mile: all homes £142,581 (172 sales), terraced £92,741 (83), two-bed £91,839 (33) · result HOLDS: the price is 41.6% below the conservative value and 53.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 14 sales (¼–½ mile), median £82,999 · conservative £66,750 (lower quartile of 20 two-bed terraced sales within 1 mile), realistic £83,999 (median of the 13 closest, ¼–½ mile away), optimistic £95,125 (upper quartile) · local averages within 1 mile: all homes £142,581 (172 sales), terraced £92,741 (83), two-bed £91,839 (33) · result HOLDS: the price is 41.6% below the conservative value and 53.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £66,750), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed terraced house in Hartlepool — guide £39,000",
    "area": "Hartlepool",
    "outcode": "TS25",
@@ -27011,12 +28231,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£39,000 guide (a starting figure)",
    "value": [
-    66750,
+    68999,
     83999,
     95125
    ],
-   "value_label": "£66.75k–£95.125k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£68.999k–£95.125k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -27048,7 +28268,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-490",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 13 sales (¼–½ mile), median £140,000 · conservative £128,750 (lower quartile of 44 three-bed semi-detached sales within 1 mile), realistic £140,000 (median of the 13 closest, ¼–½ mile away), optimistic £192,500 (upper quartile) · local averages within 1 mile: all homes £133,118 (225 sales), semi-detached £167,825 (66), three-bed £133,531 (92) · result HOLDS: the price is 41.7% below the conservative value and 46.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · the postcode district (TS26) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 13 sales (¼–½ mile), median £140,000 · conservative £128,750 (lower quartile of 44 three-bed semi-detached sales within 1 mile), realistic £140,000 (median of the 13 closest, ¼–½ mile away), optimistic £192,500 (upper quartile) · local averages within 1 mile: all homes £133,118 (225 sales), semi-detached £167,825 (66), three-bed £133,531 (92) · result HOLDS: the price is 41.7% below the conservative value and 46.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · the postcode district (TS26) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £128,750), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed semi-detached house in Hartlepool — asking £75,000",
    "area": "Hartlepool",
    "outcode": "TS26",
@@ -27063,12 +28283,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£75,000 asking price",
    "value": [
-    128750,
+    125000,
     140000,
     192500
    ],
-   "value_label": "£128.75k–£192.5k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£125k–£192.5k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -27100,7 +28320,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-491",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 11 sales (≤ ¼ mile), median £80,000 · conservative £64,800 (lower quartile of 29 two-bed terraced sales within 1 mile), realistic £81,000 (median of the 10 closest, within ¼ mile), optimistic £89,999 (upper quartile) · local averages within 1 mile: all homes £133,748 (206 sales), terraced £87,555 (104), two-bed £89,887 (49) · result HOLDS: the price is 87.7% below the conservative value and 90.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the stress test notes that a guide this low usually reflects a serious defect or problem: read the legal pack",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 11 sales (≤ ¼ mile), median £80,000 · conservative £64,800 (lower quartile of 29 two-bed terraced sales within 1 mile), realistic £81,000 (median of the 10 closest, within ¼ mile), optimistic £89,999 (upper quartile) · local averages within 1 mile: all homes £133,748 (206 sales), terraced £87,555 (104), two-bed £89,887 (49) · result HOLDS: the price is 87.7% below the conservative value and 90.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the stress test notes that a guide this low usually reflects a serious defect or problem: read the legal pack · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £64,800), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed terraced house in Hartlepool — closing 2 Dec, guide £8,000",
    "area": "Hartlepool",
    "outcode": "TS25",
@@ -27115,12 +28335,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£8,000 guide (a starting figure) · closing 2 Dec 2026",
    "value": [
-    64800,
+    66000,
     81000,
     89999
    ],
-   "value_label": "£64.8k–£89.999k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£66k–£89.999k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "auction_date": "2026-12-02",
    "tax": "SDLT_RES_HIGHER",
@@ -27154,7 +28374,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-492",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 11 sales (≤ ¼ mile), median £80,000 · conservative £64,850 (lower quartile of 30 two-bed terraced sales within 1 mile), realistic £81,000 (median of the 10 closest, within ¼ mile), optimistic £91,499 (upper quartile) · local averages within 1 mile: all homes £132,274 (212 sales), terraced £87,030 (107), two-bed £91,069 (50) · result HOLDS: the price is 84.6% below the conservative value and 87.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · external inspection only, per the listing: expect major works or a title issue; read the legal pack",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 11 sales (≤ ¼ mile), median £80,000 · conservative £64,850 (lower quartile of 30 two-bed terraced sales within 1 mile), realistic £81,000 (median of the 10 closest, within ¼ mile), optimistic £91,499 (upper quartile) · local averages within 1 mile: all homes £132,274 (212 sales), terraced £87,030 (107), two-bed £91,069 (50) · result HOLDS: the price is 84.6% below the conservative value and 87.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · external inspection only, per the listing: expect major works or a title issue; read the legal pack · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £64,850), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed terraced house in Hartlepool — closing 15 Dec, guide £10,000",
    "area": "Hartlepool",
    "outcode": "TS25",
@@ -27169,12 +28389,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£10,000 guide (a starting figure) · closing 15 Dec 2026",
    "value": [
-    64850,
+    66000,
     81000,
     91499
    ],
-   "value_label": "£64.85k–£91.499k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£66k–£91.499k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "auction_date": "2026-12-15",
    "tax": "SDLT_RES_HIGHER",
@@ -27208,7 +28428,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-493",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 11 sales (≤ ¼ mile), median £80,000 · conservative £64,950 (lower quartile of 28 two-bed terraced sales within 1 mile), realistic £81,999 (median of the 9 closest, within ¼ mile), optimistic £90,499 (upper quartile) · local averages within 1 mile: all homes £134,870 (205 sales), terraced £87,665 (102), two-bed £90,782 (48) · result HOLDS: the price is 40.0% below the conservative value and 52.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 11 sales (≤ ¼ mile), median £80,000 · conservative £64,950 (lower quartile of 28 two-bed terraced sales within 1 mile), realistic £81,999 (median of the 9 closest, within ¼ mile), optimistic £90,499 (upper quartile) · local averages within 1 mile: all homes £134,870 (205 sales), terraced £87,665 (102), two-bed £90,782 (48) · result HOLDS: the price is 40.0% below the conservative value and 52.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · the guide is a starting figure, not a price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £64,950), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed terraced house in Hartlepool — closing 16 Dec, guide £39,000",
    "area": "Hartlepool",
    "outcode": "TS25",
@@ -27223,12 +28443,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£39,000 guide (a starting figure) · closing 16 Dec 2026",
    "value": [
-    64950,
+    66999,
     81999,
     90499
    ],
-   "value_label": "£64.95k–£90.499k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£66.999k–£90.499k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "auction_date": "2026-12-16",
    "tax": "SDLT_RES_HIGHER",
@@ -27262,7 +28482,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-494",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 11 sales (≤ ¼ mile), median £80,000 · conservative £64,850 (lower quartile of 30 two-bed terraced sales within 1 mile), realistic £81,000 (median of the 10 closest, within ¼ mile), optimistic £88,749 (upper quartile) · local averages within 1 mile: all homes £133,750 (215 sales), terraced £87,928 (108), two-bed £89,869 (50) · result HOLDS: the price is 32.2% below the conservative value and 45.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 11 sales (≤ ¼ mile), median £80,000 · conservative £64,850 (lower quartile of 30 two-bed terraced sales within 1 mile), realistic £81,000 (median of the 10 closest, within ¼ mile), optimistic £88,749 (upper quartile) · local averages within 1 mile: all homes £133,750 (215 sales), terraced £87,928 (108), two-bed £89,869 (50) · result HOLDS: the price is 32.2% below the conservative value and 45.7% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £64,850), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed terraced house in Hartlepool — guide £44,000",
    "area": "Hartlepool",
    "outcode": "TS25",
@@ -27277,12 +28497,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£44,000 guide (a starting figure)",
    "value": [
-    64850,
+    66000,
     81000,
     88749
    ],
-   "value_label": "£64.85k–£88.749k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£66k–£88.749k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -27314,7 +28534,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-495",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 10 sales (≤ ¼ mile), median £74,840 · conservative £66,000 (lower quartile of 43 three-bed terraced sales within 1 mile), realistic £74,840 (median of the 10 closest, within ¼ mile), optimistic £127,500 (upper quartile) · local averages within 1 mile: all homes £130,461 (222 sales), terraced £86,917 (117), three-bed £135,911 (103) · result HOLDS: the price is 47.0% below the conservative value and 53.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 10 sales (≤ ¼ mile), median £74,840 · conservative £66,000 (lower quartile of 43 three-bed terraced sales within 1 mile), realistic £74,840 (median of the 10 closest, within ¼ mile), optimistic £127,500 (upper quartile) · local averages within 1 mile: all homes £130,461 (222 sales), terraced £86,917 (117), three-bed £135,911 (103) · result HOLDS: the price is 47.0% below the conservative value and 53.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £66,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Hartlepool — closing 1 Dec, guide £35,000",
    "area": "Hartlepool",
    "outcode": "TS25",
@@ -27329,12 +28549,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£35,000 guide (a starting figure) · closing 1 Dec 2026",
    "value": [
-    66000,
+    59840,
     74840,
     127500
    ],
-   "value_label": "£66k–£127.5k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£59.84k–£127.5k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "auction_date": "2026-12-01",
    "tax": "SDLT_RES_HIGHER",
@@ -27368,7 +28588,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-496",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 10 sales (≤ ¼ mile), median £74,840 · conservative £64,500 (lower quartile of 39 three-bed terraced sales within 1 mile), realistic £74,840 (median of the 10 closest, within ¼ mile), optimistic £130,000 (upper quartile) · local averages within 1 mile: all homes £134,675 (209 sales), terraced £88,315 (104), three-bed £136,805 (98) · result HOLDS: the price is 39.5% below the conservative value and 47.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 10 sales (≤ ¼ mile), median £74,840 · conservative £64,500 (lower quartile of 39 three-bed terraced sales within 1 mile), realistic £74,840 (median of the 10 closest, within ¼ mile), optimistic £130,000 (upper quartile) · local averages within 1 mile: all homes £134,675 (209 sales), terraced £88,315 (104), three-bed £136,805 (98) · result HOLDS: the price is 39.5% below the conservative value and 47.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £64,500), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Hartlepool — guide £39,000",
    "area": "Hartlepool",
    "outcode": "TS25",
@@ -27383,12 +28603,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£39,000 guide (a starting figure)",
    "value": [
-    64500,
+    59840,
     74840,
     130000
    ],
-   "value_label": "£64.5k–£130k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£59.84k–£130k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -27420,7 +28640,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-497",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 9 sales (≤ ¼ mile), median £75,000 · conservative £65,500 (lower quartile of 42 three-bed terraced sales within 1 mile), realistic £75,000 (median of the 9 closest, within ¼ mile), optimistic £127,500 (upper quartile) · local averages within 1 mile: all homes £133,400 (219 sales), terraced £87,822 (111), three-bed £136,313 (102) · result HOLDS: the price is 31.3% below the conservative value and 40.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 9 sales (≤ ¼ mile), median £75,000 · conservative £65,500 (lower quartile of 42 three-bed terraced sales within 1 mile), realistic £75,000 (median of the 9 closest, within ¼ mile), optimistic £127,500 (upper quartile) · local averages within 1 mile: all homes £133,400 (219 sales), terraced £87,822 (111), three-bed £136,313 (102) · result HOLDS: the price is 31.3% below the conservative value and 40.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £65,500), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Hartlepool — guide £45,000",
    "area": "Hartlepool",
    "outcode": "TS25",
@@ -27435,12 +28655,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£45,000 guide (a starting figure)",
    "value": [
-    65500,
+    60000,
     75000,
     127500
    ],
-   "value_label": "£65.5k–£127.5k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£60k–£127.5k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -27472,7 +28692,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-498",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (½–1 mile), median £170,000 · conservative £156,250 (lower quartile of 8 four-bed terraced sales within 1 mile), realistic £170,000 (median of the 8 closest, ½–1 mile away), optimistic £184,988 (upper quartile) · local averages within 1 mile: all homes £142,280 (171 sales), terraced £92,741 (83), four-bed £240,038 (25) · result HOLDS: the price is 55.2% below the conservative value and 58.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers over this figure are invited, as marketed: not a sold price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (½–1 mile), median £170,000 · conservative £156,250 (lower quartile of 8 four-bed terraced sales within 1 mile), realistic £170,000 (median of the 8 closest, ½–1 mile away), optimistic £184,988 (upper quartile) · local averages within 1 mile: all homes £142,280 (171 sales), terraced £92,741 (83), four-bed £240,038 (25) · result HOLDS: the price is 55.2% below the conservative value and 58.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · offers over this figure are invited, as marketed: not a sold price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £156,250), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Four-bed terraced house in Hartlepool — offers over £70,000",
    "area": "Hartlepool",
    "outcode": "TS25",
@@ -27487,13 +28707,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers over £70,000",
    "value": [
-    156250,
+    155000,
     170000,
     184988
    ],
-   "value_label": "£156.25k–£184.988k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£155k–£184.988k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -27524,7 +28744,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-499",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (≤ ¼ mile), median £73,400 · conservative £64,850 (lower quartile of 38 two-bed terraced sales within 1 mile), realistic £81,999 (median of the 7 closest, within ¼ mile), optimistic £91,499 (upper quartile) · local averages within 1 mile: all homes £134,299 (244 sales), terraced £87,334 (133), two-bed £87,260 (58) · result HOLDS: the price is 38.3% below the conservative value and 51.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (≤ ¼ mile), median £73,400 · conservative £64,850 (lower quartile of 38 two-bed terraced sales within 1 mile), realistic £81,999 (median of the 7 closest, within ¼ mile), optimistic £91,499 (upper quartile) · local averages within 1 mile: all homes £134,299 (244 sales), terraced £87,334 (133), two-bed £87,260 (58) · result HOLDS: the price is 38.3% below the conservative value and 51.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £64,850), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed terraced house in Hartlepool — asking £40,000",
    "area": "Hartlepool",
    "outcode": "TS25",
@@ -27539,12 +28759,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£40,000 asking price",
    "value": [
-    64850,
+    66999,
     81999,
     91499
    ],
-   "value_label": "£64.85k–£91.499k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£66.999k–£91.499k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -27576,7 +28796,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-500",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (½–1 mile), median £127,000 · conservative £119,500 (lower quartile of 7 two-bed semi-detached sales within 1 mile), realistic £127,000 (median of the 7 closest, ½–1 mile away), optimistic £155,750 (upper quartile) · local averages within 1 mile: all homes £139,854 (192 sales), semi-detached £172,803 (74), two-bed £89,908 (36) · result HOLDS: the price is 41.4% below the conservative value and 44.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (½–1 mile), median £127,000 · conservative £119,500 (lower quartile of 7 two-bed semi-detached sales within 1 mile), realistic £127,000 (median of the 7 closest, ½–1 mile away), optimistic £155,750 (upper quartile) · local averages within 1 mile: all homes £139,854 (192 sales), semi-detached £172,803 (74), two-bed £89,908 (36) · result HOLDS: the price is 41.4% below the conservative value and 44.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £119,500), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed semi-detached house in Hartlepool — offers over £70,000",
    "area": "Hartlepool",
    "outcode": "TS25",
@@ -27591,13 +28811,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers over £70,000",
    "value": [
-    119500,
+    112000,
     127000,
     155750
    ],
-   "value_label": "£119.5k–£155.75k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£112k–£155.75k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -27628,7 +28848,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-501",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (≤ ¼ mile), median £78,119 · conservative £58,175 (lower quartile of 31 two-bed terraced sales within 1 mile), realistic £78,119 (median of the 7 closest, within ¼ mile), optimistic £86,999 (upper quartile) · local averages within 1 mile: all homes £129,173 (231 sales), terraced £85,985 (127), two-bed £84,494 (55) · result HOLDS: the price is 39.8% below the conservative value and 55.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the postcode district (TS26) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 7 sales (≤ ¼ mile), median £78,119 · conservative £58,175 (lower quartile of 31 two-bed terraced sales within 1 mile), realistic £78,119 (median of the 7 closest, within ¼ mile), optimistic £86,999 (upper quartile) · local averages within 1 mile: all homes £129,173 (231 sales), terraced £85,985 (127), two-bed £84,494 (55) · result HOLDS: the price is 39.8% below the conservative value and 55.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the postcode district (TS26) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £58,175), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed terraced house in Hartlepool — guide £35,000",
    "area": "Hartlepool",
    "outcode": "TS26",
@@ -27643,12 +28863,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£35,000 guide (a starting figure)",
    "value": [
-    58175,
+    63119,
     78119,
     86999
    ],
-   "value_label": "£58.175k–£86.999k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£63.119k–£86.999k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -27680,7 +28900,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-502",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (≤ ¼ mile), median £68,435 · conservative £58,175 (lower quartile of 27 two-bed terraced sales within 1 mile), realistic £68,435 (median of the 6 closest, within ¼ mile), optimistic £88,999 (upper quartile) · local averages within 1 mile: all homes £130,958 (209 sales), terraced £88,075 (114), two-bed £79,812 (47) · result HOLDS: the price is 57.0% below the conservative value and 63.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (≤ ¼ mile), median £68,435 · conservative £58,175 (lower quartile of 27 two-bed terraced sales within 1 mile), realistic £68,435 (median of the 6 closest, within ¼ mile), optimistic £88,999 (upper quartile) · local averages within 1 mile: all homes £130,958 (209 sales), terraced £88,075 (114), two-bed £79,812 (47) · result HOLDS: the price is 57.0% below the conservative value and 63.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £58,175), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed terraced house in Hartlepool — guide £25,000",
    "area": "Hartlepool",
    "outcode": "TS24",
@@ -27695,12 +28915,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£25,000 guide (a starting figure)",
    "value": [
-    58175,
+    53435,
     68435,
     88999
    ],
-   "value_label": "£58.175k–£88.999k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£53.435k–£88.999k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -27732,7 +28952,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-503",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (≤ ¼ mile), median £68,435 · conservative £58,750 (lower quartile of 33 two-bed terraced sales within 1 mile), realistic £68,435 (median of the 6 closest, within ¼ mile), optimistic £87,999 (upper quartile) · local averages within 1 mile: all homes £127,212 (233 sales), terraced £85,716 (130), two-bed £83,199 (56) · result HOLDS: the price is 40.4% below the conservative value and 48.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the postcode district (TS26) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (≤ ¼ mile), median £68,435 · conservative £58,750 (lower quartile of 33 two-bed terraced sales within 1 mile), realistic £68,435 (median of the 6 closest, within ¼ mile), optimistic £87,999 (upper quartile) · local averages within 1 mile: all homes £127,212 (233 sales), terraced £85,716 (130), two-bed £83,199 (56) · result HOLDS: the price is 40.4% below the conservative value and 48.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · sold with a tenant, as marketed; tenancy terms to confirm · the guide is a starting figure, not a price · the postcode district (TS26) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £58,750), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed terraced house in Hartlepool — guide £35,000",
    "area": "Hartlepool",
    "outcode": "TS26",
@@ -27747,12 +28967,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£35,000 guide (a starting figure)",
    "value": [
-    58750,
+    53435,
     68435,
     87999
    ],
-   "value_label": "£58.75k–£87.999k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£53.435k–£87.999k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -27784,7 +29004,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-504",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £95,000 · conservative £94,950 (lower quartile of 17 three-bed terraced sales within 1 mile), realistic £95,000 (median of the 5 closest, within ¼ mile), optimistic £120,000 (upper quartile) · local averages within 1 mile: all homes £142,702 (122 sales), terraced £105,914 (44), three-bed £152,317 (55) · result HOLDS: the price is 42.1% below the conservative value and 42.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £95,000 · conservative £94,950 (lower quartile of 17 three-bed terraced sales within 1 mile), realistic £95,000 (median of the 5 closest, within ¼ mile), optimistic £120,000 (upper quartile) · local averages within 1 mile: all homes £142,702 (122 sales), terraced £105,914 (44), three-bed £152,317 (55) · result HOLDS: the price is 42.1% below the conservative value and 42.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £94,950), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Brierton, Hartlepool — guide £55,000",
    "area": "Brierton, Hartlepool",
    "outcode": "TS25",
@@ -27799,12 +29019,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£55,000 guide (a starting figure)",
    "value": [
-    94950,
+    80000,
     95000,
     120000
    ],
-   "value_label": "£94.95k–£120k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£80k–£120k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -27836,7 +29056,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-505",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (¼–½ mile), median £137,500 · conservative £136,750 (lower quartile of 22 two-bed semi-detached sales within 1 mile), realistic £137,500 (median of the 5 closest, ¼–½ mile away), optimistic £173,750 (upper quartile) · local averages within 1 mile: all homes £161,906 (149 sales), semi-detached £169,486 (76), two-bed £137,633 (47) · result HOLDS: the price is 45.2% below the conservative value and 45.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (¼–½ mile), median £137,500 · conservative £136,750 (lower quartile of 22 two-bed semi-detached sales within 1 mile), realistic £137,500 (median of the 5 closest, ¼–½ mile away), optimistic £173,750 (upper quartile) · local averages within 1 mile: all homes £161,906 (149 sales), semi-detached £169,486 (76), two-bed £137,633 (47) · result HOLDS: the price is 45.2% below the conservative value and 45.5% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £136,750), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed semi-detached house in Hartlepool — asking £75,000",
    "area": "Hartlepool",
    "outcode": "TS25",
@@ -27851,12 +29071,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£75,000 asking price",
    "value": [
-    136750,
+    122500,
     137500,
     173750
    ],
-   "value_label": "£136.75k–£173.75k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£122.5k–£173.75k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -27888,7 +29108,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-506",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £260,000 · conservative £220,000 (lower quartile of 7 three-bed detached sales within 1 mile), realistic £260,000 (median of the 3 closest, ¼–½ mile away), optimistic £258,500 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £131,890 (259 sales), detached £308,925 (20), three-bed £132,034 (112) · result HOLDS: the price is 43.2% below the conservative value and 51.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers around this figure are invited, as marketed: not a sold price · the postcode district (TS26) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £260,000 · conservative £220,000 (lower quartile of 7 three-bed detached sales within 1 mile), realistic £260,000 (median of the 3 closest, ¼–½ mile away), optimistic £258,500 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £131,890 (259 sales), detached £308,925 (20), three-bed £132,034 (112) · result HOLDS: the price is 43.2% below the conservative value and 51.9% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers around this figure are invited, as marketed: not a sold price · the postcode district (TS26) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £220,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed detached house in Hartlepool — offers around £125,000",
    "area": "Hartlepool",
    "outcode": "TS26",
@@ -27903,13 +29123,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers around £125,000",
    "value": [
-    220000,
+    243500,
     258500,
     260000
    ],
-   "value_label": "£220k–£260k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£243.5k–£260k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -27940,7 +29160,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-507",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £81,999 · conservative £61,200 (lower quartile of 38 two-bed terraced sales within 1 mile), realistic £81,999 (median of the 3 closest, within ¼ mile), optimistic £92,750 (upper quartile) · local averages within 1 mile: all homes £130,521 (259 sales), terraced £86,046 (141), two-bed £82,867 (59) · result HOLDS: the price is 34.6% below the conservative value and 51.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (TS26) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £81,999 · conservative £61,200 (lower quartile of 38 two-bed terraced sales within 1 mile), realistic £81,999 (median of the 3 closest, within ¼ mile), optimistic £92,750 (upper quartile) · local averages within 1 mile: all homes £130,521 (259 sales), terraced £86,046 (141), two-bed £82,867 (59) · result HOLDS: the price is 34.6% below the conservative value and 51.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (TS26) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £61,200), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed terraced house in Hartlepool — guide £40,000",
    "area": "Hartlepool",
    "outcode": "TS26",
@@ -27955,13 +29175,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£40,000 guide (a starting figure)",
    "value": [
-    61200,
+    66999,
     81999,
     92750
    ],
-   "value_label": "£61.2k–£92.75k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£66.999k–£92.75k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -27992,7 +29212,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-508",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £310,000 · conservative £245,000 (lower quartile of 3 four-bed terraced sales within 1 mile), realistic £310,000 (median of the 3 closest, ¼–½ mile away), optimistic £330,000 (upper quartile) · local averages within 1 mile: all homes £148,435 (23 sales), terraced £163,857 (14), four-bed £272,500 (4) · result HOLDS: the price is 34.7% below the conservative value and 48.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · the postcode district (TS24) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £310,000 · conservative £245,000 (lower quartile of 3 four-bed terraced sales within 1 mile), realistic £310,000 (median of the 3 closest, ¼–½ mile away), optimistic £330,000 (upper quartile) · local averages within 1 mile: all homes £148,435 (23 sales), terraced £163,857 (14), four-bed £272,500 (4) · result HOLDS: the price is 34.7% below the conservative value and 48.4% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · an asking price, not a sold price · the postcode district (TS24) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £245,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Four-bed terraced house in Headland, Hartlepool — asking £159,950",
    "area": "Headland, Hartlepool",
    "outcode": "TS24",
@@ -28007,13 +29227,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£159,950 asking price",
    "value": [
-    245000,
+    295000,
     310000,
     330000
    ],
-   "value_label": "£245k–£330k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£295k–£330k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -28044,7 +29264,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-509",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £145,000 · conservative £128,750 (lower quartile of 44 three-bed semi-detached sales within 1 mile), realistic £145,000 (median of the 3 closest, within ¼ mile), optimistic £175,000 (upper quartile) · local averages within 1 mile: all homes £155,987 (255 sales), semi-detached £143,729 (74), three-bed £147,546 (101) · result HOLDS: the price is 37.9% below the conservative value and 44.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (≤ ¼ mile), median £145,000 · conservative £128,750 (lower quartile of 44 three-bed semi-detached sales within 1 mile), realistic £145,000 (median of the 3 closest, within ¼ mile), optimistic £175,000 (upper quartile) · local averages within 1 mile: all homes £155,987 (255 sales), semi-detached £143,729 (74), three-bed £147,546 (101) · result HOLDS: the price is 37.9% below the conservative value and 44.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £128,750), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed semi-detached house in Hartlepool — asking £80,000",
    "area": "Hartlepool",
    "outcode": "TS24",
@@ -28059,13 +29279,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£80,000 asking price",
    "value": [
-    128750,
+    130000,
     145000,
     175000
    ],
-   "value_label": "£128.75k–£175k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£130k–£175k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -28096,7 +29316,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-510",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (≤ ¼ mile), median £123,500 · conservative £133,500 (lower quartile of 47 three-bed semi-detached sales within 1 mile), realistic £115,000 (median of the 7 closest, within ¼ mile), optimistic £183,750 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £148,830 (217 sales), semi-detached £176,623 (77), three-bed £135,484 (99) · result HOLDS: the price is 41.6% below the conservative value and 32.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (≤ ¼ mile), median £123,500 · conservative £133,500 (lower quartile of 47 three-bed semi-detached sales within 1 mile), realistic £115,000 (median of the 7 closest, within ¼ mile), optimistic £183,750 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £148,830 (217 sales), semi-detached £176,623 (77), three-bed £135,484 (99) · result HOLDS: the price is 41.6% below the conservative value and 32.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £115,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed semi-detached house in Hartlepool — guide £78,000",
    "area": "Hartlepool",
    "outcode": "TS25",
@@ -28111,12 +29331,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£78,000 guide (a starting figure)",
    "value": [
-    115000,
+    118500,
     133500,
     183750
    ],
-   "value_label": "£115k–£183.75k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£118.5k–£183.75k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -28148,7 +29368,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-511",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (≤ ¼ mile), median £73,400 · conservative £64,850 (lower quartile of 38 two-bed terraced sales within 1 mile), realistic £81,999 (median of the 7 closest, within ¼ mile), optimistic £91,499 (upper quartile) · local averages within 1 mile: all homes £134,299 (244 sales), terraced £87,334 (133), two-bed £87,260 (58) · result HOLDS: the price is 30.6% below the conservative value and 45.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 8 sales (≤ ¼ mile), median £73,400 · conservative £64,850 (lower quartile of 38 two-bed terraced sales within 1 mile), realistic £81,999 (median of the 7 closest, within ¼ mile), optimistic £91,499 (upper quartile) · local averages within 1 mile: all homes £134,299 (244 sales), terraced £87,334 (133), two-bed £87,260 (58) · result HOLDS: the price is 30.6% below the conservative value and 45.1% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £64,850), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Two-bed terraced house in Hartlepool — asking £45,000",
    "area": "Hartlepool",
    "outcode": "TS25",
@@ -28163,12 +29383,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£45,000 asking price",
    "value": [
-    64850,
+    66999,
     81999,
     91499
    ],
-   "value_label": "£64.85k–£91.499k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£66.999k–£91.499k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -28200,7 +29420,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-512",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £95,000 · conservative £94,950 (lower quartile of 17 three-bed terraced sales within 1 mile), realistic £95,000 (median of the 5 closest, within ¼ mile), optimistic £120,000 (upper quartile) · local averages within 1 mile: all homes £142,702 (122 sales), terraced £105,914 (44), three-bed £152,317 (55) · result HOLDS: the price is 36.8% below the conservative value and 36.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · possible non-standard construction (reported): check mortgageability · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION)",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 5 sales (≤ ¼ mile), median £95,000 · conservative £94,950 (lower quartile of 17 three-bed terraced sales within 1 mile), realistic £95,000 (median of the 5 closest, within ¼ mile), optimistic £120,000 (upper quartile) · local averages within 1 mile: all homes £142,702 (122 sales), terraced £105,914 (44), three-bed £152,317 (55) · result HOLDS: the price is 36.8% below the conservative value and 36.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · sold with a tenant, as marketed; tenancy terms to confirm · an asking price, not a sold price · possible non-standard construction (reported): check mortgageability · the postcode district (TS25) is inferred from the nearest recorded sales, as the listing gives none (ASSUMPTION) · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £94,950), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Hartlepool — asking £60,000",
    "area": "Hartlepool",
    "outcode": "TS25",
@@ -28215,12 +29435,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£60,000 asking price",
    "value": [
-    94950,
+    80000,
     95000,
     120000
    ],
-   "value_label": "£94.95k–£120k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£80k–£120k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -28252,7 +29472,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-513",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (≤ ¼ mile), median £114,000 · conservative £118,000 (lower quartile of 21 three-bed terraced sales within 1 mile), realistic £114,000 (median of the 6 closest, within ¼ mile), optimistic £148,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £156,752 (164 sales), terraced £117,727 (42), three-bed £163,144 (96) · result HOLDS: the price is 43.2% below the conservative value and 41.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · an asking price, not a sold price",
+   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 6 sales (≤ ¼ mile), median £114,000 · conservative £118,000 (lower quartile of 21 three-bed terraced sales within 1 mile), realistic £114,000 (median of the 6 closest, within ¼ mile), optimistic £148,000 (upper quartile) · the range on the card runs from the lowest to the highest of the three figures, with the middle one as the mid value · local averages within 1 mile: all homes £156,752 (164 sales), terraced £117,727 (42), three-bed £163,144 (96) · result HOLDS: the price is 43.2% below the conservative value and 41.2% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · an asking price, not a sold price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £114,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Three-bed terraced house in Redcar — asking £67,000",
    "area": "Redcar",
    "outcode": "TS10",
@@ -28267,12 +29487,12 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£67,000 asking price",
    "value": [
-    114000,
+    103000,
     118000,
     148000
    ],
-   "value_label": "£114k–£148k",
-   "value_kind": "Resale value · stress-test estimate",
+   "value_label": "£103k–£148k",
+   "value_kind": "Resale value · stress-test estimate · low figure set by the director",
    "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
@@ -28304,7 +29524,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-514",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £215,000 · conservative £215,000 (lower quartile of 5 four-bed semi-detached sales within 1 mile), realistic £215,000 (median of the 3 closest, ¼–½ mile away), optimistic £250,000 (upper quartile) · local averages within 1 mile: all homes £150,221 (118 sales), semi-detached £155,401 (74), four-bed £236,611 (9) · result HOLDS: the price is 32.6% below the conservative value and 32.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the comparable sales are four-bed semi-detached houses within ½ mile; only three sales",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £215,000 · conservative £215,000 (lower quartile of 5 four-bed semi-detached sales within 1 mile), realistic £215,000 (median of the 3 closest, ¼–½ mile away), optimistic £250,000 (upper quartile) · local averages within 1 mile: all homes £150,221 (118 sales), semi-detached £155,401 (74), four-bed £236,611 (9) · result HOLDS: the price is 32.6% below the conservative value and 32.6% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the guide is a starting figure, not a price · the comparable sales are four-bed semi-detached houses within ½ mile; only three sales · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £215,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Four-bed semi-detached house in Redcar — guide £145,000",
    "area": "Redcar",
    "outcode": "TS10",
@@ -28319,13 +29539,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "£145,000 guide (a starting figure)",
    "value": [
-    215000,
+    200000,
     215000,
     250000
    ],
-   "value_label": "£215k–£250k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£200k–£250k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
@@ -28356,7 +29576,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-515",
-   "value_source": "Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £245,000 · conservative £215,000 (lower quartile of 9 four-bed semi-detached sales within 1 mile), realistic £245,000 (median of the 3 closest, ¼–½ mile away), optimistic £275,000 (upper quartile) · local averages within 1 mile: all homes £161,741 (174 sales), semi-detached £174,947 (105), four-bed £253,497 (15) · result HOLDS: the price is 30.3% below the conservative value and 38.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price",
+   "value_source": "Confidence Medium: the director's view, 25 Nov 2026 · Kemek's Teesside stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 25 Nov 2026 · same-type, same-bedroom sales in the tightest ring with three or more: 3 sales (¼–½ mile), median £245,000 · conservative £215,000 (lower quartile of 9 four-bed semi-detached sales within 1 mile), realistic £245,000 (median of the 3 closest, ¼–½ mile away), optimistic £275,000 (upper quartile) · local averages within 1 mile: all homes £161,741 (174 sales), semi-detached £174,947 (105), four-bed £253,497 (15) · result HOLDS: the price is 30.3% below the conservative value and 38.8% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · offers over this figure are invited, as marketed: not a sold price · the low figure on the card is set £15,000 below the mid value on the director's instruction of 25 Nov 2026 (it was £215,000), not from sales; the mid and high figures are unchanged, and any sales-based conservative figure quoted above stays as evidence",
    "headline": "Four-bed semi-detached house in Redcar — offers over £149,950",
    "area": "Redcar",
    "outcode": "TS10",
@@ -28371,13 +29591,13 @@ window.KEMEK_PIPELINE = {
    ],
    "guide_label": "Offers over £149,950",
    "value": [
-    215000,
+    230000,
     245000,
     275000
    ],
-   "value_label": "£215k–£275k",
-   "value_kind": "Resale value · stress-test estimate",
-   "confidence": "Low–Medium",
+   "value_label": "£230k–£275k",
+   "value_kind": "Resale value · stress-test estimate · confidence set by the director · low figure set by the director",
+   "confidence": "Medium",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
    "date_checked": "2026-11-25",
