@@ -442,6 +442,7 @@ select:focus-visible {
 }
 .filter-btn:hover { border-color: var(--ink); color: var(--ink); }
 .filter-btn.active { background: var(--ink); border-color: var(--ink); color: var(--cream); }
+.filter-btn[disabled] { opacity: .35; cursor: default; pointer-events: none; }
 
 /* ─── Testimonials ──────────────────────────────────────────────────────── */
 .testimonial-card {
