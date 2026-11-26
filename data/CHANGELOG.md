@@ -4,6 +4,7 @@ One line per correction or stage decision. The full entry (with private evidence
 
 | Date | Deal | PR | Entry |
 |---|---|---|---|
+| 2026-11-26 | KEM-516 | #115 | Added at the director's request: three-bed mid-terrace in Rugby (CV21), asking £155,000. Stress test FAILS the 30% bar (19.1% below the £191,500 median of 8 same-type sales within ¼ mile; 20.1% below the conservative £194,000). Stage Screening. |
 | 2026-11-25 | All | #113 | On the director's instruction of 25 Nov 2026, the website uses no auction or bid wording: prices are shown as the purchase price (headlines, price labels and value notes on 463 deals reworded; figures unchanged), the stage Bid / Offer is renamed Offer, and the calculator's bid-premium assumption becomes the price above the purchase price shown. |
 | 2026-11-25 | KEM-014 | #113 | Purchase-price wording on the director's instruction: price label reworded with no auction or bid wording; figures unchanged. |
 | 2026-11-25 | KEM-027 | #113 | Purchase-price wording on the director's instruction: price label reworded with no auction or bid wording; figures unchanged. |
