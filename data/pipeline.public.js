@@ -303,6 +303,11 @@ window.KEMEK_PIPELINE = {
  ],
  "changelog": [
   {
+   "date": "2026-11-26",
+   "deal": "KEM-516",
+   "pr": "#115"
+  },
+  {
    "date": "2026-11-25",
    "deal": "All",
    "pr": "#113"
@@ -31945,6 +31950,58 @@ window.KEMEK_PIPELINE = {
     "tax"
    ],
    "research_date": "2026-11-25"
+  },
+  {
+   "id": "KEM-516",
+   "value_source": "Kemek's stress test, 26 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 26 Nov 2026 · same-type, same-bedroom sales within ¼ mile: 8 three-bed terraced houses, two of them on the same street (£173,500 Apr 2026 and £190,000 Dec 2025), median £191,500, lowest £170,000, highest £230,000 · conservative £194,000 (lower quartile of 35 three-bed terraced sales within 1 mile), realistic £191,500 (median of the 8 closest), optimistic £231,250 (upper quartile) · local averages within 1 mile: all homes £224,841 (210 sales), terraced £204,661 (98), three-bed £242,089 (70) · result FAILS Kemek's 30% test: the asking price is 19.1% below the median of matching sales and 20.1% below the conservative value; it would need to be about £134,000 to be 30% below · the card's range uses the lowest of the 8 closest sales (£170,000), their median and the 1-mile upper quartile · on the market since 9 Mar 2026 with no onward chain (agent) · the listing gives no house number, so the match to the director's address is unverified · a screening figure, not a valuation: floor area and condition are not matched",
+   "headline": "Three-bed mid-terrace house in Rugby (New Bilton), no onward chain — asking price £155,000",
+   "area": "Rugby, Warwickshire",
+   "outcode": "CV21",
+   "region": "West Midlands",
+   "nation": "England",
+   "type": "Terraced house",
+   "category": "Residential",
+   "config": "3 bed · mid terrace · freehold (listing) · 1 bathroom (listing) · condition to confirm",
+   "guide": [
+    155000,
+    155000
+   ],
+   "guide_label": "Offers in excess of £155,000",
+   "value": [
+    170000,
+    191500,
+    231250
+   ],
+   "value_label": "£170k–£231k",
+   "value_kind": "Resale value · stress-test estimate",
+   "confidence": "Medium",
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-11-26",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax"
+   ],
+   "research_date": "2026-11-26"
   }
  ]
 };
