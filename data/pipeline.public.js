@@ -303,6 +303,26 @@ window.KEMEK_PIPELINE = {
  ],
  "changelog": [
   {
+   "date": "2026-12-02",
+   "deal": "KEM-253",
+   "pr": "#116"
+  },
+  {
+   "date": "2026-12-02",
+   "deal": "KEM-517",
+   "pr": "#116"
+  },
+  {
+   "date": "2026-12-02",
+   "deal": "KEM-518",
+   "pr": "#116"
+  },
+  {
+   "date": "2026-12-02",
+   "deal": "KEM-519",
+   "pr": "#116"
+  },
+  {
    "date": "2026-11-26",
    "deal": "KEM-516",
    "pr": "#115"
@@ -15905,7 +15925,7 @@ window.KEMEK_PIPELINE = {
   },
   {
    "id": "KEM-253",
-   "value_source": "Kemek's stress test, 25 Nov 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) within 1 mile over the 12 months to 25 Nov 2026 · conservative £575,000 (lower quartile of 19 four-bed terraced sales), realistic £625,000 (median of the 19 closest four-bed terraced sales, ½–1 mile away), optimistic £735,500 (upper quartile) · local averages: all homes £499,440 (220 sales), terraced £472,052 (113), four-bed £718,941 (34) · result HOLDS: the price is 56.5% below the conservative value and 60.0% below the realistic one · a screening figure, not a valuation: floor area and condition are not matched, so a house needing work is worth less than the realistic figure · the marketing says it needs work · a price this far below local sales is unusual: expect the final price to be much higher, and check the legal pack for the reason before relying on this range",
+   "value_source": "Kemek's quarter-mile stress test, 2 Dec 2026, on the director's instruction to use sales within a quarter of a mile: verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 2 Dec 2026 · no four-bed terraced house sold within ¼ mile, so the closest comparables are the 5 three-bed terraced sales there: lowest £415,000, median £450,000, highest £525,000 · conservative £440,000 (lower quartile of the 5), realistic £450,000 (median), optimistic £500,000 (upper quartile) · local averages within ¼ mile: all homes £448,818 (11 sales), terraced £451,667 (6), four-bed none · a three-bed semi-detached house on the same road sold for £417,000 in Dec 2025 · result HOLDS: the price is 43.2% below the conservative value and 44.4% below the realistic one; it stays 30% below the conservative value up to about £308,000 · a screening figure, not a valuation: floor area and condition are not matched · the marketing says it needs modernisation, so the cost of works comes off these figures · the fourth bedroom is on a second floor (listing): check for building regulations sign-off in the legal pack · expect the final price to be higher than the price shown, and check the legal pack before relying on this range · this replaces the 1-mile stress test of 25 Nov 2026 (conservative £575,000, realistic £625,000, optimistic £735,500, from 19 four-bed terraced sales ½–1 mile away): no house within ¼ mile sold above £560,000 in the 12 months, so the card's value is lowered to the quarter-mile figures",
    "headline": "Four-bed terraced house in Bromley, London — purchase price £250,000+",
    "area": "Bromley, London",
    "outcode": "BR1",
@@ -15913,24 +15933,24 @@ window.KEMEK_PIPELINE = {
    "nation": "England",
    "type": "Terraced house",
    "category": "Residential",
-   "config": "4 bed · terraced · needs work (reported) · tenure to confirm",
+   "config": "4 bed · mid terrace · needs modernisation (listing) · vacant (listing) · freehold (listing) · 1 bathroom (listing)",
    "guide": [
     250000,
     250000
    ],
    "guide_label": "£250,000+",
    "value": [
-    575000,
-    625000,
-    735500
+    440000,
+    450000,
+    500000
    ],
-   "value_label": "£575k–£735.5k",
+   "value_label": "£440k–£500k",
    "value_kind": "Resale value · stress-test estimate",
    "confidence": "Medium",
    "auction_date": "2026-12-09",
    "tax": "SDLT_RES_HIGHER",
    "stage": "Screening",
-   "date_checked": "2026-11-25",
+   "date_checked": "2026-12-02",
    "published": true,
    "public_fields": [
     "pinned",
@@ -15955,7 +15975,7 @@ window.KEMEK_PIPELINE = {
     "tax",
     "auction_date"
    ],
-   "research_date": "2026-11-25"
+   "research_date": "2026-12-02"
   },
   {
    "id": "KEM-257",
@@ -32002,6 +32022,168 @@ window.KEMEK_PIPELINE = {
     "tax"
    ],
    "research_date": "2026-11-26"
+  },
+  {
+   "id": "KEM-517",
+   "value_source": "Kemek's quarter-mile stress test, 2 Dec 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 2 Dec 2026 · same-type, same-bedroom sales within ¼ mile: 16 two-bed terraced houses, lowest £355,000, median £413,750, highest £476,000 · conservative £398,250 (lower quartile of the 16), realistic £413,750 (median), optimistic £418,500 (upper quartile) · local averages within ¼ mile: all homes £415,052 (29 sales), terraced £423,389 (27), two-bed £397,472 (18) · one house on the same street sold for £372,000 in Jun 2026 (bedrooms not shown) · result FAILS Kemek's 30% test: the price is 24.7% below the conservative value and 27.5% below the realistic one; it would need to be about £290,000 to be 30% below the realistic value · the marketing reports rent of £40,800 a year, 13.6% of the price and far above a normal two-bed let: confirm the tenant and the agreement in the legal pack · sold with the tenant in place, while the sales compared were ordinary sales, so a buyer taking on the tenancy may pay less · records disagree on its size (marketing: two bedrooms, about 818 sq ft; other records: three or four bedrooms, 87–102 sq m); against the 8 three-bed terraced sales within ¼ mile (median £480,000) the price would be 37.5% below · a screening figure, not a valuation: floor area and condition are not matched · added at the director's request",
+   "headline": "Two-bed terraced house in Plaistow, east London, let at a reported £40,800 a year — purchase price £300,000+",
+   "area": "Plaistow, London",
+   "outcode": "E13",
+   "region": "London",
+   "nation": "England",
+   "type": "Terraced house",
+   "category": "Residential",
+   "config": "2 bed (listing) · terraced · let, reported rent £40,800 a year · freehold (listing) · 1 bathroom (listing) · about 818 sq ft (listing)",
+   "guide": [
+    300000,
+    300000
+   ],
+   "guide_label": "£300,000+",
+   "value": [
+    398250,
+    413750,
+    418500
+   ],
+   "value_label": "£398.25k–£418.5k",
+   "value_kind": "Resale value · stress-test estimate",
+   "confidence": "Medium",
+   "auction_date": "2026-12-17",
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-12-02",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-12-02"
+  },
+  {
+   "id": "KEM-518",
+   "value_source": "Kemek's quarter-mile stress test, 2 Dec 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 2 Dec 2026 · no four-bed leasehold flat sold within ¼ mile, so there is no like-for-like sale; the nearest match is the 9 two-bed leasehold flats there: lowest £420,000, median £459,000, highest £495,000 (lower quartile £437,000, upper quartile £475,000) · records put this flat at 52–64 sq m, which is two-bed size · local averages within ¼ mile: all homes £549,569 (29 sales), leasehold flats £425,208 (12) · its own postcode points lower: 5 leasehold flats sold there in 2025 for £285,000–£394,000 (median £342,000), outside the 12-month window and four of them in one modern block · this flat last sold for £350,000 in 2017 · the card's range runs from that own-postcode median (£342,000) to the median of the two-bed flats (£459,000), with their lower quartile (£437,000) as the mid value · result FAILS Kemek's 30% test on every measure: the price is 21.1% below the lower quartile of the two-bed flats and 24.8% below their median, and level with the 2025 sales in its own postcode · let at £28,800 a year (8.3% of the price), so vacant possession is not immediate and a buyer taking on the tenancy may pay less · lease length, service charge and ground rent are not stated: confirm in the legal pack · a screening figure, not a valuation · added at the director's request",
+   "headline": "Four-bed split-level garden flat in Leyton, east London, let at £28,800 a year — purchase price £345,000+",
+   "area": "Leyton, London",
+   "outcode": "E10",
+   "region": "London",
+   "nation": "England",
+   "type": "Flat (leasehold)",
+   "category": "Residential",
+   "config": "4 bed · split-level garden flat · leasehold, lease length to confirm · let on an assured periodic tenancy at £28,800 a year (listing) · 2 bathrooms (listing)",
+   "guide": [
+    345000,
+    345000
+   ],
+   "guide_label": "£345,000+",
+   "value": [
+    342000,
+    437000,
+    459000
+   ],
+   "value_label": "£342k–£459k",
+   "value_kind": "Resale value · stress-test estimate",
+   "confidence": "Medium",
+   "auction_date": "2026-12-17",
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-12-02",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-12-02"
+  },
+  {
+   "id": "KEM-519",
+   "value_source": "Kemek's quarter-mile stress test, 2 Dec 2026, from verified sold prices only (Land Registry completions, as shown on Rightmove's sold-price pages) over the 12 months to 2 Dec 2026 · same-type, same-bedroom sales within ¼ mile: 1 four-bed detached house, on the same street (£425,000, Jul 2026); the price is 34.1% below it · with fewer than three within ¼ mile, the valuation uses the tightest ring with three or more: 6 four-bed detached sales within 1 mile, lowest £280,000, median £387,500, highest £425,000 · conservative £370,000 (lower quartile of the 6), realistic £387,500 (median), optimistic £408,750 (upper quartile) · local averages: all homes within ¼ mile £252,250 (4 sales); detached within 1 mile £324,647 (17) · result FAILS Kemek's 30% test: the price is 24.3% below the conservative value and 27.7% below the realistic one; it would need to be about £271,000 to be 30% below the realistic value · the cheapest of the 6 sold for £280,000, the same as the price · a similar house on the same street is advertised at offers over £325,000 (reduced 2 Nov 2026) and may be this one: unverified · this house last sold for £290,000 in 2017 · a screening figure, not a valuation: floor area and condition are not matched · added at the director's request",
+   "headline": "Modern four-bed detached house with a garden office in Doddington, Cambridgeshire — purchase price £280,000",
+   "area": "Doddington, Cambridgeshire",
+   "outcode": "PE15",
+   "region": "East of England",
+   "nation": "England",
+   "type": "Detached house",
+   "category": "Residential",
+   "config": "4 bed · detached · modern, with a separate office in the garden (listing) · freehold (listing) · 2 bathrooms (listing) · occupancy and condition to confirm",
+   "guide": [
+    280000,
+    280000
+   ],
+   "guide_label": "£280,000",
+   "value": [
+    370000,
+    387500,
+    408750
+   ],
+   "value_label": "£370k–£408.75k",
+   "value_kind": "Resale value · stress-test estimate",
+   "confidence": "Medium",
+   "auction_date": "2026-12-09",
+   "tax": "SDLT_RES_HIGHER",
+   "stage": "Screening",
+   "date_checked": "2026-12-02",
+   "published": true,
+   "public_fields": [
+    "pinned",
+    "value_source",
+    "deal_room",
+    "headline",
+    "area",
+    "outcode",
+    "region",
+    "nation",
+    "type",
+    "category",
+    "config",
+    "guide",
+    "guide_label",
+    "value",
+    "value_label",
+    "value_kind",
+    "confidence",
+    "date_checked",
+    "stage",
+    "tax",
+    "auction_date"
+   ],
+   "research_date": "2026-12-02"
   }
  ]
 };
